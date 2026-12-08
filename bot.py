@@ -48,6 +48,7 @@ logger = logging.getLogger(__name__)
 
 BASE_DIR = Path(__file__).parent
 CONTENT_DIR = BASE_DIR / "content"
+ATTESTATSIYA_DIR = BASE_DIR / "attestatsiya"
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
@@ -68,6 +69,21 @@ def load_subjects() -> None:
             data = json.load(f)
         SUBJECTS[file.stem] = data
     logger.info("Yuklandi: %d ta fan (%s)", len(SUBJECTS), ", ".join(SUBJECTS))
+
+
+PEDAGOGIKA: dict = {}
+
+
+def load_attestatsiya() -> None:
+    """attestatsiya/ papkasidagi pedagogika.json faylini yuklaydi (agar bo'lsa)."""
+    PEDAGOGIKA.clear()
+    path = ATTESTATSIYA_DIR / "pedagogika.json"
+    if path.exists():
+        with open(path, encoding="utf-8") as f:
+            PEDAGOGIKA.update(json.load(f))
+        logger.info(
+            "Attestatsiya: %d ta pedagogika savoli yuklandi", len(PEDAGOGIKA.get("savollar", []))
+        )
 
 
 # ----------------------------------------------------------------------
@@ -142,6 +158,35 @@ def subjects_keyboard() -> InlineKeyboardMarkup:
             row = []
     if row:
         buttons.append(row)
+    if PEDAGOGIKA.get("savollar"):
+        buttons.append(
+            [InlineKeyboardButton("\U0001F469‍\U0001F3EB O'qituvchilar uchun attestatsiya", callback_data="attest:menu")]
+        )
+    return InlineKeyboardMarkup(buttons)
+
+
+def attest_menu_keyboard() -> InlineKeyboardMarkup:
+    buttons = [
+        [InlineKeyboardButton("\U0001F4D8 Pedagogika va psixologiya testi", callback_data="attest:pedagogika")],
+        [InlineKeyboardButton("\U0001F4D7 Fan bo'yicha bilim testi", callback_data="attest:fan_list")],
+        [InlineKeyboardButton("\U0001F3E0 Bosh menyu", callback_data="back:subjects")],
+    ]
+    return InlineKeyboardMarkup(buttons)
+
+
+def attest_fan_list_keyboard() -> InlineKeyboardMarkup:
+    buttons = []
+    row = []
+    for key, data in SUBJECTS.items():
+        if not subject_has_tests(key):
+            continue
+        row.append(InlineKeyboardButton(data["nomi"], callback_data=f"test:subject:{key}"))
+        if len(row) == 2:
+            buttons.append(row)
+            row = []
+    if row:
+        buttons.append(row)
+    buttons.append([InlineKeyboardButton("⬅️ Orqaga", callback_data="attest:menu")])
     return InlineKeyboardMarkup(buttons)
 
 
@@ -341,6 +386,36 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         )
         return
 
+    if data == "attest:menu":
+        await query.edit_message_text(
+            "\U0001F469‍\U0001F3EB <b>O'qituvchilar uchun attestatsiya</b>\n\n"
+            "Qaysi testni ishlamoqchisiz?",
+            parse_mode=ParseMode.HTML,
+            reply_markup=attest_menu_keyboard(),
+        )
+        return
+
+    if data == "attest:pedagogika":
+        questions = list(PEDAGOGIKA.get("savollar", []))
+        random.shuffle(questions)
+        chosen = questions[:10]
+        await start_quiz(
+            query,
+            context,
+            chosen,
+            title="Pedagogika va psixologiya testi",
+            return_cb="attest:menu",
+        )
+        return
+
+    if data == "attest:fan_list":
+        await query.edit_message_text(
+            "\U0001F4D7 <b>Fan bo'yicha bilim testi</b>\n\nFanni tanlang:",
+            parse_mode=ParseMode.HTML,
+            reply_markup=attest_fan_list_keyboard(),
+        )
+        return
+
     if data.startswith("subj:"):
         subject_key = data.split(":", 1)[1]
         subject = SUBJECTS.get(subject_key)
@@ -521,6 +596,7 @@ def main() -> None:
         )
 
     load_subjects()
+    load_attestatsiya()
 
     app = Application.builder().token(TELEGRAM_BOT_TOKEN).build()
 
