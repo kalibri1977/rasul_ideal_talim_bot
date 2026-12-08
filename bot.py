@@ -215,6 +215,53 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
     )
 
 
+TELEGRAM_MAX_LEN = 4000  # xavfsizlik uchun 4096 dan biroz kam
+
+
+def _split_text(text: str, limit: int = TELEGRAM_MAX_LEN) -> list[str]:
+    """Matnni Telegram xabar uzunligi limitidan oshmaydigan bo'laklarga bo'ladi,
+    imkon qadar bo'sh qatorlar (paragraf) chegarasidan bo'ladi."""
+    if len(text) <= limit:
+        return [text]
+    chunks: list[str] = []
+    paragraphs = text.split("\n\n")
+    current = ""
+    for p in paragraphs:
+        candidate = f"{current}\n\n{p}" if current else p
+        if len(candidate) > limit:
+            if current:
+                chunks.append(current)
+            # agar bitta paragraf o'zi ham limitdan katta bo'lsa, qattiq bo'lamiz
+            if len(p) > limit:
+                for i in range(0, len(p), limit):
+                    chunks.append(p[i : i + limit])
+                current = ""
+            else:
+                current = p
+        else:
+            current = candidate
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+async def send_long_message(query, context: ContextTypes.DEFAULT_TYPE, text: str, reply_markup=None) -> None:
+    """Uzun matnni bir nechta xabarga bo'lib yuboradi; tugmalar faqat oxirgi
+    xabarda chiqadi. Qisqa matn bo'lsa, oddiy edit_message_text ishlatiladi."""
+    chunks = _split_text(text)
+    if len(chunks) == 1:
+        await query.edit_message_text(chunks[0], parse_mode=ParseMode.HTML, reply_markup=reply_markup)
+        return
+
+    await query.edit_message_text(chunks[0], parse_mode=ParseMode.HTML)
+    chat_id = query.message.chat_id
+    for chunk in chunks[1:-1]:
+        await context.bot.send_message(chat_id=chat_id, text=chunk, parse_mode=ParseMode.HTML)
+    await context.bot.send_message(
+        chat_id=chat_id, text=chunks[-1], parse_mode=ParseMode.HTML, reply_markup=reply_markup
+    )
+
+
 async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     query = update.callback_query
     await query.answer()
@@ -269,13 +316,18 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             return
         topic = subject["mavzular"][idx]
         bolim = topic.get("bolim")
-        text = (
+
+        parts = [
             f"\U0001F4D8 <b>{subject['nomi']} — {topic['sarlavha']}</b>\n\n"
             f"<b>\U0001F9E0 Nazariya:</b>\n{topic['nazariya']}\n\n"
             f"<b>✏️ Amaliyot:</b>\n{topic['amaliyot']}"
-        )
-        await query.edit_message_text(
-            text, parse_mode=ParseMode.HTML, reply_markup=topic_nav_keyboard(subject_key, bolim=bolim)
+        ]
+        if topic.get("eslatma"):
+            parts.append(f"<b>\U0001F4A1 Eslatma:</b>\n{topic['eslatma']}")
+
+        full_text = "\n\n".join(parts)
+        await send_long_message(
+            query, context, full_text, reply_markup=topic_nav_keyboard(subject_key, bolim=bolim)
         )
         return
 
