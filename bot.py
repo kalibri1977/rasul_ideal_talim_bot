@@ -20,6 +20,7 @@ Batafsil: README.md faylini o'qing.
 import json
 import logging
 import os
+import random
 from pathlib import Path
 
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
@@ -159,12 +160,21 @@ def get_bolimlar(subject_key: str) -> list[str] | None:
     return bolimlar if has_any else None
 
 
+def subject_has_tests(subject_key: str) -> bool:
+    data = SUBJECTS[subject_key]
+    return any(topic.get("test") for topic in data["mavzular"])
+
+
 def bolimlar_keyboard(subject_key: str) -> InlineKeyboardMarkup:
     bolimlar = get_bolimlar(subject_key) or []
     buttons = [
         [InlineKeyboardButton(b, callback_data=f"bolim:{subject_key}:{b}")]
         for b in bolimlar
     ]
+    if subject_has_tests(subject_key):
+        buttons.append(
+            [InlineKeyboardButton("\U0001F4DD Fan testi (10 savol)", callback_data=f"test:subject:{subject_key}")]
+        )
     buttons.append([InlineKeyboardButton("⬅️ Fanlarga qaytish", callback_data="back:subjects")])
     return InlineKeyboardMarkup(buttons)
 
@@ -182,18 +192,76 @@ def topics_keyboard(subject_key: str, bolim: str | None = None) -> InlineKeyboar
         buttons.append(
             [InlineKeyboardButton("⬅️ Bo'limlar", callback_data=f"subj:{subject_key}")]
         )
+    if subject_has_tests(subject_key):
+        buttons.append(
+            [InlineKeyboardButton("\U0001F4DD Fan testi (10 savol)", callback_data=f"test:subject:{subject_key}")]
+        )
     buttons.append([InlineKeyboardButton("\U0001F3E0 Fanlarga qaytish", callback_data="back:subjects")])
     return InlineKeyboardMarkup(buttons)
 
 
-def topic_nav_keyboard(subject_key: str, bolim: str | None = None) -> InlineKeyboardMarkup:
+def topic_nav_keyboard(
+    subject_key: str, idx: int, bolim: str | None = None, has_test: bool = False
+) -> InlineKeyboardMarkup:
     back_cb = f"bolim:{subject_key}:{bolim}" if bolim else f"subj:{subject_key}"
-    return InlineKeyboardMarkup(
-        [
-            [InlineKeyboardButton("⬅️ Mavzular ro'yxati", callback_data=back_cb)],
-            [InlineKeyboardButton("\U0001F3E0 Fanlarga qaytish", callback_data="back:subjects")],
-        ]
+    buttons = []
+    if has_test:
+        buttons.append(
+            [InlineKeyboardButton("\U0001F4DD Shu mavzudan test", callback_data=f"test:topic:{subject_key}:{idx}")]
+        )
+    buttons.append([InlineKeyboardButton("⬅️ Mavzular ro'yxati", callback_data=back_cb)])
+    buttons.append([InlineKeyboardButton("\U0001F3E0 Fanlarga qaytish", callback_data="back:subjects")])
+    return InlineKeyboardMarkup(buttons)
+
+
+# ----------------------------------------------------------------------
+# Test (quiz) funksiyalari
+# ----------------------------------------------------------------------
+
+
+def quiz_question_keyboard(options: list[str]) -> InlineKeyboardMarkup:
+    letters = "ABCD"
+    buttons = [
+        [InlineKeyboardButton(f"{letters[i]}) {opt}", callback_data=f"qz:ans:{i}")]
+        for i, opt in enumerate(options)
+    ]
+    return InlineKeyboardMarkup(buttons)
+
+
+async def render_quiz_question(query, context: ContextTypes.DEFAULT_TYPE) -> None:
+    quiz = context.user_data["quiz"]
+    idx = quiz["idx"]
+    qs = quiz["questions"]
+    q = qs[idx]
+    text = (
+        f"\U0001F4DD <b>{quiz['title']}</b>\n"
+        f"Savol {idx + 1}/{len(qs)}\n\n"
+        f"{q['savol']}"
     )
+    await query.edit_message_text(
+        text, parse_mode=ParseMode.HTML, reply_markup=quiz_question_keyboard(q["variantlar"])
+    )
+
+
+async def start_quiz(
+    query, context: ContextTypes.DEFAULT_TYPE, questions: list[dict], title: str, return_cb: str
+) -> None:
+    if not questions:
+        await query.edit_message_text(
+            "Kechirasiz, bu uchun hozircha test savollari tayyor emas.",
+            reply_markup=InlineKeyboardMarkup(
+                [[InlineKeyboardButton("⬅️ Orqaga", callback_data=return_cb)]]
+            ),
+        )
+        return
+    context.user_data["quiz"] = {
+        "questions": questions,
+        "idx": 0,
+        "score": 0,
+        "title": title,
+        "return_cb": return_cb,
+    }
+    await render_quiz_question(query, context)
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -327,8 +395,114 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
 
         full_text = "\n\n".join(parts)
         await send_long_message(
-            query, context, full_text, reply_markup=topic_nav_keyboard(subject_key, bolim=bolim)
+            query,
+            context,
+            full_text,
+            reply_markup=topic_nav_keyboard(
+                subject_key, idx, bolim=bolim, has_test=bool(topic.get("test"))
+            ),
         )
+        return
+
+    if data.startswith("test:subject:"):
+        subject_key = data.split(":", 2)[2]
+        subject = SUBJECTS.get(subject_key)
+        if not subject:
+            await query.edit_message_text("Fan topilmadi.")
+            return
+        all_questions: list[dict] = []
+        for topic in subject["mavzular"]:
+            all_questions.extend(topic.get("test", []))
+        random.shuffle(all_questions)
+        chosen = all_questions[:10]
+        await start_quiz(
+            query,
+            context,
+            chosen,
+            title=f"{subject['nomi']} — Fan testi",
+            return_cb=f"subj:{subject_key}",
+        )
+        return
+
+    if data.startswith("test:topic:"):
+        _, _, subject_key, idx_str = data.split(":", 3)
+        idx = int(idx_str)
+        subject = SUBJECTS.get(subject_key)
+        if not subject or idx >= len(subject["mavzular"]):
+            await query.edit_message_text("Mavzu topilmadi.")
+            return
+        topic = subject["mavzular"][idx]
+        questions = list(topic.get("test", []))
+        random.shuffle(questions)
+        await start_quiz(
+            query,
+            context,
+            questions,
+            title=f"{topic['sarlavha']} — Test",
+            return_cb=f"topic:{subject_key}:{idx}",
+        )
+        return
+
+    if data.startswith("qz:ans:"):
+        quiz = context.user_data.get("quiz")
+        if not quiz:
+            await query.edit_message_text(
+                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            )
+            return
+        selected = int(data.split(":", 2)[2])
+        idx = quiz["idx"]
+        q = quiz["questions"][idx]
+        correct_idx = q["javob"]
+        letters = "ABCD"
+        if selected == correct_idx:
+            quiz["score"] += 1
+            feedback = "✅ To'g'ri!"
+        else:
+            correct_text = q["variantlar"][correct_idx]
+            feedback = f"❌ Noto'g'ri.\nTo'g'ri javob: {letters[correct_idx]}) {correct_text}"
+        quiz["idx"] += 1
+        is_last = quiz["idx"] >= len(quiz["questions"])
+        next_label = "\U0001F4CA Natijani ko'rish" if is_last else "➡️ Keyingi savol"
+        text = f"{feedback}\n\n(Hozirgi natija: {quiz['score']}/{quiz['idx']})"
+        await query.edit_message_text(
+            text,
+            parse_mode=ParseMode.HTML,
+            reply_markup=InlineKeyboardMarkup(
+                [[InlineKeyboardButton(next_label, callback_data="qz:next")]]
+            ),
+        )
+        return
+
+    if data == "qz:next":
+        quiz = context.user_data.get("quiz")
+        if not quiz:
+            await query.edit_message_text(
+                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            )
+            return
+        if quiz["idx"] >= len(quiz["questions"]):
+            score = quiz["score"]
+            total = len(quiz["questions"])
+            pct = round(100 * score / total) if total else 0
+            text = (
+                f"\U0001F3C1 <b>Test yakunlandi!</b>\n\n"
+                f"Natija: {score}/{total} ({pct}%)"
+            )
+            return_cb = quiz["return_cb"]
+            context.user_data.pop("quiz", None)
+            await query.edit_message_text(
+                text,
+                parse_mode=ParseMode.HTML,
+                reply_markup=InlineKeyboardMarkup(
+                    [
+                        [InlineKeyboardButton("⬅️ Orqaga", callback_data=return_cb)],
+                        [InlineKeyboardButton("\U0001F3E0 Fanlarga qaytish", callback_data="back:subjects")],
+                    ]
+                ),
+            )
+        else:
+            await render_quiz_question(query, context)
         return
 
 
