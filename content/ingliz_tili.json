@@ -15,6 +15,31 @@
       "sarlavha": "Modal verbs (can, must, should)",
       "nazariya": "• Can — qobiliyat/ruxsat: I can swim.\n• Must — majburiyat: You must study.\n• Should — maslahat: You should rest.",
       "amaliyot": "Misol: Talaba uchun maslahat bering (should dan foydalanib).\nJavob: You should review your notes every day."
+    },
+    {
+      "sarlavha": "Past Simple Tense",
+      "nazariya": "Past Simple — o'tmishda yuz bergan, tugallangan harakatlarni ifodalaydi.\nTo'g'ri fe'llar: fe'l + ed (played, worked)\nNoto'g'ri fe'llar: maxsus 2-shakl (go→went, see→saw)\nMisol: I visited my grandmother last week.",
+      "amaliyot": "Misol: She ___ (go) to the market yesterday.\nJavob: She went to the market yesterday."
+    },
+    {
+      "sarlavha": "Future Simple (will / going to)",
+      "nazariya": "• Will — spontan qaror yoki bashorat uchun: I will help you.\n• Going to — oldindan rejalashtirilgan harakat uchun: I am going to visit Paris next year.",
+      "amaliyot": "Misol: Men ertaga uyga qolaman (reja). To'g'ri shaklni tanlang.\nJavob: I am going to stay at home tomorrow."
+    },
+    {
+      "sarlavha": "Conditional sentences (if-clauses)",
+      "nazariya": "• Zero conditional (haqiqat): If you heat water, it boils.\n• First conditional (real future): If it rains, I will stay home.\n• Second conditional (xayoliy): If I had money, I would travel.",
+      "amaliyot": "Misol: Agar men vaqtim bo'lsa, kitob o'qiyman (real future).\nJavob: If I have time, I will read a book."
+    },
+    {
+      "sarlavha": "Passive Voice",
+      "nazariya": "Mavhum (passiv) nisbat — harakat qaratilgan obyekt gap egasiga aylanadi.\nShakl: be + V3\nMisol (active): The teacher checks the homework.\nMisol (passive): The homework is checked by the teacher.",
+      "amaliyot": "Misol: 'Someone wrote this book in 1990.' gapini passiv shaklga o'tkazing.\nJavob: This book was written in 1990."
+    },
+    {
+      "sarlavha": "Comparative and Superlative adjectives",
+      "nazariya": "• Qisqa sifatlar: -er/-est (tall → taller → the tallest)\n• Uzun sifatlar: more/the most (beautiful → more beautiful → the most beautiful)\n• Istisnolar: good→better→the best, bad→worse→the worst",
+      "amaliyot": "Misol: This book is ___ (interesting) than that one.\nJavob: This book is more interesting than that one."
     }
   ]
 }

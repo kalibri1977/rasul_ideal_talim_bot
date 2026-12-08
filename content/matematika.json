@@ -15,6 +15,31 @@
       "sarlavha": "Progressiyalar",
       "nazariya": "Arifmetik progressiya: har bir keyingi had oldingisidan bir xil songa (d — ayirma) farq qiladi: aₙ = a₁ + (n-1)d.\nGeometrik progressiya: har bir keyingi had oldingisiga bir xil songa (q — maxraj) ko'paytiriladi: bₙ = b₁·qⁿ⁻¹.",
       "amaliyot": "Misol: a₁=3, d=4 bo'lsa, a₅ ni toping.\nYechim: a₅ = 3 + (5-1)·4 = 3+16 = 19"
+    },
+    {
+      "sarlavha": "Trigonometriya asoslari",
+      "nazariya": "To'g'ri burchakli uchburchakda:\n• sinα = qarama-qarshi tomon / gipotenuza\n• cosα = qo'shni tomon / gipotenuza\n• tgα = sinα / cosα\nAsosiy ayniyat: sin²α + cos²α = 1",
+      "amaliyot": "Misol: sin30° = 0.5 bo'lsa, cos30° ni toping.\nYechim: cos²α = 1 - sin²α = 1 - 0.25 = 0.75\ncos30° = √0.75 ≈ 0.866"
+    },
+    {
+      "sarlavha": "Logarifm",
+      "nazariya": "Logarifm — darajaga teskari amal: logₐb = x degani aˣ = b degani.\nAsosiy xossalar:\n• logₐ(xy) = logₐx + logₐy\n• logₐ(x/y) = logₐx - logₐy\n• logₐ(xⁿ) = n·logₐx",
+      "amaliyot": "Misol: log₂ 8 ni toping.\nYechim: 2 ni necha darajaga ko'tarsak 8 bo'ladi? 2³=8, demak log₂ 8 = 3"
+    },
+    {
+      "sarlavha": "Integral",
+      "nazariya": "Integral — hosilaga teskari amal, funksiyaning boshlang'ich funksiyasini topish. Aniqmas integral: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C.\nAniq integral yordamida egri chiziq ostidagi yuza hisoblanadi.",
+      "amaliyot": "Misol: ∫x² dx ni toping.\nYechim: ∫x² dx = x³/3 + C"
+    },
+    {
+      "sarlavha": "Ehtimollar nazariyasi asoslari",
+      "nazariya": "Hodisaning ehtimoli: P(A) = qulay natijalar soni / barcha mumkin natijalar soni. Ehtimol har doim 0 bilan 1 orasida bo'ladi (0 ≤ P ≤ 1).",
+      "amaliyot": "Misol: Zarni (kubikni) tashlaganda 5 raqami tushish ehtimolini toping.\nYechim: Qulay natija — 1 ta (faqat 5), barcha natijalar — 6 ta.\nP = 1/6 ≈ 0.167"
+    },
+    {
+      "sarlavha": "Vektorlar",
+      "nazariya": "Vektor — yo'nalishi va uzunligi (moduli) bo'lgan kattalik. Vektorlar koordinatalari orqali qo'shiladi: a(x₁,y₁) + b(x₂,y₂) = (x₁+x₂, y₁+y₂). Vektor uzunligi: |a| = √(x²+y²)",
+      "amaliyot": "Misol: a(3,4) vektorining uzunligini toping.\nYechim: |a| = √(3²+4²) = √(9+16) = √25 = 5"
     }
   ]
 }

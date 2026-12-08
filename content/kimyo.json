@@ -15,6 +15,31 @@
       "sarlavha": "Mol va molyar massa",
       "nazariya": "Mol — moddaning miqdori birligi (1 mol = 6.022×10²³ zarracha, Avogadro soni).\nMolyar massa (M) — 1 mol moddaning massasi (g/mol), u moddaning molekulyar massasiga son jihatdan teng.\nFormula: n = m/M (n — mol miqdori, m — massa)",
       "amaliyot": "Misol: 36 g suv (H₂O, M=18 g/mol) necha mol?\nYechim: n = 36/18 = 2 mol"
+    },
+    {
+      "sarlavha": "Kislotalar va asoslar",
+      "nazariya": "Kislotalar — eritmada H⁺ ionini hosil qiluvchi moddalar (masalan, HCl, H₂SO₄). Asoslar — OH⁻ ionini hosil qiluvchi moddalar (masalan, NaOH, KOH). pH shkalasi: pH<7 — kislotali muhit, pH=7 — neytral, pH>7 — ishqoriy muhit.",
+      "amaliyot": "Savol: Neytrallanish reaksiyasi natijasida nima hosil bo'ladi?\nJavob: Tuz va suv (masalan: HCl + NaOH → NaCl + H₂O)."
+    },
+    {
+      "sarlavha": "Organik kimyo asoslari (uglevodorodlar)",
+      "nazariya": "Uglevodorodlar — faqat uglerod va vodoroddan tashkil topgan birikmalar.\n• Alkanlar (to'yingan): CₙH₂ₙ₊₂, masalan metan CH₄\n• Alkenlar (bir qo'sh bog'li): CₙH₂ₙ, masalan etilen C₂H₄\n• Alkinlar (uch bog'li): CₙH₂ₙ₋₂, masalan asetilen C₂H₂",
+      "amaliyot": "Savol: Propan (C₃H₈) qaysi guruhga kiradi?\nJavob: Alkanlar guruhiga, chunki formula CₙH₂ₙ₊₂ ga mos keladi (n=3: 2·3+2=8)."
+    },
+    {
+      "sarlavha": "Eritmalar va konsentratsiya",
+      "nazariya": "Eritma konsentratsiyasi — erigan modda miqdorining eritma hajmi yoki massasiga nisbati. Foiz konsentratsiya: ω = (erigan modda massasi / eritma massasi) × 100%",
+      "amaliyot": "Misol: 20 g tuzni 180 g suvda eritganda, eritmaning foiz konsentratsiyasini toping.\nYechim: Eritma massasi = 20+180 = 200 g\nω = (20/200)×100% = 10%"
+    },
+    {
+      "sarlavha": "Oksidlanish-qaytarilish reaksiyalari",
+      "nazariya": "Oksidlanish — elektron berish (valentlik ortadi). Qaytarilish — elektron olish (valentlik kamayadi). Bu ikki jarayon doimo birga sodir bo'ladi.",
+      "amaliyot": "Misol: Zn + 2HCl → ZnCl₂ + H₂ reaksiyasida Zn 0 dan +2 ga o'tadi (oksidlanadi), H esa +1 dan 0 ga o'tadi (qaytariladi)."
+    },
+    {
+      "sarlavha": "Metallar va metallmaslar",
+      "nazariya": "Metallar — elektr va issiqlikni yaxshi o'tkazadi, cho'ziluvchan, yaltiroq (Fe, Cu, Al va h.k.). Metallmaslar — bu xususiyatlarga ega emas yoki kam ega (O, N, S, Cl va h.k.). Davriy sistemada metallar chapda va pastda, metallmaslar o'ngda va yuqorida joylashgan.",
+      "amaliyot": "Savol: Alyuminiy (Al) metallmi yoki metallmasmi?\nJavob: Metall — yengil, cho'ziluvchan va yaxshi o'tkazuvchan metall."
     }
   ]
 }

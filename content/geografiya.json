@@ -15,6 +15,26 @@
       "sarlavha": "O'zbekiston geografiyasi",
       "nazariya": "O'zbekiston Markaziy Osiyoda joylashgan, dengizga chiqish imkoni yo'q (ikki marta quruqlikka o'ralgan davlat). Asosiy daryolari: Amudaryo va Sirdaryo.",
       "amaliyot": "Savol: O'zbekistonning asosiy ikkita daryosi qaysilar?\nJavob: Amudaryo va Sirdaryo."
+    },
+    {
+      "sarlavha": "Aholi geografiyasi (demografiya)",
+      "nazariya": "Demografiya — aholi soni, tarkibi va joylashuvini o'rganadigan fan. Tug'ilish va o'lim ko'rsatkichlari farqi tabiiy o'sishni belgilaydi. Aholi zich joylashgan hududlar odatda qulay iqlim va suv resurslariga ega bo'ladi.",
+      "amaliyot": "Savol: Nima uchun daryo vodiylarida aholi zich joylashgan?\nJavob: Suv resurslari mavjudligi, qishloq xo'jaligi uchun qulay tuproq va transport imkoniyatlari tufayli."
+    },
+    {
+      "sarlavha": "Tabiiy resurslar",
+      "nazariya": "Tabiiy resurslar tiklanadigan (o'rmon, suv, tuproq) va tiklanmaydigan (neft, ko'mir, tabiiy gaz, metallar) turlarga bo'linadi. Ulardan oqilona foydalanish atrof-muhitni asrash uchun muhim.",
+      "amaliyot": "Savol: Neft tiklanadigan resursmi yoki tiklanmaydiganmi?\nJavob: Tiklanmaydigan resurs — hosil bo'lishi millionlab yillarni talab qiladi."
+    },
+    {
+      "sarlavha": "Dunyo okeanlari va dengizlari",
+      "nazariya": "Yer yuzasida 4 ta asosiy okean mavjud: Tinch okean (eng katta), Atlantika okeani, Hind okeani, Shimoliy Muz okeani (eng kichik). Okeanlar Yer yuzasining taxminan 71% ini egallaydi.",
+      "amaliyot": "Savol: Dunyodagi eng katta okean qaysi?\nJavob: Tinch okean."
+    },
+    {
+      "sarlavha": "Sanoat geografiyasi",
+      "nazariya": "Sanoat tarmoqlari xomashyo manbalari, energiya resurslari va iste'mol bozoriga yaqinligiga qarab joylashadi. Og'ir sanoat (metallurgiya, mashinasozlik) va yengil sanoat (to'qimachilik, oziq-ovqat) farqlanadi.",
+      "amaliyot": "Savol: Nima uchun to'qimachilik korxonalari paxta yetishtiriladigan hududlarga yaqin joylashtiriladi?\nJavob: Xomashyo (paxta) tashish xarajatlarini kamaytirish uchun."
     }
   ]
 }

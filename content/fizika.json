@@ -15,6 +15,31 @@
       "sarlavha": "Mexanik energiya",
       "nazariya": "Kinetik energiya: Eₖ = mv²/2\nPotensial energiya: Eₚ = mgh\nEnergiyaning saqlanish qonuni: yopiq sistemada to'liq mexanik energiya o'zgarmas qoladi (ishqalanish hisobga olinmaganda).",
       "amaliyot": "Misol: massasi 2 kg jism 5 m/s tezlik bilan harakatlanmoqda. Kinetik energiyasini toping.\nYechim: Eₖ = 2·5²/2 = 25 J"
+    },
+    {
+      "sarlavha": "Termodinamika asoslari",
+      "nazariya": "Termodinamikaning 1-qonuni: sistemaga berilgan issiqlik miqdori ichki energiya o'zgarishi va sistema bajargan ishga sarflanadi: Q = ΔU + A.\nIssiqlik miqdori: Q = cmΔt (c — solishtirma issiqlik sig'imi).",
+      "amaliyot": "Misol: 2 kg suvni 10°C dan 30°C gacha isitish uchun kerak bo'lgan issiqlik miqdorini toping (c=4200 J/kg·°C).\nYechim: Q = 4200·2·(30-10) = 4200·2·20 = 168000 J"
+    },
+    {
+      "sarlavha": "Mexanik tebranishlar va to'lqinlar",
+      "nazariya": "Tebranish — jismning muvozanat holati atrofidagi takrorlanuvchi harakati. Davr (T) — bir to'liq tebranish vaqti, chastota (f) — 1 soniyadagi tebranishlar soni: f = 1/T.\nMatematik mayatnik davri: T = 2π√(l/g)",
+      "amaliyot": "Misol: Mayatnik uzunligi 1 m bo'lsa, davrini toping (g=10 m/s²).\nYechim: T = 2π√(1/10) ≈ 2·3.14·0.316 ≈ 1.98 s"
+    },
+    {
+      "sarlavha": "Yorug'lik (optika)",
+      "nazariya": "Yorug'likning qaytish qonuni: tushish burchagi qaytish burchagiga teng. Sinish qonuni: yorug'lik bir muhitdan ikkinchisiga o'tganda yo'nalishini o'zgartiradi (sinish ko'rsatkichi n orqali).",
+      "amaliyot": "Savol: Tekis oynaga 30° burchak bilan tushgan nur qanday burchak bilan qaytadi?\nJavob: 30° (tushish burchagi = qaytish burchagi)."
+    },
+    {
+      "sarlavha": "Elektromagnit induksiya",
+      "nazariya": "Faradey qonuni: o'tkazgichdan o'tayotgan magnit oqimi o'zgarsa, unda EYUK (elektr yurituvchi kuch) hosil bo'ladi. Bu hodisa generatorlar ishlash prinsipiga asoslangan.",
+      "amaliyot": "Savol: Elektromagnit induksiya hodisasi qayerda qo'llaniladi?\nJavob: Elektr generatorlari, transformatorlar va induksion isitgichlarda."
+    },
+    {
+      "sarlavha": "Atom va yadro fizikasi asoslari",
+      "nazariya": "Atom yadrosi protonlar (musbat zaryad) va neytronlardan (zaryadsiz) tashkil topgan. Massa soni (A) = protonlar + neytronlar soni. Radioaktivlik — beqaror yadrolarning o'z-o'zidan parchalanishi.",
+      "amaliyot": "Savol: Uglerod atomida 6 ta proton va 6 ta neytron bo'lsa, massa sonini toping.\nJavob: A = 6+6 = 12"
     }
   ]
 }

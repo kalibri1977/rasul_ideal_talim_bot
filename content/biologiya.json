@@ -15,6 +15,31 @@
       "sarlavha": "Genetika asoslari",
       "nazariya": "Mendel qonunlari irsiyatning asosini tashkil qiladi. Dominant belgi (A) retsessiv belgini (a) bosib chiqaradi. Genotip — organizmning genlar majmui, fenotip — tashqi ko'rinishi.",
       "amaliyot": "Misol: Aa x Aa chatishtirilsa, nasldagi nisbat: 1AA : 2Aa : 1aa (3 dominant : 1 retsessiv fenotip bo'yicha)."
+    },
+    {
+      "sarlavha": "Evolyutsiya nazariyasi",
+      "nazariya": "Charlz Darvin evolyutsiya nazariyasiga ko'ra, tabiiy tanlanish orqali muhitga eng yaxshi moslashgan organizmlar omon qolib, naslini davom ettiradi. Bu jarayon vaqt o'tishi bilan turlarning o'zgarishiga olib keladi.",
+      "amaliyot": "Savol: Tabiiy tanlanish nima?\nJavob: Muhit sharoitiga ko'proq moslashgan organizmlarning yashab qolish va ko'payish ehtimoli yuqoriroq bo'lishi jarayoni."
+    },
+    {
+      "sarlavha": "Ekologiya va ekosistema",
+      "nazariya": "Ekosistema — ma'lum hududdagi tirik organizmlar va ular yashaydigan muhitning o'zaro bog'liq majmui. Ozuqa zanjiri: quyosh energiyasi → o'simliklar (produsentlar) → o'txo'rlar (konsumentlar) → yirtqichlar → parchalovchilar.",
+      "amaliyot": "Misol: O't → quyon → tulki ozuqa zanjirida kim produsent?\nJavob: O't (chunki u quyosh energiyasidan organik modda hosil qiladi)."
+    },
+    {
+      "sarlavha": "Inson anatomiyasi — asab tizimi",
+      "nazariya": "Asab tizimi markaziy (bosh miya va orqa miya) va periferik (nervlar) qismlardan iborat. Bosh miya tana faoliyatini boshqaradi, orqa miya esa signallarni tana va miya o'rtasida uzatadi.",
+      "amaliyot": "Savol: Nima uchun qo'limiz issiq narsaga tegsa, tezda tortib olamiz?\nJavob: Bu — reflektor yoy orqali amalga oshadigan himoya refleksi, signal orqa miya orqali tezda ishlanadi, miyaga yetib borishini kutmaydi."
+    },
+    {
+      "sarlavha": "Nafas olish va qon aylanish tizimi",
+      "nazariya": "Nafas olish tizimi kislorodni qonga, karbonat angidridni esa tashqariga chiqaradi (o'pkada gaz almashinuvi). Yurak qonni tomirlar orqali butun tanaga haydaydi — katta va kichik qon aylanish doiralari orqali.",
+      "amaliyot": "Savol: Kichik qon aylanish doirasi qayerni qamrab oladi?\nJavob: Yurak va o'pka orasidagi aylanish (qonning kislorod bilan boyishi uchun)."
+    },
+    {
+      "sarlavha": "Mikroorganizmlar",
+      "nazariya": "Mikroorganizmlar — ko'zga ko'rinmaydigan juda kichik organizmlar: bakteriyalar, viruslar, zamburug'lar va boshqalar. Ularning ba'zilari foydali (yogurt tayyorlashda), ba'zilari kasallik qo'zg'atuvchi bo'lishi mumkin.",
+      "amaliyot": "Savol: Antibiotiklar nimaga qarshi ishlatiladi?\nJavob: Bakteriyalarga qarshi (viruslarga antibiotik ta'sir qilmaydi)."
     }
   ]
 }
