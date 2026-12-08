@@ -1,0 +1,20 @@
+{
+  "nomi": "Matematika",
+  "mavzular": [
+    {
+      "sarlavha": "Kvadrat tenglamalar",
+      "nazariya": "Kvadrat tenglama — ax² + bx + c = 0 ko'rinishidagi tenglama (a ≠ 0). Uni yechish uchun diskriminant ishlatiladi: D = b² - 4ac.\n• Agar D > 0 bo'lsa, ikkita ildiz bor: x = (-b ± √D) / 2a\n• Agar D = 0 bo'lsa, bitta ildiz bor: x = -b / 2a\n• Agar D < 0 bo'lsa, haqiqiy ildiz yo'q.",
+      "amaliyot": "Misol: x² - 5x + 6 = 0 tenglamani yeching.\nYechim: a=1, b=-5, c=6\nD = (-5)² - 4·1·6 = 25 - 24 = 1\nx₁ = (5+1)/2 = 3,  x₂ = (5-1)/2 = 2\nJavob: x₁ = 3, x₂ = 2"
+    },
+    {
+      "sarlavha": "Hosila (Differensial hisob)",
+      "nazariya": "Funksiyaning hosilasi — uning o'zgarish tezligini ko'rsatadi. Asosiy qoidalar:\n• (xⁿ)' = n·xⁿ⁻¹\n• (C)' = 0 (C — const)\n• (f+g)' = f' + g'\n• (f·g)' = f'·g + f·g'",
+      "amaliyot": "Misol: f(x) = 3x² + 2x - 5 funksiyaning hosilasini toping.\nYechim: f'(x) = 3·2x + 2 = 6x + 2"
+    },
+    {
+      "sarlavha": "Progressiyalar",
+      "nazariya": "Arifmetik progressiya: har bir keyingi had oldingisidan bir xil songa (d — ayirma) farq qiladi: aₙ = a₁ + (n-1)d.\nGeometrik progressiya: har bir keyingi had oldingisiga bir xil songa (q — maxraj) ko'paytiriladi: bₙ = b₁·qⁿ⁻¹.",
+      "amaliyot": "Misol: a₁=3, d=4 bo'lsa, a₅ ni toping.\nYechim: a₅ = 3 + (5-1)·4 = 3+16 = 19"
+    }
+  ]
+}

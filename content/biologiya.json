@@ -1,0 +1,20 @@
+{
+  "nomi": "Biologiya",
+  "mavzular": [
+    {
+      "sarlavha": "Hujayra tuzilishi",
+      "nazariya": "Hujayra — tirik organizmning asosiy tuzilish va faoliyat birligi. Asosiy qismlari:\n• Yadro — irsiy ma'lumotni saqlaydi (DNK)\n• Sitoplazma — hujayra ichidagi suyuq muhit\n• Mitoxondriya — energiya ishlab chiqaradi (ATP)\n• Membrana — hujayrani tashqi muhitdan ajratadi",
+      "amaliyot": "Savol: Nima uchun mitoxondriyani 'hujayraning energiya stansiyasi' deb atashadi?\nJavob: Chunki u nafas olish jarayoni orqali organik moddalarni parchalab, hujayra uchun energiya (ATP) ishlab chiqaradi."
+    },
+    {
+      "sarlavha": "Fotosintez",
+      "nazariya": "Fotosintez — o'simliklarning quyosh energiyasi yordamida karbonat angidrid va suvdan organik modda (glyukoza) va kislorod hosil qilish jarayoni.\nFormula: 6CO₂ + 6H₂O + yorug'lik energiyasi → C₆H₁₂O₆ + 6O₂",
+      "amaliyot": "Savol: Fotosintez qaysi organoidda sodir bo'ladi?\nJavob: Xloroplastda (xlorofil pigmenti yordamida)."
+    },
+    {
+      "sarlavha": "Genetika asoslari",
+      "nazariya": "Mendel qonunlari irsiyatning asosini tashkil qiladi. Dominant belgi (A) retsessiv belgini (a) bosib chiqaradi. Genotip — organizmning genlar majmui, fenotip — tashqi ko'rinishi.",
+      "amaliyot": "Misol: Aa x Aa chatishtirilsa, nasldagi nisbat: 1AA : 2Aa : 1aa (3 dominant : 1 retsessiv fenotip bo'yicha)."
+    }
+  ]
+}

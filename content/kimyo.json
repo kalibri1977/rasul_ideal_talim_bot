@@ -1,0 +1,20 @@
+{
+  "nomi": "Kimyo",
+  "mavzular": [
+    {
+      "sarlavha": "Mendeleyev davriy sistemasi",
+      "nazariya": "Elementlarning xossalari ularning atom raqamiga davriy ravishda bog'liq. Davrlar (gorizontal qatorlar) va guruhlar (vertikal ustunlar) mavjud. Guruh raqami ko'pincha tashqi qatlamdagi elektronlar sonini bildiradi.",
+      "amaliyot": "Misol: Natriy (Na) 3-davr, I-guruhda joylashgan. Demak, uning tashqi qatlamida 1 ta elektron bor va u metall xossasini namoyon qiladi."
+    },
+    {
+      "sarlavha": "Kimyoviy reaksiya turlari",
+      "nazariya": "• Birikish reaksiyasi: A + B → AB\n• Ajralish reaksiyasi: AB → A + B\n• O'rin olish reaksiyasi: A + BC → AC + B\n• Almashinish reaksiyasi: AB + CD → AD + CB",
+      "amaliyot": "Misol: Fe + CuSO₄ → FeSO₄ + Cu — bu o'rin olish reaksiyasi, chunki temir mis o'rnini egallaydi."
+    },
+    {
+      "sarlavha": "Mol va molyar massa",
+      "nazariya": "Mol — moddaning miqdori birligi (1 mol = 6.022×10²³ zarracha, Avogadro soni).\nMolyar massa (M) — 1 mol moddaning massasi (g/mol), u moddaning molekulyar massasiga son jihatdan teng.\nFormula: n = m/M (n — mol miqdori, m — massa)",
+      "amaliyot": "Misol: 36 g suv (H₂O, M=18 g/mol) necha mol?\nYechim: n = 36/18 = 2 mol"
+    }
+  ]
+}

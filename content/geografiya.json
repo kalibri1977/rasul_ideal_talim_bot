@@ -1,0 +1,20 @@
+{
+  "nomi": "Geografiya",
+  "mavzular": [
+    {
+      "sarlavha": "Yer qobig'i va materiklar",
+      "nazariya": "Yer yuzasida 6 ta materik mavjud: Yevrosiyo, Afrika, Shimoliy Amerika, Janubiy Amerika, Antarktida, Avstraliya. Eng katta materik — Yevrosiyo, eng kichigi — Avstraliya.",
+      "amaliyot": "Savol: Eng katta materik qaysi?\nJavob: Yevrosiyo."
+    },
+    {
+      "sarlavha": "Iqlim turlari",
+      "nazariya": "Asosiy iqlim turlari: ekvatorial, tropik, subtropik, mo''tadil, subarktik va arktik. Iqlim quyosh issiqligi, havo massalari va relyefga bog'liq holda shakllanadi.",
+      "amaliyot": "Savol: O'zbekiston qaysi iqlim mintaqasida joylashgan?\nJavob: Mo''tadil (keskin kontinental) iqlim mintaqasida."
+    },
+    {
+      "sarlavha": "O'zbekiston geografiyasi",
+      "nazariya": "O'zbekiston Markaziy Osiyoda joylashgan, dengizga chiqish imkoni yo'q (ikki marta quruqlikka o'ralgan davlat). Asosiy daryolari: Amudaryo va Sirdaryo.",
+      "amaliyot": "Savol: O'zbekistonning asosiy ikkita daryosi qaysilar?\nJavob: Amudaryo va Sirdaryo."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "nomi": "Fizika",
+  "mavzular": [
+    {
+      "sarlavha": "Nyutonning harakat qonunlari",
+      "nazariya": "1-qonun (inersiya): agar jismga tashqi kuch ta'sir qilmasa, u tinch holatda yoki to'g'ri chiziqli tekis harakatda qoladi.\n2-qonun: F = m·a (kuch massa va tezlanish ko'paytmasiga teng).\n3-qonun: ikkita jism o'zaro ta'sirlashganda, ular bir xil kattalikdagi, qarama-qarshi yo'nalgan kuch bilan ta'sir qiladi.",
+      "amaliyot": "Misol: massasi 10 kg bo'lgan jismga 20 N kuch ta'sir qilsa, tezlanishi qancha?\nYechim: a = F/m = 20/10 = 2 m/s²"
+    },
+    {
+      "sarlavha": "Elektr toki",
+      "nazariya": "Om qonuni: I = U/R (tok kuchi kuchlanishga to'g'ri, qarshilikka teskari proporsional).\nQuvvat: P = U·I = I²·R",
+      "amaliyot": "Misol: U=12V, R=4 Ohm bo'lsa, tok kuchini toping.\nYechim: I = 12/4 = 3 A"
+    },
+    {
+      "sarlavha": "Mexanik energiya",
+      "nazariya": "Kinetik energiya: Eₖ = mv²/2\nPotensial energiya: Eₚ = mgh\nEnergiyaning saqlanish qonuni: yopiq sistemada to'liq mexanik energiya o'zgarmas qoladi (ishqalanish hisobga olinmaganda).",
+      "amaliyot": "Misol: massasi 2 kg jism 5 m/s tezlik bilan harakatlanmoqda. Kinetik energiyasini toping.\nYechim: Eₖ = 2·5²/2 = 25 J"
+    }
+  ]
+}

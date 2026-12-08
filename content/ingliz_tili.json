@@ -1,0 +1,20 @@
+{
+  "nomi": "Ingliz tili",
+  "mavzular": [
+    {
+      "sarlavha": "Present Simple Tense",
+      "nazariya": "Present Simple — doimiy, odatiy harakatlar yoki haqiqatlarni ifodalaydi.\nShakl: I/You/We/They + fe'l (asosiy shakl); He/She/It + fe'l + s/es\nMisol: I play, She plays.",
+      "amaliyot": "Misol: He ___ (go) to school every day.\nJavob: He goes to school every day."
+    },
+    {
+      "sarlavha": "Present Perfect Tense",
+      "nazariya": "Present Perfect — o'tmishda boshlangan, hozirgi vaqtga aloqador yoki natijasi muhim bo'lgan harakatni ifodalaydi.\nShakl: have/has + V3 (fe'lning uchinchi shakli)\nMisol: I have finished my homework.",
+      "amaliyot": "Misol: She ___ (not/see) this movie yet.\nJavob: She has not seen this movie yet."
+    },
+    {
+      "sarlavha": "Modal verbs (can, must, should)",
+      "nazariya": "• Can — qobiliyat/ruxsat: I can swim.\n• Must — majburiyat: You must study.\n• Should — maslahat: You should rest.",
+      "amaliyot": "Misol: Talaba uchun maslahat bering (should dan foydalanib).\nJavob: You should review your notes every day."
+    }
+  ]
+}
