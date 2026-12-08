@@ -1,0 +1,86 @@
+{
+  "nomi": "Pedagogika va psixologiya (Attestatsiya)",
+  "manba_eslatma": "Quyidagi savollarning bir qismi (1-10) Pedagogik mahorat va xalqaro baholash ilmiy-amaliy markazi e'lon qilgan rasmiy namunaviy savollar asosida (infoedu.uz, oliygoh.uz) tuzilgan. Qolganlari (11-20) umumiy pedagogika-psixologiya kursi asosida qo'shimcha mashq savollari sifatida tayyorlangan. Bu haqiqiy imtihon banki emas, tayyorgarlik uchun namunadir.",
+  "savollar": [
+    {"savol": "O'quvchilar bilim darajasini oldindan tashxis qilish ta'lim jarayonini texnologik loyihalashning nechanchi bosqichida amalga oshiriladi?",
+     "variantlar": ["1-bosqichda", "2-bosqichda", "3-bosqichda", "4-bosqichda"], "javob": 2},
+    {"savol": "Ta'lim jarayonining texnologik loyihalashi nechta bosqichdan iborat?",
+     "variantlar": ["2 ta", "3 ta", "4 ta", "5 ta"], "javob": 1},
+    {"savol": "\"Ta'lim texnologiyasi\" nechta bosqichda shakllangan?",
+     "variantlar": ["2 ta", "3 ta", "4 ta", "5 ta"], "javob": 1},
+    {"savol": "O'qituvchining qaysi ijodkorligi ijtimoiy ahamiyatga ega bo'lgan yangi nazariyalar yaratishga qaratilgan?",
+     "variantlar": ["Metodik ijodkorlik", "Kreativ ijodkorlik", "Tashkiliy ijodkorlik", "Ijrochilik ijodkorligi"], "javob": 1},
+    {"savol": "O'quv mashg'ulotlari yoki tarbiyaviy tadbirlarni metodik jihatdan to'g'ri tashkil qila olish qobiliyati qanday nomlanadi?",
+     "variantlar": ["Gnostik qobiliyat", "Konstruktiv qobiliyat", "Kommunikativ qobiliyat", "Perseptiv qobiliyat"], "javob": 1},
+    {"savol": "Ta'lim-tarbiya jarayonining mohiyati va qonuniyatlarini anglashga imkon beradigan o'qituvchiga xos individual xususiyat?",
+     "variantlar": ["Tashkilotchilik qobiliyati", "Konstruktiv qobiliyat", "Anglash (gnostik) qobiliyati", "Kommunikativ qobiliyat"], "javob": 2},
+    {"savol": "Pedagogik texnologiyaning didaktik maqsadlari nimani anglatadi?",
+     "variantlar": ["Tarbiyaviy maqsad", "Rivojlantiruvchi maqsad", "Nazorat maqsadi", "Metodik maqsad"], "javob": 1},
+    {"savol": "O'qitish jarayonini tashkil etishda keng tarqalgan yondashuvlar qaysilar?",
+     "variantlar": ["Individual, guruhli, frontal", "Faqat frontal", "Faqat individual", "Masofaviy va kontakt"], "javob": 0},
+    {"savol": "O'quvchining o'quv-bilim faoliyati tuzilmasi qanday bosqichlardan iborat?",
+     "variantlar": [
+       "Mo'ljalli, boshqaruvchi, tekshiruvchi, kuzatuvchi harakatlar bosqichi",
+       "Faqat boshlang'ich va yakuniy bosqich",
+       "Tashkiliy va nazorat bosqichi",
+       "Kirish, asosiy, xulosa bosqichi"
+     ], "javob": 0},
+    {"savol": "Mutaxassis sifatida o'qituvchilarda ta'lim va tarbiya samaradorligini ta'minlovchi individual psixologik xususiyat nima?",
+     "variantlar": ["Gnostik qobiliyat", "Konstruktiv qobiliyat", "Tashkilotchilik qobiliyati", "Kommunikativ qobiliyat"], "javob": 2},
+    {"savol": "L.S. Vigotskiyning \"yaqin rivojlanish zonasi\" tushunchasi nimani anglatadi?",
+     "variantlar": [
+       "Bola mustaqil bajara oladigan vazifalar doirasini",
+       "Bola kattalar yordamida bajara oladigan, lekin hali mustaqil bajara olmaydigan vazifalar doirasini",
+       "Bolaning jismoniy rivojlanish ko'rsatkichlarini",
+       "Bolaning maktabgacha bilim darajasini"
+     ], "javob": 1},
+    {"savol": "Dars jarayonida qo'llaniladigan \"muammoli ta'lim\" metodining asosiy mohiyati nimada?",
+     "variantlar": [
+       "O'quvchilarga tayyor bilimni yetkazish",
+       "O'quvchini muammoli vaziyat orqali mustaqil bilim izlashga undash",
+       "Faqat test topshiriqlarini bajartirish",
+       "Faqat guruh ishlarini tashkil etish"
+     ], "javob": 1},
+    {"savol": "Pedagogik faoliyatda \"differensial yondashuv\" nimani anglatadi?",
+     "variantlar": [
+       "Barcha o'quvchilarga bir xil topshiriq berish",
+       "O'quvchilarning individual xususiyatlariga ko'ra turlicha yondashish",
+       "Faqat kuchli o'quvchilar bilan ishlash",
+       "Baholashni butunlay bekor qilish"
+     ], "javob": 1},
+    {"savol": "Formativ (shakllantiruvchi) baholash qachon qo'llaniladi?",
+     "variantlar": [
+       "Faqat o'quv yili oxirida",
+       "O'quv jarayoni davomida, rivojlanishni kuzatish uchun",
+       "Faqat kirish imtihonlarida",
+       "Faqat malaka attestatsiyasida"
+     ], "javob": 1},
+    {"savol": "J.Piaje nazariyasiga ko'ra, bolaning intellektual rivojlanishi necha bosqichdan iborat?",
+     "variantlar": ["2", "3", "4", "5"], "javob": 2},
+    {"savol": "Pedagogik mahoratning tarkibiy qismlariga kirmaydigan variantni toping.",
+     "variantlar": ["Gnostik qobiliyat", "Konstruktiv qobiliyat", "Moliyaviy savodxonlik", "Kommunikativ qobiliyat"], "javob": 2},
+    {"savol": "\"Inklyuziv ta'lim\" tushunchasi nimani anglatadi?",
+     "variantlar": [
+       "Faqat iqtidorli o'quvchilar uchun maxsus ta'lim",
+       "Barcha bolalar, jumladan maxsus ehtiyojli bolalar uchun teng ta'lim imkoniyatlarini yaratish",
+       "Masofaviy ta'lim shakli",
+       "Faqat xususiy maktablardagi ta'lim"
+     ], "javob": 1},
+    {"savol": "Darsda qo'llaniladigan \"refleksiya\" bosqichining maqsadi nima?",
+     "variantlar": [
+       "Yangi mavzuni tushuntirish",
+       "O'quvchilarning o'z faoliyatini va olingan bilimlarini tahlil qilishi",
+       "Uy vazifasini tekshirish",
+       "Davomatni belgilash"
+     ], "javob": 1},
+    {"savol": "Pedagogik kompetentlik tarkibiga quyidagilardan qaysi biri kirmaydi?",
+     "variantlar": ["Fan bo'yicha chuqur bilim", "Metodik mahorat", "Shaxsiy moliyaviy boylik", "Kommunikativ ko'nikmalar"], "javob": 2},
+    {"savol": "O'qituvchi tomonidan qo'llaniladigan \"interfaol metodlar\"ning asosiy xususiyati nima?",
+     "variantlar": [
+       "O'quvchining passiv tinglovchi bo'lishi",
+       "O'quvchi va o'qituvchi o'rtasidagi faol o'zaro ta'sir va hamkorlik",
+       "Faqat yozma ishlar bilan cheklanish",
+       "Faqat o'qituvchi so'zlab berishi"
+     ], "javob": 1}
+  ]
+}
