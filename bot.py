@@ -144,24 +144,53 @@ def subjects_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(buttons)
 
 
-def topics_keyboard(subject_key: str) -> InlineKeyboardMarkup:
+def get_bolimlar(subject_key: str) -> list[str] | None:
+    """Agar fan mavzularida 'bolim' maydoni bo'lsa, ularning ro'yxatini
+    (takrorlanmas, paydo bo'lish tartibida) qaytaradi. Aks holda None."""
     data = SUBJECTS[subject_key]
+    bolimlar: list[str] = []
+    has_any = False
+    for topic in data["mavzular"]:
+        b = topic.get("bolim")
+        if b:
+            has_any = True
+            if b not in bolimlar:
+                bolimlar.append(b)
+    return bolimlar if has_any else None
+
+
+def bolimlar_keyboard(subject_key: str) -> InlineKeyboardMarkup:
+    bolimlar = get_bolimlar(subject_key) or []
     buttons = [
-        [
-            InlineKeyboardButton(
-                topic["sarlavha"], callback_data=f"topic:{subject_key}:{i}"
-            )
-        ]
-        for i, topic in enumerate(data["mavzular"])
+        [InlineKeyboardButton(b, callback_data=f"bolim:{subject_key}:{b}")]
+        for b in bolimlar
     ]
     buttons.append([InlineKeyboardButton("⬅️ Fanlarga qaytish", callback_data="back:subjects")])
     return InlineKeyboardMarkup(buttons)
 
 
-def topic_nav_keyboard(subject_key: str) -> InlineKeyboardMarkup:
+def topics_keyboard(subject_key: str, bolim: str | None = None) -> InlineKeyboardMarkup:
+    data = SUBJECTS[subject_key]
+    buttons = []
+    for i, topic in enumerate(data["mavzular"]):
+        if bolim is not None and topic.get("bolim") != bolim:
+            continue
+        buttons.append(
+            [InlineKeyboardButton(topic["sarlavha"], callback_data=f"topic:{subject_key}:{i}")]
+        )
+    if bolim is not None:
+        buttons.append(
+            [InlineKeyboardButton("⬅️ Bo'limlar", callback_data=f"subj:{subject_key}")]
+        )
+    buttons.append([InlineKeyboardButton("\U0001F3E0 Fanlarga qaytish", callback_data="back:subjects")])
+    return InlineKeyboardMarkup(buttons)
+
+
+def topic_nav_keyboard(subject_key: str, bolim: str | None = None) -> InlineKeyboardMarkup:
+    back_cb = f"bolim:{subject_key}:{bolim}" if bolim else f"subj:{subject_key}"
     return InlineKeyboardMarkup(
         [
-            [InlineKeyboardButton("⬅️ Mavzular ro'yxati", callback_data=f"subj:{subject_key}")],
+            [InlineKeyboardButton("⬅️ Mavzular ro'yxati", callback_data=back_cb)],
             [InlineKeyboardButton("\U0001F3E0 Fanlarga qaytish", callback_data="back:subjects")],
         ]
     )
@@ -203,10 +232,31 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         if not subject:
             await query.edit_message_text("Fan topilmadi.")
             return
+        bolimlar = get_bolimlar(subject_key)
+        if bolimlar:
+            await query.edit_message_text(
+                f"\U0001F4DA <b>{subject['nomi']}</b>\n\nBo'limni tanlang:",
+                parse_mode=ParseMode.HTML,
+                reply_markup=bolimlar_keyboard(subject_key),
+            )
+        else:
+            await query.edit_message_text(
+                f"\U0001F4DA <b>{subject['nomi']}</b>\n\nMavzuni tanlang:",
+                parse_mode=ParseMode.HTML,
+                reply_markup=topics_keyboard(subject_key),
+            )
+        return
+
+    if data.startswith("bolim:"):
+        _, subject_key, bolim = data.split(":", 2)
+        subject = SUBJECTS.get(subject_key)
+        if not subject:
+            await query.edit_message_text("Fan topilmadi.")
+            return
         await query.edit_message_text(
-            f"\U0001F4DA <b>{subject['nomi']}</b>\n\nMavzuni tanlang:",
+            f"\U0001F4DA <b>{subject['nomi']} — {bolim}</b>\n\nMavzuni tanlang:",
             parse_mode=ParseMode.HTML,
-            reply_markup=topics_keyboard(subject_key),
+            reply_markup=topics_keyboard(subject_key, bolim=bolim),
         )
         return
 
@@ -218,13 +268,14 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             await query.edit_message_text("Mavzu topilmadi.")
             return
         topic = subject["mavzular"][idx]
+        bolim = topic.get("bolim")
         text = (
             f"\U0001F4D8 <b>{subject['nomi']} — {topic['sarlavha']}</b>\n\n"
             f"<b>\U0001F9E0 Nazariya:</b>\n{topic['nazariya']}\n\n"
             f"<b>✏️ Amaliyot:</b>\n{topic['amaliyot']}"
         )
         await query.edit_message_text(
-            text, parse_mode=ParseMode.HTML, reply_markup=topic_nav_keyboard(subject_key)
+            text, parse_mode=ParseMode.HTML, reply_markup=topic_nav_keyboard(subject_key, bolim=bolim)
         )
         return
 

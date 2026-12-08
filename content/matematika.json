@@ -2,44 +2,172 @@
   "nomi": "Matematika",
   "mavzular": [
     {
-      "sarlavha": "Kvadrat tenglamalar",
-      "nazariya": "Kvadrat tenglama — ax² + bx + c = 0 ko'rinishidagi tenglama (a ≠ 0). Uni yechish uchun diskriminant ishlatiladi: D = b² - 4ac.\n• Agar D > 0 bo'lsa, ikkita ildiz bor: x = (-b ± √D) / 2a\n• Agar D = 0 bo'lsa, bitta ildiz bor: x = -b / 2a\n• Agar D < 0 bo'lsa, haqiqiy ildiz yo'q.",
-      "amaliyot": "Misol: x² - 5x + 6 = 0 tenglamani yeching.\nYechim: a=1, b=-5, c=6\nD = (-5)² - 4·1·6 = 25 - 24 = 1\nx₁ = (5+1)/2 = 3,  x₂ = (5-1)/2 = 2\nJavob: x₁ = 3, x₂ = 2"
+      "sarlavha": "1. Sonlar sistemasi",
+      "nazariya": "Sonlar to'plamlari: Natural sonlar (N) — 1,2,3...; Butun sonlar (Z) — manfiy, nol va natural sonlar; Ratsional sonlar (Q) — kasr ko'rinishida yoziladigan sonlar (m/n); Irratsional sonlar — kasr ko'rinishida yozilmaydigan sonlar (√2, π); Haqiqiy sonlar (R) — ratsional va irratsional sonlar birlashmasi.",
+      "amaliyot": "Misol: √4 qaysi to'plamga tegishli?\nYechim: √4 = 2, demak u natural, butun, ratsional va haqiqiy sonlar to'plamiga tegishli (lekin irratsional emas).",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Hosila (Differensial hisob)",
-      "nazariya": "Funksiyaning hosilasi — uning o'zgarish tezligini ko'rsatadi. Asosiy qoidalar:\n• (xⁿ)' = n·xⁿ⁻¹\n• (C)' = 0 (C — const)\n• (f+g)' = f' + g'\n• (f·g)' = f'·g + f·g'",
-      "amaliyot": "Misol: f(x) = 3x² + 2x - 5 funksiyaning hosilasini toping.\nYechim: f'(x) = 3·2x + 2 = 6x + 2"
+      "sarlavha": "2. Darajali ifodalar va xossalari",
+      "nazariya": "Asosiy xossalar:\n• aⁿ·aᵐ = aⁿ⁺ᵐ\n• aⁿ/aᵐ = aⁿ⁻ᵐ\n• (aⁿ)ᵐ = aⁿᵐ\n• a⁰ = 1 (a≠0)\n• a⁻ⁿ = 1/aⁿ",
+      "amaliyot": "Misol: 2³·2⁴ ni hisoblang.\nYechim: 2³·2⁴ = 2³⁺⁴ = 2⁷ = 128",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Progressiyalar",
-      "nazariya": "Arifmetik progressiya: har bir keyingi had oldingisidan bir xil songa (d — ayirma) farq qiladi: aₙ = a₁ + (n-1)d.\nGeometrik progressiya: har bir keyingi had oldingisiga bir xil songa (q — maxraj) ko'paytiriladi: bₙ = b₁·qⁿ⁻¹.",
-      "amaliyot": "Misol: a₁=3, d=4 bo'lsa, a₅ ni toping.\nYechim: a₅ = 3 + (5-1)·4 = 3+16 = 19"
+      "sarlavha": "3. Ildizli ifodalar",
+      "nazariya": "Arifmetik ildiz xossalari:\n• ⁿ√(ab) = ⁿ√a · ⁿ√b\n• ⁿ√(a/b) = ⁿ√a / ⁿ√b\n• (ⁿ√a)ᵐ = ⁿ√(aᵐ)\n• ᵐ√(ⁿ√a) = ᵐⁿ√a",
+      "amaliyot": "Misol: √12 ni soddalashtiring.\nYechim: √12 = √(4·3) = √4·√3 = 2√3",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Trigonometriya asoslari",
-      "nazariya": "To'g'ri burchakli uchburchakda:\n• sinα = qarama-qarshi tomon / gipotenuza\n• cosα = qo'shni tomon / gipotenuza\n• tgα = sinα / cosα\nAsosiy ayniyat: sin²α + cos²α = 1",
-      "amaliyot": "Misol: sin30° = 0.5 bo'lsa, cos30° ni toping.\nYechim: cos²α = 1 - sin²α = 1 - 0.25 = 0.75\ncos30° = √0.75 ≈ 0.866"
+      "sarlavha": "4. Ko'phadlar va ko'paytuvchilarga ajratish",
+      "nazariya": "Asosiy formulalar:\n• a²-b² = (a-b)(a+b)\n• (a±b)² = a²±2ab+b²\n• a³±b³ = (a±b)(a²∓ab+b²)\n• Umumiy ko'paytuvchini qavsdan chiqarish",
+      "amaliyot": "Misol: x²-9 ni ko'paytuvchilarga ajrating.\nYechim: x²-9 = (x-3)(x+3)",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Logarifm",
-      "nazariya": "Logarifm — darajaga teskari amal: logₐb = x degani aˣ = b degani.\nAsosiy xossalar:\n• logₐ(xy) = logₐx + logₐy\n• logₐ(x/y) = logₐx - logₐy\n• logₐ(xⁿ) = n·logₐx",
-      "amaliyot": "Misol: log₂ 8 ni toping.\nYechim: 2 ni necha darajaga ko'tarsak 8 bo'ladi? 2³=8, demak log₂ 8 = 3"
+      "sarlavha": "5. Ratsional kasrlar bilan amallar",
+      "nazariya": "Kasrlarni qo'shish/ayirish uchun umumiy maxraj topiladi. Ko'paytirish: suratlar o'zaro, maxrajlar o'zaro ko'paytiriladi. Bo'lish: ikkinchi kasrning teskarisiga ko'paytiriladi. Kasr aniqlangan bo'lishi uchun maxraj nolga teng bo'lmasligi kerak (ODZ).",
+      "amaliyot": "Misol: 1/x + 1/(x+1) ni soddalashtiring (x≠0, x≠-1).\nYechim: = (x+1+x) / [x(x+1)] = (2x+1)/[x(x+1)]",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Integral",
-      "nazariya": "Integral — hosilaga teskari amal, funksiyaning boshlang'ich funksiyasini topish. Aniqmas integral: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C.\nAniq integral yordamida egri chiziq ostidagi yuza hisoblanadi.",
-      "amaliyot": "Misol: ∫x² dx ni toping.\nYechim: ∫x² dx = x³/3 + C"
+      "sarlavha": "6. Chiziqli tenglama va tengsizliklar",
+      "nazariya": "Chiziqli tenglama: ax+b=0 → x=-b/a (a≠0). Tengsizlikni yechishda manfiy songa ko'paytirish/bo'lishda belgi teskarisiga o'zgaradi.",
+      "amaliyot": "Misol: 2x-6>0 ni yeching.\nYechim: 2x>6 → x>3",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Ehtimollar nazariyasi asoslari",
-      "nazariya": "Hodisaning ehtimoli: P(A) = qulay natijalar soni / barcha mumkin natijalar soni. Ehtimol har doim 0 bilan 1 orasida bo'ladi (0 ≤ P ≤ 1).",
-      "amaliyot": "Misol: Zarni (kubikni) tashlaganda 5 raqami tushish ehtimolini toping.\nYechim: Qulay natija — 1 ta (faqat 5), barcha natijalar — 6 ta.\nP = 1/6 ≈ 0.167"
+      "sarlavha": "7. Modul ishtirokidagi tenglama va tengsizliklar",
+      "nazariya": "|x| = a (a≥0) tenglamasi x=a yoki x=-a yechimlariga ega. |x|<a tengsizligi -a<x<a ga, |x|>a esa x<-a yoki x>a ga teng kuchli.",
+      "amaliyot": "Misol: |x-2|=5 ni yeching.\nYechim: x-2=5 yoki x-2=-5 → x=7 yoki x=-3",
+      "bolim": "Algebra"
     },
     {
-      "sarlavha": "Vektorlar",
-      "nazariya": "Vektor — yo'nalishi va uzunligi (moduli) bo'lgan kattalik. Vektorlar koordinatalari orqali qo'shiladi: a(x₁,y₁) + b(x₂,y₂) = (x₁+x₂, y₁+y₂). Vektor uzunligi: |a| = √(x²+y²)",
-      "amaliyot": "Misol: a(3,4) vektorining uzunligini toping.\nYechim: |a| = √(3²+4²) = √(9+16) = √25 = 5"
+      "sarlavha": "8. Kvadrat tenglamalar",
+      "nazariya": "Kvadrat tenglama — ax²+bx+c=0 ko'rinishidagi tenglama (a≠0). Diskriminant: D=b²-4ac.\n• D>0: ikkita ildiz x=(-b±√D)/2a\n• D=0: bitta ildiz x=-b/2a\n• D<0: haqiqiy ildiz yo'q\nViyet teoremasi: x₁+x₂=-b/a, x₁·x₂=c/a",
+      "amaliyot": "Misol: x²-5x+6=0 ni yeching.\nYechim: D=25-24=1, x₁=3, x₂=2",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "9. Kvadrat tengsizliklar (interval usuli)",
+      "nazariya": "ax²+bx+c>0 (yoki <0) ko'rinishidagi tengsizlik. Yechish uchun: 1) mos tenglamaning ildizlarini topish, 2) son o'qida belgilash, 3) har bir oraliqda ishorani aniqlash (interval usuli).",
+      "amaliyot": "Misol: x²-5x+6<0 ni yeching.\nYechim: Ildizlar x=2, x=3. Parabola yuqoriga qaragan, demak ildizlar orasida manfiy: 2<x<3",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "10. Tenglamalar sistemasi",
+      "nazariya": "Ikki noma'lumli chiziqli tenglamalar sistemasini yechish usullari: o'rniga qo'yish usuli, qo'shish usuli, grafik usul.",
+      "amaliyot": "Misol: x+y=5, x-y=1 sistemasini yeching.\nYechim: Qo'shish usuli: 2x=6 → x=3, keyin y=5-3=2",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "11. Progressiyalar",
+      "nazariya": "Arifmetik progressiya: aₙ=a₁+(n-1)d, yig'indi Sₙ=n(a₁+aₙ)/2\nGeometrik progressiya: bₙ=b₁·qⁿ⁻¹, yig'indi Sₙ=b₁(qⁿ-1)/(q-1)",
+      "amaliyot": "Misol: a₁=3, d=4 bo'lsa, a₅ va S₅ ni toping.\nYechim: a₅=3+4·4=19; S₅=5(3+19)/2=55",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "12. Funksiya tushunchasi va xossalari",
+      "nazariya": "Funksiya — har bir x qiymatiga yagona y qiymatini mos qo'yuvchi qoida. Xossalari: aniqlanish sohasi, o'sish/kamayish (monotonlik), juft/toq funksiya (f(-x)=f(x) yoki f(-x)=-f(x)), davriylik.",
+      "amaliyot": "Misol: f(x)=x² juft yoki toqmi?\nYechim: f(-x)=(-x)²=x²=f(x) — demak juft funksiya.",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "13. Kvadrat funksiya grafigi",
+      "nazariya": "y=ax²+bx+c funksiyasi parabola grafigini beradi. Uchi (cho'qqisi): x₀=-b/2a. a>0 bo'lsa parabola yuqoriga, a<0 bo'lsa pastga qaraydi.",
+      "amaliyot": "Misol: y=x²-4x+3 parabolaning uchini toping.\nYechim: x₀=-(-4)/2=2, y₀=4-8+3=-1. Uchi: (2,-1)",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "14. Ko'rsatkichli funksiya va tenglamalar",
+      "nazariya": "y=aˣ (a>0, a≠1) ko'rsatkichli funksiya. Tenglamalarni yechishda asoslarni tenglashtirish usuli qo'llaniladi: aˣ=aʸ → x=y.",
+      "amaliyot": "Misol: 2ˣ=8 ni yeching.\nYechim: 2ˣ=2³ → x=3",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "15. Logarifm va logarifmik tenglamalar",
+      "nazariya": "logₐb=x ↔ aˣ=b. Xossalari: logₐ(xy)=logₐx+logₐy; logₐ(x/y)=logₐx-logₐy; logₐ(xⁿ)=n·logₐx. Logarifmik tenglama: logₐf(x)=logₐg(x) → f(x)=g(x) (ODZ hisobga olinadi).",
+      "amaliyot": "Misol: log₂(x)=3 ni yeching.\nYechim: x=2³=8",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "16. Trigonometriya va trigonometrik tenglamalar",
+      "nazariya": "Asosiy ayniyat: sin²α+cos²α=1. tgα=sinα/cosα. Oddiy tenglamalar: sinx=a → x=(-1)ⁿ·arcsin(a)+πn; cosx=a → x=±arccos(a)+2πn",
+      "amaliyot": "Misol: sin30°=0.5 bo'lsa, cos30° ni toping.\nYechim: cos²α=1-0.25=0.75 → cos30°=√0.75≈0.866",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "17. Hosila va funksiyani tekshirish",
+      "nazariya": "Hosila qoidalari: (xⁿ)'=nxⁿ⁻¹, (C)'=0, (f+g)'=f'+g', (fg)'=f'g+fg'. Funksiya hosilasi musbat bo'lgan oraliqda o'sadi, manfiy bo'lgan oraliqda kamayadi. Hosila nolga teng bo'lgan nuqtalar — ekstremum nuqtalari (maksimum/minimum).",
+      "amaliyot": "Misol: f(x)=x³-3x ning ekstremum nuqtalarini toping.\nYechim: f'(x)=3x²-3=0 → x²=1 → x=±1 (ekstremum nuqtalari)",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "18. Integral va yuza hisoblash",
+      "nazariya": "Aniqmas integral — hosilaga teskari amal: ∫xⁿ dx = xⁿ⁺¹/(n+1)+C. Aniq integral ∫[a,b] f(x)dx egri chiziq va Ox o'qi orasidagi yuzani beradi (Nyuton-Leybnits formulasi orqali).",
+      "amaliyot": "Misol: ∫[0,2] x² dx ni hisoblang.\nYechim: = [x³/3] dan 0 dan 2 gacha = 8/3-0 = 8/3",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "19. Kombinatorika",
+      "nazariya": "O'rin almashtirish: Pₙ=n!\nJoylashtirish: Aₙᵏ=n!/(n-k)!\nGuruhlash (kombinatsiya): Cₙᵏ=n!/[k!(n-k)!]",
+      "amaliyot": "Misol: 5 ta kitobdan 2 tasini tanlash necha xil usulda bo'ladi?\nYechim: C₅²=5!/(2!·3!)=10 usul",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "20. Ehtimollar nazariyasi",
+      "nazariya": "Hodisaning ehtimoli: P(A)=qulay natijalar/barcha natijalar. 0≤P(A)≤1. Mustaqil hodisalar ehtimoli ko'paytiriladi: P(A va B)=P(A)·P(B).",
+      "amaliyot": "Misol: Zarni tashlaganda juft son tushish ehtimoli?\nYechim: Qulay natijalar {2,4,6} — 3 ta, barchasi — 6 ta. P=3/6=0.5",
+      "bolim": "Algebra"
+    },
+    {
+      "sarlavha": "21. Uchburchaklar",
+      "nazariya": "Pifagor teoremasi (to'g'ri burchakli uchburchak uchun): a²+b²=c² (c — gipotenuza). Uchburchak yuzasi: S=(1/2)·a·h. Uchburchak burchaklari yig'indisi 180°.",
+      "amaliyot": "Misol: Katetlari 3 va 4 bo'lgan to'g'ri burchakli uchburchakning gipotenuzasini toping.\nYechim: c=√(3²+4²)=√25=5",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "22. To'rtburchaklar",
+      "nazariya": "Parallelogramm yuzasi: S=a·h. Trapetsiya yuzasi: S=(a+b)/2·h (a,b — asoslar). Kvadrat yuzasi: S=a². To'g'ri to'rtburchak yuzasi: S=a·b.",
+      "amaliyot": "Misol: Asoslari 6 va 10, balandligi 4 bo'lgan trapetsiya yuzasini toping.\nYechim: S=(6+10)/2·4=32",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "23. Aylana va doira",
+      "nazariya": "Aylana uzunligi: C=2πr. Doira yuzasi: S=πr². Markaziy burchak yoyga, ichki chizilgan burchak esa yoyning yarmiga teng.",
+      "amaliyot": "Misol: Radiusi 5 bo'lgan doira yuzasini toping (π≈3.14).\nYechim: S=3.14·5²=3.14·25=78.5",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "24. Stereometriya: prizma va piramida",
+      "nazariya": "Prizma hajmi: V=Sₒₖᵤ ·h (asos yuzasi × balandlik). Piramida hajmi: V=(1/3)·Sₒₖᵤ ·h.",
+      "amaliyot": "Misol: Asos yuzasi 12, balandligi 5 bo'lgan piramida hajmini toping.\nYechim: V=(1/3)·12·5=20",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "25. Stereometriya: silindr, konus, shar",
+      "nazariya": "Silindr hajmi: V=πr²h. Konus hajmi: V=(1/3)πr²h. Shar hajmi: V=(4/3)πr³. Shar sirti yuzasi: S=4πr².",
+      "amaliyot": "Misol: Radiusi 3 bo'lgan sharning hajmini toping (π≈3.14).\nYechim: V=(4/3)·3.14·3³=(4/3)·3.14·27≈113",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "26. Vektorlar va koordinatalar metodi",
+      "nazariya": "Vektor koordinatalari orqali qo'shiladi/ayiriladi. Vektor uzunligi: |a|=√(x²+y²). Ikki nuqta orasidagi masofa: d=√[(x₂-x₁)²+(y₂-y₁)²].",
+      "amaliyot": "Misol: A(1,2) va B(4,6) nuqtalari orasidagi masofani toping.\nYechim: d=√[(4-1)²+(6-2)²]=√(9+16)=√25=5",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "27. Analitik geometriya (to'g'ri chiziq tenglamasi)",
+      "nazariya": "To'g'ri chiziq tenglamasi: y=kx+b (k — burchak koeffitsienti, b — Oy o'qini kesib o'tish nuqtasi). Ikki nuqta orqali o'tuvchi to'g'ri chiziq: (y-y₁)/(y₂-y₁)=(x-x₁)/(x₂-x₁).",
+      "amaliyot": "Misol: A(0,2) va B(2,6) nuqtalaridan o'tuvchi to'g'ri chiziq tenglamasini toping.\nYechim: k=(6-2)/(2-0)=2, b=2 → y=2x+2",
+      "bolim": "Geometriya"
+    },
+    {
+      "sarlavha": "28. Statistika asoslari",
+      "nazariya": "O'rta arifmetik qiymat: barcha qiymatlar yig'indisi / qiymatlar soni. Median — tartiblangan qatorning o'rtadagi qiymati. Moda — eng ko'p takrorlangan qiymat.",
+      "amaliyot": "Misol: 2,4,4,6,8 qatorining o'rta arifmetigini toping.\nYechim: (2+4+4+6+8)/5=24/5=4.8",
+      "bolim": "Algebra"
     }
   ]
 }
