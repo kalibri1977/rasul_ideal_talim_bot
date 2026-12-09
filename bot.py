@@ -224,12 +224,25 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
 # ----------------------------------------------------------------------
 
 
-def quiz_question_keyboard(options: list[str]) -> InlineKeyboardMarkup:
+def quiz_question_keyboard(options: list[str], selected: int | None, idx: int, total: int) -> InlineKeyboardMarkup:
+    """Savol variantlari + tanlangan javobni ✅ bilan belgilaydi (javob to'g'ri/noto'g'ri
+    ko'rsatilmaydi — faqat tanlangani qayd etiladi). Pastda oldingi/keyingi savolga o'tish
+    va testni yakunlash tugmalari joylashadi."""
     letters = "ABCD"
-    buttons = [
-        [InlineKeyboardButton(f"{letters[i]}) {opt}", callback_data=f"qz:ans:{i}")]
-        for i, opt in enumerate(options)
-    ]
+    buttons = []
+    for i, opt in enumerate(options):
+        mark = "✅ " if selected == i else ""
+        buttons.append([InlineKeyboardButton(f"{mark}{letters[i]}) {opt}", callback_data=f"qz:select:{i}")])
+
+    nav_row = []
+    if idx > 0:
+        nav_row.append(InlineKeyboardButton("⬅️ Oldingi", callback_data="qz:prev"))
+    if idx < total - 1:
+        nav_row.append(InlineKeyboardButton("Keyingi ➡️", callback_data="qz:next"))
+    if nav_row:
+        buttons.append(nav_row)
+
+    buttons.append([InlineKeyboardButton("\U0001F3C1 Testni yakunlash", callback_data="qz:finish")])
     return InlineKeyboardMarkup(buttons)
 
 
@@ -238,13 +251,16 @@ async def render_quiz_question(query, context: ContextTypes.DEFAULT_TYPE) -> Non
     idx = quiz["idx"]
     qs = quiz["questions"]
     q = qs[idx]
+    answered = sum(1 for a in quiz["answers"] if a is not None)
     text = (
         f"\U0001F4DD <b>{quiz['title']}</b>\n"
-        f"Savol {idx + 1}/{len(qs)}\n\n"
+        f"Savol {idx + 1}/{len(qs)}  (javob berilgan: {answered}/{len(qs)})\n\n"
         f"{q['savol']}"
     )
     await query.edit_message_text(
-        text, parse_mode=ParseMode.HTML, reply_markup=quiz_question_keyboard(q["variantlar"])
+        text,
+        parse_mode=ParseMode.HTML,
+        reply_markup=quiz_question_keyboard(q["variantlar"], quiz["answers"][idx], idx, len(qs)),
     )
 
 
@@ -266,8 +282,8 @@ async def start_quiz(
         return
     context.user_data["quiz"] = {
         "questions": questions,
+        "answers": [None] * len(questions),
         "idx": 0,
-        "score": 0,
         "title": title,
         "return_cb": return_cb,
         "restart_cb": restart_cb or return_cb,
@@ -318,14 +334,14 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         if not subject:
             await query.edit_message_text("Yo'nalish topilmadi.")
             return
+        # Haqiqiy attestatsiya imtihoniga o'xshab, savollar ARALASHTIRILMAYDI — baza
+        # ichidagi tabiiy tartibda (1-dan boshlab) ketma-ket beriladi.
         subj_questions = list(subject.get("savollar", []))
-        random.shuffle(subj_questions)
         subj_part = subj_questions[:EXAM_SUBJECT_COUNT]
 
         ped_part = []
         if pedagogika:
             ped_questions = list(pedagogika.get("savollar", []))
-            random.shuffle(ped_questions)
             ped_part = ped_questions[:EXAM_PEDAGOGIKA_COUNT]
 
         combined = subj_part + ped_part
@@ -345,7 +361,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         )
         return
 
-    if data.startswith("qz:ans:"):
+    if data.startswith("qz:select:"):
         quiz = context.user_data.get("quiz")
         if not quiz:
             await query.edit_message_text(
@@ -354,26 +370,24 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             return
         selected = int(data.split(":", 2)[2])
         idx = quiz["idx"]
-        q = quiz["questions"][idx]
-        correct_idx = q["javob"]
-        letters = "ABCD"
-        if selected == correct_idx:
-            quiz["score"] += 1
-            feedback = "✅ To'g'ri!"
-        else:
-            correct_text = q["variantlar"][correct_idx]
-            feedback = f"❌ Noto'g'ri.\nTo'g'ri javob: {letters[correct_idx]}) {correct_text}"
-        quiz["idx"] += 1
-        is_last = quiz["idx"] >= len(quiz["questions"])
-        next_label = "\U0001F4CA Natijani ko'rish" if is_last else "➡️ Keyingi savol"
-        text = f"{feedback}\n\n(Hozirgi natija: {quiz['score']}/{quiz['idx']})"
-        await query.edit_message_text(
-            text,
-            parse_mode=ParseMode.HTML,
-            reply_markup=InlineKeyboardMarkup(
-                [[InlineKeyboardButton(next_label, callback_data="qz:next")]]
-            ),
-        )
+        quiz["answers"][idx] = selected
+        # Javobni darhol to'g'ri/noto'g'ri deb ko'rsatmaymiz — faqat belgilaymiz va
+        # (oxirgi savol bo'lmasa) keyingisiga o'tamiz, xohlasa foydalanuvchi "Oldingi"
+        # tugmasi orqali qaytib javobini qayta ko'rib chiqishi mumkin.
+        if idx < len(quiz["questions"]) - 1:
+            quiz["idx"] += 1
+        await render_quiz_question(query, context)
+        return
+
+    if data == "qz:prev":
+        quiz = context.user_data.get("quiz")
+        if not quiz:
+            await query.edit_message_text(
+                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            )
+            return
+        quiz["idx"] = max(0, quiz["idx"] - 1)
+        await render_quiz_question(query, context)
         return
 
     if data == "qz:next":
@@ -383,29 +397,42 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
                 "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
             )
             return
-        if quiz["idx"] >= len(quiz["questions"]):
-            score = quiz["score"]
-            total = len(quiz["questions"])
-            pct = round(100 * score / total) if total else 0
-            text = (
-                f"\U0001F3C1 <b>Test yakunlandi!</b>\n\n"
-                f"Natija: {score}/{total} ({pct}%)"
-            )
-            return_cb = quiz["return_cb"]
-            restart_cb = quiz["restart_cb"]
-            context.user_data.pop("quiz", None)
+        quiz["idx"] = min(len(quiz["questions"]) - 1, quiz["idx"] + 1)
+        await render_quiz_question(query, context)
+        return
+
+    if data == "qz:finish":
+        quiz = context.user_data.get("quiz")
+        if not quiz:
             await query.edit_message_text(
-                text,
-                parse_mode=ParseMode.HTML,
-                reply_markup=InlineKeyboardMarkup(
-                    [
-                        [InlineKeyboardButton("\U0001F504 Qayta urinish", callback_data=restart_cb)],
-                        [InlineKeyboardButton("⬅️ Orqaga", callback_data=return_cb)],
-                    ]
-                ),
+                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
             )
-        else:
-            await render_quiz_question(query, context)
+            return
+        qs = quiz["questions"]
+        answers = quiz["answers"]
+        score = sum(1 for i, q in enumerate(qs) if answers[i] == q["javob"])
+        unanswered = sum(1 for a in answers if a is None)
+        total = len(qs)
+        pct = round(100 * score / total) if total else 0
+        text = (
+            f"\U0001F3C1 <b>Test yakunlandi!</b>\n\n"
+            f"Natija: {score}/{total} ({pct}%)"
+        )
+        if unanswered:
+            text += f"\nJavob berilmagan savollar: {unanswered} ta (noto'g'ri deb hisoblandi)"
+        return_cb = quiz["return_cb"]
+        restart_cb = quiz["restart_cb"]
+        context.user_data.pop("quiz", None)
+        await query.edit_message_text(
+            text,
+            parse_mode=ParseMode.HTML,
+            reply_markup=InlineKeyboardMarkup(
+                [
+                    [InlineKeyboardButton("\U0001F504 Qayta urinish", callback_data=restart_cb)],
+                    [InlineKeyboardButton("⬅️ Orqaga", callback_data=return_cb)],
+                ]
+            ),
+        )
         return
 
 
