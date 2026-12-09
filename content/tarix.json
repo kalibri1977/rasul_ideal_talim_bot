@@ -1,45 +1,18 @@
 {
   "nomi": "Tarix",
-  "mavzular": [
-    {
-      "sarlavha": "Amir Temur davlati",
-      "nazariya": "Amir Temur (1336-1405) Movarounnahrda markazlashgan davlat barpo etdi va poytaxt Samarqand shahrini jahon ilm-fan va madaniyat markaziga aylantirdi. Uning saltanati O'rta Osiyodan Hindistongacha, Old Osiyogacha cho'zilgan.",
-      "amaliyot": "Savol: Amir Temur qaysi shaharni poytaxt qilgan?\nJavob: Samarqand."
-    },
-    {
-      "sarlavha": "Mustaqillik yillari",
-      "nazariya": "O'zbekiston Respublikasi 1991-yil 31-avgustda mustaqilligini e'lon qildi. Bu kun 'Mustaqillik kuni' sifatida nishonlanadi va O'zbekiston tarixida yangi davr boshlanishini anglatadi.",
-      "amaliyot": "Savol: O'zbekiston mustaqilligini qachon e'lon qilgan?\nJavob: 1991-yil 31-avgust."
-    },
-    {
-      "sarlavha": "Ikkinchi jahon urushi",
-      "nazariya": "1939-1945-yillarda bo'lib o'tgan Ikkinchi jahon urushi insoniyat tarixidagi eng yirik va qonli urush bo'ldi. Urush 1945-yil 2-sentabrda Yaponiyaning taslim bo'lishi bilan yakunlandi.",
-      "amaliyot": "Savol: Ikkinchi jahon urushi necha yil davom etgan?\nJavob: 6 yil (1939-1945)."
-    },
-    {
-      "sarlavha": "Qadimgi Xorazm va Sug'd davlatlari",
-      "nazariya": "Xorazm va Sug'd — Markaziy Osiyoning eng qadimgi davlatlaridan bo'lib, Buyuk Ipak yo'lida muhim o'rin tutgan. Sug'd davlatining markazi Samarqand, Xorazmniki esa hozirgi Xorazm vohasida bo'lgan.",
-      "amaliyot": "Savol: Buyuk Ipak yo'li nima uchun muhim ahamiyatga ega edi?\nJavob: Sharq va G'arb o'rtasida savdo, madaniyat va g'oyalar almashinuviga xizmat qilgan."
-    },
-    {
-      "sarlavha": "Mirzo Ulug'bek davri",
-      "nazariya": "Mirzo Ulug'bek (1394-1449) — Amir Temur nabirasi, buyuk olim va hukmdor. Samarqandda rasadxona qurdirib, yulduzlar jadvalini (Ziji jadidi Ko'ragoniy) tuzdi, bu astronomiya fanida katta hissa bo'ldi.",
-      "amaliyot": "Savol: Ulug'bek qaysi shaharda rasadxona qurgan?\nJavob: Samarqandda."
-    },
-    {
-      "sarlavha": "Birinchi jahon urushi",
-      "nazariya": "1914-1918-yillarda bo'lib o'tgan Birinchi jahon urushi ikki yirik ittifoq (Antanta va Markaziy davlatlar) o'rtasida kechdi va dunyo xaritasini tubdan o'zgartirdi.",
-      "amaliyot": "Savol: Birinchi jahon urushi qaysi yillarda bo'lib o'tgan?\nJavob: 1914-1918-yillarda."
-    },
-    {
-      "sarlavha": "Jadidchilik harakati",
-      "nazariya": "XX asr boshida Turkistonda jadidchilik harakati yuzaga keldi — ma'rifatparvarlar yangi usul maktablari ochish, ta'lim va jamiyatni isloh qilish orqali xalqni uyg'otishga harakat qilishdi.",
-      "amaliyot": "Savol: Jadidlarning asosiy maqsadi nima edi?\nJavob: Xalqni ma'rifat, zamonaviy ta'lim orqali uyg'otish va jamiyatni isloh qilish."
-    },
-    {
-      "sarlavha": "O'zbekiston SSR davri",
-      "nazariya": "1924-yilda milliy-hududiy chegaralanish natijasida O'zbekiston SSR tashkil topdi va 1991-yilgacha Sovet Ittifoqi tarkibida bo'ldi. Bu davrda sanoatlashtirish, paxtachilik va ta'lim sohasida katta o'zgarishlar yuz berdi.",
-      "amaliyot": "Savol: O'zbekiston SSR qachon tashkil topgan?\nJavob: 1924-yilda."
-    }
+  "savollar": [
+    {"savol": "Amir Temur davlatining poytaxti qaysi shahar edi?", "variantlar": ["Buxoro", "Samarqand", "Xiva", "Qo'qon"], "javob": 1},
+    {"savol": "Amir Temur qaysi yillarda yashagan?", "variantlar": ["1336-1405", "1241-1301", "1405-1447", "1300-1370"], "javob": 0},
+    {"savol": "O'zbekiston qachon mustaqillikni e'lon qilgan?", "variantlar": ["1990-yil 20-iyun", "1991-yil 31-avgust", "1992-yil 8-dekabr", "1989-yil 1-yanvar"], "javob": 1},
+    {"savol": "Ikkinchi jahon urushi qaysi yillarda bo'lgan?", "variantlar": ["1914-1918", "1939-1945", "1941-1945", "1936-1940"], "javob": 1},
+    {"savol": "Ikkinchi jahon urushi qachon yakunlangan (Yaponiyaning taslim bo'lishi)?", "variantlar": ["1945-yil 9-may", "1945-yil 2-sentabr", "1944-yil 1-yanvar", "1946-yil 3-mart"], "javob": 1},
+    {"savol": "Sug'd davlatining markazi qaysi shahar edi?", "variantlar": ["Buxoro", "Samarqand", "Xiva", "Marg'ilon"], "javob": 1},
+    {"savol": "Buyuk Ipak yo'li nima uchun ahamiyatli edi?", "variantlar": ["Faqat harbiy maqsadda", "Savdo va madaniy almashinuv uchun", "Faqat diniy maqsadda", "Faqat sayohat uchun"], "javob": 1},
+    {"savol": "Mirzo Ulug'bek qaysi sohada mashhur bo'lgan?", "variantlar": ["Tibbiyot", "Astronomiya", "Harbiy san'at", "Adabiyot"], "javob": 1},
+    {"savol": "Ulug'bek rasadxonasi qaysi shaharda qurilgan?", "variantlar": ["Buxoro", "Samarqand", "Termiz", "Andijon"], "javob": 1},
+    {"savol": "Birinchi jahon urushi qaysi yillarda bo'lgan?", "variantlar": ["1914-1918", "1904-1905", "1939-1945", "1917-1920"], "javob": 0},
+    {"savol": "Jadidlarning asosiy maqsadi nima edi?", "variantlar": ["Urush qilish", "Xalqni ma'rifat orqali uyg'otish", "Savdo rivojlantirish", "Dehqonchilik"], "javob": 1},
+    {"savol": "O'zbekiston SSR qachon tashkil topgan?", "variantlar": ["1917-yil", "1924-yil", "1936-yil", "1941-yil"], "javob": 1},
+    {"savol": "O'zbekiston SSR qachongacha Sovet Ittifoqi tarkibida bo'lgan?", "variantlar": ["1985-yilgacha", "1991-yilgacha", "2000-yilgacha", "1980-yilgacha"], "javob": 1}
   ]
 }

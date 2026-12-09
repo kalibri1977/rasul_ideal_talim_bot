@@ -1,45 +1,24 @@
 {
   "nomi": "Fizika",
-  "mavzular": [
-    {
-      "sarlavha": "Nyutonning harakat qonunlari",
-      "nazariya": "1-qonun (inersiya): agar jismga tashqi kuch ta'sir qilmasa, u tinch holatda yoki to'g'ri chiziqli tekis harakatda qoladi.\n2-qonun: F = m·a (kuch massa va tezlanish ko'paytmasiga teng).\n3-qonun: ikkita jism o'zaro ta'sirlashganda, ular bir xil kattalikdagi, qarama-qarshi yo'nalgan kuch bilan ta'sir qiladi.",
-      "amaliyot": "Misol: massasi 10 kg bo'lgan jismga 20 N kuch ta'sir qilsa, tezlanishi qancha?\nYechim: a = F/m = 20/10 = 2 m/s²"
-    },
-    {
-      "sarlavha": "Elektr toki",
-      "nazariya": "Om qonuni: I = U/R (tok kuchi kuchlanishga to'g'ri, qarshilikka teskari proporsional).\nQuvvat: P = U·I = I²·R",
-      "amaliyot": "Misol: U=12V, R=4 Ohm bo'lsa, tok kuchini toping.\nYechim: I = 12/4 = 3 A"
-    },
-    {
-      "sarlavha": "Mexanik energiya",
-      "nazariya": "Kinetik energiya: Eₖ = mv²/2\nPotensial energiya: Eₚ = mgh\nEnergiyaning saqlanish qonuni: yopiq sistemada to'liq mexanik energiya o'zgarmas qoladi (ishqalanish hisobga olinmaganda).",
-      "amaliyot": "Misol: massasi 2 kg jism 5 m/s tezlik bilan harakatlanmoqda. Kinetik energiyasini toping.\nYechim: Eₖ = 2·5²/2 = 25 J"
-    },
-    {
-      "sarlavha": "Termodinamika asoslari",
-      "nazariya": "Termodinamikaning 1-qonuni: sistemaga berilgan issiqlik miqdori ichki energiya o'zgarishi va sistema bajargan ishga sarflanadi: Q = ΔU + A.\nIssiqlik miqdori: Q = cmΔt (c — solishtirma issiqlik sig'imi).",
-      "amaliyot": "Misol: 2 kg suvni 10°C dan 30°C gacha isitish uchun kerak bo'lgan issiqlik miqdorini toping (c=4200 J/kg·°C).\nYechim: Q = 4200·2·(30-10) = 4200·2·20 = 168000 J"
-    },
-    {
-      "sarlavha": "Mexanik tebranishlar va to'lqinlar",
-      "nazariya": "Tebranish — jismning muvozanat holati atrofidagi takrorlanuvchi harakati. Davr (T) — bir to'liq tebranish vaqti, chastota (f) — 1 soniyadagi tebranishlar soni: f = 1/T.\nMatematik mayatnik davri: T = 2π√(l/g)",
-      "amaliyot": "Misol: Mayatnik uzunligi 1 m bo'lsa, davrini toping (g=10 m/s²).\nYechim: T = 2π√(1/10) ≈ 2·3.14·0.316 ≈ 1.98 s"
-    },
-    {
-      "sarlavha": "Yorug'lik (optika)",
-      "nazariya": "Yorug'likning qaytish qonuni: tushish burchagi qaytish burchagiga teng. Sinish qonuni: yorug'lik bir muhitdan ikkinchisiga o'tganda yo'nalishini o'zgartiradi (sinish ko'rsatkichi n orqali).",
-      "amaliyot": "Savol: Tekis oynaga 30° burchak bilan tushgan nur qanday burchak bilan qaytadi?\nJavob: 30° (tushish burchagi = qaytish burchagi)."
-    },
-    {
-      "sarlavha": "Elektromagnit induksiya",
-      "nazariya": "Faradey qonuni: o'tkazgichdan o'tayotgan magnit oqimi o'zgarsa, unda EYUK (elektr yurituvchi kuch) hosil bo'ladi. Bu hodisa generatorlar ishlash prinsipiga asoslangan.",
-      "amaliyot": "Savol: Elektromagnit induksiya hodisasi qayerda qo'llaniladi?\nJavob: Elektr generatorlari, transformatorlar va induksion isitgichlarda."
-    },
-    {
-      "sarlavha": "Atom va yadro fizikasi asoslari",
-      "nazariya": "Atom yadrosi protonlar (musbat zaryad) va neytronlardan (zaryadsiz) tashkil topgan. Massa soni (A) = protonlar + neytronlar soni. Radioaktivlik — beqaror yadrolarning o'z-o'zidan parchalanishi.",
-      "amaliyot": "Savol: Uglerod atomida 6 ta proton va 6 ta neytron bo'lsa, massa sonini toping.\nJavob: A = 6+6 = 12"
-    }
+  "savollar": [
+    {"savol": "Nyutonning 2-qonuni formulasi qaysi?", "variantlar": ["F=ma", "F=mv", "F=m/a", "F=ma²"], "javob": 0},
+    {"savol": "Jismga tashqi kuch ta'sir qilmasa, u qanday harakatda bo'ladi (1-qonun)?",
+     "variantlar": ["Tezlanuvchi harakatda", "Tinch holatda yoki to'g'ri chiziqli tekis harakatda", "Aylanma harakatda", "To'xtaydi"], "javob": 1},
+    {"savol": "Om qonuni formulasi?", "variantlar": ["I=U/R", "I=U·R", "I=U+R", "I=R/U"], "javob": 0},
+    {"savol": "Elektr quvvati formulasi?", "variantlar": ["P=U/I", "P=U·I", "P=I/U", "P=U-I"], "javob": 1},
+    {"savol": "Kinetik energiya formulasi?", "variantlar": ["E=mgh", "E=mv²/2", "E=mv", "E=m/v"], "javob": 1},
+    {"savol": "Potensial energiya formulasi?", "variantlar": ["E=mgh", "E=mv²/2", "E=ma", "E=Fs"], "javob": 0},
+    {"savol": "Termodinamikaning 1-qonuni formulasi?", "variantlar": ["Q=ΔU+A", "Q=ΔU-A", "Q=A-ΔU", "Q=ΔU·A"], "javob": 0},
+    {"savol": "Issiqlik miqdori formulasi?", "variantlar": ["Q=cm/Δt", "Q=cmΔt", "Q=c/mΔt", "Q=c+mΔt"], "javob": 1},
+    {"savol": "Chastota va davr orasidagi bog'lanish qanday?", "variantlar": ["f=T", "f=1/T", "f=T²", "f=2T"], "javob": 1},
+    {"savol": "Matematik mayatnik davri formulasi?", "variantlar": ["T=2π√(l/g)", "T=2πlg", "T=√(l/g)", "T=2π(l/g)"], "javob": 0},
+    {"savol": "Yorug'likning qaytish qonuniga ko'ra:", "variantlar": ["Tushish burchagi qaytish burchagidan katta", "Tushish burchagi qaytish burchagiga teng", "Tushish burchagi qaytish burchagidan kichik", "Bog'liqlik yo'q"], "javob": 1},
+    {"savol": "Yorug'likning bir muhitdan ikkinchisiga o'tishda yo'nalishini o'zgartirishi qanday ataladi?",
+     "variantlar": ["Qaytish", "Sinish", "Difraksiya", "Interferensiya"], "javob": 1},
+    {"savol": "Elektromagnit induksiya qaysi qonunga asoslangan?", "variantlar": ["Om qonuni", "Faradey qonuni", "Nyuton qonuni", "Pifagor teoremasi"], "javob": 1},
+    {"savol": "Elektromagnit induksiya hodisasi qayerda qo'llaniladi?",
+     "variantlar": ["Faqat soatlarda", "Generator va transformatorlarda", "Faqat batareyalarda", "Faqat lampalarda"], "javob": 1},
+    {"savol": "Massa soni (A) nimaga teng?", "variantlar": ["Faqat protonlar soniga", "Faqat neytronlar soniga", "Protonlar+neytronlar soniga", "Elektronlar soniga"], "javob": 2},
+    {"savol": "Radioaktivlik nima?", "variantlar": ["Yadroning barqarorligi", "Beqaror yadrolarning o'z-o'zidan parchalanishi", "Elektronlarning harakati", "Protonlarning parchalanishi"], "javob": 1}
   ]
 }

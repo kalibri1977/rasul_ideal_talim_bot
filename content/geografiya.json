@@ -1,40 +1,14 @@
 {
   "nomi": "Geografiya",
-  "mavzular": [
-    {
-      "sarlavha": "Yer qobig'i va materiklar",
-      "nazariya": "Yer yuzasida 6 ta materik mavjud: Yevrosiyo, Afrika, Shimoliy Amerika, Janubiy Amerika, Antarktida, Avstraliya. Eng katta materik — Yevrosiyo, eng kichigi — Avstraliya.",
-      "amaliyot": "Savol: Eng katta materik qaysi?\nJavob: Yevrosiyo."
-    },
-    {
-      "sarlavha": "Iqlim turlari",
-      "nazariya": "Asosiy iqlim turlari: ekvatorial, tropik, subtropik, mo''tadil, subarktik va arktik. Iqlim quyosh issiqligi, havo massalari va relyefga bog'liq holda shakllanadi.",
-      "amaliyot": "Savol: O'zbekiston qaysi iqlim mintaqasida joylashgan?\nJavob: Mo''tadil (keskin kontinental) iqlim mintaqasida."
-    },
-    {
-      "sarlavha": "O'zbekiston geografiyasi",
-      "nazariya": "O'zbekiston Markaziy Osiyoda joylashgan, dengizga chiqish imkoni yo'q (ikki marta quruqlikka o'ralgan davlat). Asosiy daryolari: Amudaryo va Sirdaryo.",
-      "amaliyot": "Savol: O'zbekistonning asosiy ikkita daryosi qaysilar?\nJavob: Amudaryo va Sirdaryo."
-    },
-    {
-      "sarlavha": "Aholi geografiyasi (demografiya)",
-      "nazariya": "Demografiya — aholi soni, tarkibi va joylashuvini o'rganadigan fan. Tug'ilish va o'lim ko'rsatkichlari farqi tabiiy o'sishni belgilaydi. Aholi zich joylashgan hududlar odatda qulay iqlim va suv resurslariga ega bo'ladi.",
-      "amaliyot": "Savol: Nima uchun daryo vodiylarida aholi zich joylashgan?\nJavob: Suv resurslari mavjudligi, qishloq xo'jaligi uchun qulay tuproq va transport imkoniyatlari tufayli."
-    },
-    {
-      "sarlavha": "Tabiiy resurslar",
-      "nazariya": "Tabiiy resurslar tiklanadigan (o'rmon, suv, tuproq) va tiklanmaydigan (neft, ko'mir, tabiiy gaz, metallar) turlarga bo'linadi. Ulardan oqilona foydalanish atrof-muhitni asrash uchun muhim.",
-      "amaliyot": "Savol: Neft tiklanadigan resursmi yoki tiklanmaydiganmi?\nJavob: Tiklanmaydigan resurs — hosil bo'lishi millionlab yillarni talab qiladi."
-    },
-    {
-      "sarlavha": "Dunyo okeanlari va dengizlari",
-      "nazariya": "Yer yuzasida 4 ta asosiy okean mavjud: Tinch okean (eng katta), Atlantika okeani, Hind okeani, Shimoliy Muz okeani (eng kichik). Okeanlar Yer yuzasining taxminan 71% ini egallaydi.",
-      "amaliyot": "Savol: Dunyodagi eng katta okean qaysi?\nJavob: Tinch okean."
-    },
-    {
-      "sarlavha": "Sanoat geografiyasi",
-      "nazariya": "Sanoat tarmoqlari xomashyo manbalari, energiya resurslari va iste'mol bozoriga yaqinligiga qarab joylashadi. Og'ir sanoat (metallurgiya, mashinasozlik) va yengil sanoat (to'qimachilik, oziq-ovqat) farqlanadi.",
-      "amaliyot": "Savol: Nima uchun to'qimachilik korxonalari paxta yetishtiriladigan hududlarga yaqin joylashtiriladi?\nJavob: Xomashyo (paxta) tashish xarajatlarini kamaytirish uchun."
-    }
+  "savollar": [
+    {"savol": "Nechta materik mavjud?", "variantlar": ["5", "6", "7", "4"], "javob": 1},
+    {"savol": "Eng katta materik qaysi?", "variantlar": ["Afrika", "Yevrosiyo", "Shimoliy Amerika", "Avstraliya"], "javob": 1},
+    {"savol": "O'zbekiston qaysi iqlim mintaqasida joylashgan?", "variantlar": ["Tropik", "Ekvatorial", "Mo''tadil (keskin kontinental)", "Subarktik"], "javob": 2},
+    {"savol": "O'zbekistonning asosiy ikkita daryosi qaysilar?", "variantlar": ["Nil va Amazonka", "Amudaryo va Sirdaryo", "Volga va Don", "Dunay va Reyn"], "javob": 1},
+    {"savol": "Demografiya nimani o'rganadi?", "variantlar": ["Iqlimni", "Aholi sonini va tarkibini", "Tog' jinslarini", "Dengiz oqimlarini"], "javob": 1},
+    {"savol": "Neft qanday resurs turiga kiradi?", "variantlar": ["Tiklanadigan", "Tiklanmaydigan", "Cheksiz", "Sun'iy"], "javob": 1},
+    {"savol": "Eng katta okean qaysi?", "variantlar": ["Atlantika", "Tinch okean", "Hind okeani", "Shimoliy Muz okeani"], "javob": 1},
+    {"savol": "To'qimachilik korxonalari odatda qayerga yaqin joylashtiriladi?", "variantlar": ["Dengiz portlariga", "Paxta yetishtiriladigan hududlarga", "Tog' hududlariga", "Cho'l hududlariga"], "javob": 1},
+    {"savol": "Yer yuzasining necha foizini okeanlar egallaydi (taxminan)?", "variantlar": ["51%", "61%", "71%", "81%"], "javob": 2}
   ]
 }

@@ -1,45 +1,17 @@
 {
   "nomi": "Ona tili va adabiyot",
-  "mavzular": [
-    {
-      "sarlavha": "Gap bo'laklari",
-      "nazariya": "Gap bosh va ikkinchi darajali bo'laklardan iborat:\n• Bosh bo'laklar: ega va kesim\n• Ikkinchi darajali bo'laklar: aniqlovchi, to'ldiruvchi, hol",
-      "amaliyot": "Misol: 'Aqlli o'quvchi darsni tez tushundi.' gapida:\nEga — o'quvchi, Kesim — tushundi, Aniqlovchi — aqlli, Hol — tez"
-    },
-    {
-      "sarlavha": "So'z turkumlari",
-      "nazariya": "O'zbek tilida so'zlar quyidagi turkumlarga bo'linadi: ot, sifat, son, olmosh, fe'l, ravish, yordamchi so'z turkumlari (ko'makchi, bog'lovchi, yuklama).",
-      "amaliyot": "Misol: 'Chiroyli' — sifat, 'besh' — son, 'u' — olmosh, 'yozmoq' — fe'l."
-    },
-    {
-      "sarlavha": "Alisher Navoiy ijodi",
-      "nazariya": "Alisher Navoiy (1441-1501) — o'zbek adabiyotining buyuk namoyandasi. Uning 'Xamsa' asari besh dostondan iborat: Hayrat ul-abror, Farhod va Shirin, Layli va Majnun, Sab'ai sayyor, Saddi Iskandariy.",
-      "amaliyot": "Savol: 'Xamsa' nechta dostondan iborat?\nJavob: Besh (5) ta doston."
-    },
-    {
-      "sarlavha": "Qo'shma gaplar",
-      "nazariya": "Qo'shma gap ikki yoki undan ortiq sodda gapdan tashkil topadi:\n• Bog'langan qo'shma gap — bog'lovchilar yordamida bog'lanadi (va, lekin, ammo)\n• Ergashgan qo'shma gap — bosh va ergash gapdan iborat (agar, chunki, -sa)",
-      "amaliyot": "Misol: 'Yomg'ir yog'di, shuning uchun biz uyda qoldik.' — bu bog'langan qo'shma gap, sabab-natija munosabatini bildiradi."
-    },
-    {
-      "sarlavha": "Imlo qoidalari",
-      "nazariya": "Asosiy imlo qoidalari:\n• Gap bosh harf bilan boshlanadi va nuqta, so'roq yoki undov belgisi bilan tugaydi\n• Atoqli otlar (ism, joy nomlari) bosh harf bilan yoziladi\n• Qo'shma so'zlar qoidaga ko'ra chiziqcha bilan yoki qo'shib yoziladi",
-      "amaliyot": "Misol: 'toshkent shahrida yashayman' jumlasini to'g'rilang.\nJavob: 'Toshkent shahrida yashayman.' (atoqli ot bosh harf bilan, gap boshi bosh harf bilan)"
-    },
-    {
-      "sarlavha": "Abdulla Qodiriy ijodi",
-      "nazariya": "Abdulla Qodiriy (1894-1938) — o'zbek romanchiligining asoschisi. Uning 'O'tkan kunlar' asari o'zbek adabiyotidagi birinchi roman hisoblanadi va Otabek hamda Kumush sevgisi haqida hikoya qiladi.",
-      "amaliyot": "Savol: O'zbek adabiyotidagi birinchi roman qaysi?\nJavob: Abdulla Qodiriyning 'O'tkan kunlar' asari."
-    },
-    {
-      "sarlavha": "Badiiy tasvir vositalari",
-      "nazariya": "• O'xshatish — bir narsani boshqasiga qiyoslash ('yulduzdek yarqiragan')\n• Metafora — ko'chma ma'noda ishlatilgan so'z ('ko'zlari olov')\n• Mubolag'a — kuchaytirib ifodalash ('dengizdek ko'z yoshi')",
-      "amaliyot": "Misol: 'Uning so'zlari asaldek shirin edi' gapida qaysi tasvir vositasi ishlatilgan?\nJavob: O'xshatish (-dek qo'shimchasi orqali)."
-    },
-    {
-      "sarlavha": "Fonetika — unli va undosh tovushlar",
-      "nazariya": "O'zbek tilida 6 ta unli (a, i, o, u, e, o') va qolgan harflar undosh tovushlarni bildiradi. Unlilar bo'g'in hosil qiladi, undoshlar esa unlilar bilan birga bo'g'in tuzadi.",
-      "amaliyot": "Misol: 'kitob' so'zida nechta bo'g'in bor?\nYechim: ki-tob — 2 ta bo'g'in (unlilar soni bo'yicha: i, o — 2 ta)"
-    }
+  "savollar": [
+    {"savol": "Gapning bosh bo'laklari qaysilar?", "variantlar": ["Aniqlovchi, hol", "Ega, kesim", "To'ldiruvchi, hol", "Barcha ikkinchi darajali bo'laklar"], "javob": 1},
+    {"savol": "'Tez' so'zi gapda qanday bo'lak bo'lib keladi?", "variantlar": ["Ega", "Kesim", "Hol", "Aniqlovchi"], "javob": 2},
+    {"savol": "'Chiroyli' so'zi qaysi turkumga kiradi?", "variantlar": ["Ot", "Sifat", "Son", "Fe'l"], "javob": 1},
+    {"savol": "'Yozmoq' so'zi qaysi turkumga kiradi?", "variantlar": ["Ot", "Sifat", "Fe'l", "Ravish"], "javob": 2},
+    {"savol": "Alisher Navoiyning 'Xamsa' asari nechta dostondan iborat?", "variantlar": ["3", "4", "5", "6"], "javob": 2},
+    {"savol": "Alisher Navoiy qaysi asrda yashagan?", "variantlar": ["XIV-XV asr", "XV-XVI asr", "XVI-XVII asr", "XIII asr"], "javob": 1},
+    {"savol": "Ergashgan qo'shma gapda qanday bog'lovchi/qo'shimcha ishlatiladi?", "variantlar": ["va, lekin", "agar, chunki, -sa", "yoki, ham", "ammo, biroq"], "javob": 1},
+    {"savol": "Atoqli otlar qanday yoziladi?", "variantlar": ["Kichik harf bilan", "Bosh harf bilan", "Qavs ichida", "Tire bilan"], "javob": 1},
+    {"savol": "O'zbek adabiyotidagi birinchi roman qaysi?", "variantlar": ["Mehrobdan chayon", "O'tkan kunlar", "Sarob", "Qutlug' qon"], "javob": 1},
+    {"savol": "'O'tkan kunlar' romani kim tomonidan yozilgan?", "variantlar": ["Cho'lpon", "Abdulla Qodiriy", "Abdulla Oripov", "Oybek"], "javob": 1},
+    {"savol": "'Yulduzdek yarqiragan ko'zlar' iborasida qaysi tasvir vositasi ishlatilgan?", "variantlar": ["Metafora", "O'xshatish", "Mubolag'a", "Jonlantirish"], "javob": 1},
+    {"savol": "O'zbek tilida nechta unli tovush bor?", "variantlar": ["5", "6", "7", "8"], "javob": 1}
   ]
 }
