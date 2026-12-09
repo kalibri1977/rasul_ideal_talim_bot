@@ -350,6 +350,506 @@
         "Ha, kesim hisoblanadi"
       ],
       "javob": 1
+    },
+    {
+      "savol": "PAXTA (matn asosida):\n\"Paxta – g'o'zaning tola va chigitdan iborat asosiy mahsuloti... Paxta tolaning yo'g'on-ingichkaligi, uzun-qisqaligiga qarab narxlanadi... 5 sanoat naviga bo'linadi... Inson aynan qachondan paxta tolasini ishlata boshlaganligi aniqlanmagan. Paxta yetishtirish Hindiston va Pokistonning Indus vodiysida boshlangan... O'rta Osiyoda paxtachilik madaniyati VI-VII asrlardan boshlab mavjud... Bular ichida (SSSRda) O'zbekiston yalpi hosil va paxta maydoni jihatidan birinchi o'rinda turgan... Paxta tolasidan aviatsiya, parashyut... ishlab chiqariladi... Qadimiy Rimdagi legionerlar doimiy ravishda paxtadan tikilgan kiyimda yurishgan.\"\n\n1. Matn mazmuniga mos noto'g'ri ifodalangan ma'lumotni aniqlang.",
+      "variantlar": [
+        "Qishloq xo'jaligida paxta qo'l bilan ham teriladi.",
+        "O'zbekiston paxta hosili, maydoni bo'yicha jahonda birinchi o'rinda turadi.",
+        "Paxtaning bahosi tolasining sifatiga qarab belgilanadi.",
+        "Qadimgi Rimda harbiylar paxtali kiyimlar kiyishgan."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "PAXTA (matn asosida):\n\"Paxta – g'o'zaning tola va chigitdan iborat asosiy mahsuloti... Paxta tolaning yo'g'on-ingichkaligi, uzun-qisqaligiga qarab narxlanadi... 5 sanoat naviga bo'linadi... Inson aynan qachondan paxta tolasini ishlata boshlaganligi aniqlanmagan. Paxta yetishtirish Hindiston va Pokistonning Indus vodiysida boshlangan... O'rta Osiyoda paxtachilik madaniyati VI-VII asrlardan boshlab mavjud... Bular ichida (SSSRda) O'zbekiston yalpi hosil va paxta maydoni jihatidan birinchi o'rinda turgan... Paxta tolasidan aviatsiya, parashyut... ishlab chiqariladi... Qadimiy Rimdagi legionerlar doimiy ravishda paxtadan tikilgan kiyimda yurishgan.\"\n\n2. Matn I, II, III qismlarining qaysi birida mazmuniy tuzilishda uslubiy xatolikni yuzaga keltirgan gap qatnashgan (I-qism: texnik tasnif, II-qism: tarix, III-qism: qo'llanilish sohalari)?",
+      "variantlar": [
+        "I",
+        "I va III",
+        "III",
+        "II (tarixiy chekinish, texnik bayonni uzib qo'yadi)"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "3. Fakt va fikrlarga to'g'ri ajratilgan ma'lumotlar keltirilgan diagrammani aniqlang.\n1. Paxta xomashyosining sanoat navini klasser va laboratoriya tahlillari orqali aniqlanadi.\n2. Paxta tolasi o'zining noyob xususiyatlari bilan tabiiy tolalar orasida qimmatli hisoblanadi.\n3. O'rta Osiyo hududida paxta yetishtirish madaniyati VI-VII asrlarga borib taqaladi.\n4. Paxta tolasining aviatsiya va mudofaa sanoatida qo'llanilishi uning ahamiyatini oshiradi.\n5. Paxta matolari kiyim-kechak ishlab chiqarishda eng qulay va maqbul xomashyo sanaladi.\n(Diagrammalar Fakt/Fikr ustunlaridagi sonlarni ko'rsatadi)",
+      "variantlar": [
+        "Fakt=4, Fikr=1",
+        "Fakt=3, Fikr=2",
+        "Fakt=2, Fikr=3",
+        "Fakt=1, Fikr=4"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "PAXTA (matn asosida):\n\"Paxta – g'o'zaning tola va chigitdan iborat asosiy mahsuloti... Paxta tolaning yo'g'on-ingichkaligi, uzun-qisqaligiga qarab narxlanadi... 5 sanoat naviga bo'linadi... Inson aynan qachondan paxta tolasini ishlata boshlaganligi aniqlanmagan. Paxta yetishtirish Hindiston va Pokistonning Indus vodiysida boshlangan... O'rta Osiyoda paxtachilik madaniyati VI-VII asrlardan boshlab mavjud... Bular ichida (SSSRda) O'zbekiston yalpi hosil va paxta maydoni jihatidan birinchi o'rinda turgan... Paxta tolasidan aviatsiya, parashyut... ishlab chiqariladi... Qadimiy Rimdagi legionerlar doimiy ravishda paxtadan tikilgan kiyimda yurishgan.\"\n\n4. Matndan ajratib ko'rsatilgan qaysi jumlada so'z yoki qo'shimcha qo'llash bilan bog'liq uslubiy xatolik mavjud? (1-\"narxlanadi\" haqidagi gap, 2-\"5 sanoat naviga bo'linadi\" haqidagi gap, 3-\"mato nam tegsa mustahkam bo'ladi\" haqidagi gap, 4-\"ishlata boshlanganligi aniqlanmagan\" haqidagi gap)",
+      "variantlar": [
+        "1",
+        "2",
+        "4",
+        "4-jumlada: \"ishlata boshlanganligi\" (bo'lishsiz nisbat) o'rniga \"ishlata boshlaganligi\" bo'lishi kerak"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "5. Matnda ifodalangan ushbu fikrlardan qaysi birining umumlashtirish darajasi yuqori?",
+      "variantlar": [
+        "Paxta tolasining texnik xususiyatlari, navlarga ajratilish tartibi va laboratoriya tahlillari.",
+        "Paxtachilikning tarixiy rivojlanish bosqichlari, hududiy tarqalishi va ijtimoiy-siyosiy ahamiyati.",
+        "Paxtaning qishloq xo'jaligi mahsuloti sifatidagi tavsifi, sanoatdagi o'rni va tarixiy-iqtisodiy xususiyatlari.",
+        "Paxta tolasidan tayyorlanadigan mahsulot turlari, ularning fizik-mexanik chidamliligi va qo'llanilish sohalari."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "6. Qaysi qatorda berilgan so'zlarda q undoshi g' kabi talaffuz qilinsa-da, asliga muvofiq yoziladi? (masalan: qoshiq-qoshig'i, pichoq-pichog'i kabi qo'shimcha qo'shilganda q>g' tovush almashinishi)",
+      "variantlar": [
+        "tovoq, saboq, qovoq, taqsimot",
+        "tuproq, maqsad, oqmoq, issiq",
+        "qoshiq, pichoq, taqdir, sayoq",
+        "siniq, bayroq, taqchil, suqmoq"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "7. Quyidagi gapda qanday turdagi imloviy xatolik(lar) kuzatilganini aniqlang.\n\"Tuneldan o'tayotgan haydovchi oldinda yorug'lik ko'rinishi bilan, ro'parasida buzulgan avtomobil turganini payqadi va bir muncha tezlikni kamaytirdi.\"\n1) undosh harflar imlosiga oid; 2) asos va qo'shimchalar imlosiga oid; 3) qo'shib yozish imlosiga oid; 4) unli harflar imlosiga oid;\n(\"buzulgan\" so'zida unli xato (\"buzilgan\" bo'lishi kerak), \"bir muncha\" qo'shib yozilishi kerak)",
+      "variantlar": [
+        "3, 4",
+        "1, 2, 3",
+        "1, 3",
+        "1, 3, 4"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "8. Fonetik o'zgarishlar yuzasidan bildirilgan noto'g'ri hukmni aniqlang.\n\"Undan so'rashibdi: 'Odam bolasining qancha aybi bor ekan?' Ul zot shunday javob berdi: 'Sanab sanog'iga yetib bo'lmaydi. Biroq insonda eskirmas xislat borki, u kishining hamma aybini berkitib turadi. U – tilni tiyolishdir'\"",
+      "variantlar": [
+        "Parchada ikki o'rinda tovush ortishi, to'rt o'rinda tovush almashishi yuz bergan.",
+        "Tovush o'zgarishlarining har uchala turi kuzatilgan.",
+        "Tovush o'zgarishlari uch turkumiga mansub so'zlarda uchraydi.",
+        "Tovush o'zgarishlarining barchasi qo'shimcha ta'sirida yuz bergan."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "9. Quyidagi gapdagi tinish belgilari bilan bog'liq punktuatsion qoidalarning nechtasi noto'g'ri?\n\"'Ulug' Amir va donna Mariya' filmida Mariya noma'lum yurt sari yo'lga jazm qiladi va Amir Temur maqbarasi poyiga yetib kelib: 'Ey ulug' zot, menkim – o'sha jonhalak Mariya, ruhim halovat istab, olti yuz yil yo'l bosib, nihoyat, huzuringizga keldim', – deb momokaloni nomidan shukrona keltiradi. Albatta, materialistik – moddiyunchilik nuqtayi nazaridan qaraganda, kishi bu voqeani mistika deb qabul qilishi ham mumkin.\"\n1. Vergul uch xil punktuatsion qoida asosida qo'llangan.\n2. Tire bir xil punktuatsion qoida asosida qo'llangan.\n3. Ikki nuqta muallif gapidan so'ng qo'llangan.\n4. Qo'shtirnoq ikki xil punktuatsion qoida asosida qo'llangan.\n5. Undalma va kirish so'zlar vergul bilan ajratilgan.",
+      "variantlar": [
+        "bittasi",
+        "ikkitasi",
+        "uchtasi",
+        "to'rttasi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "10. Quyidagi qaysi gap(lar)da tinish belgisi bilan bog'liq xatolik kuzatilgan?\n1. \"Uch narsa uch narsasiz sobit va poydor bo'lmaydi: mol savdosiz, ilm bahssiz va davlat siyosatsiz.\"\n2. \"Bu haybatli binoning gumbazi och moviy rangda bo'lib, g'ishtin devorlarining qalinligi olti metr.\"\n3. \"O'rdak – ajoyib qush: butun kun mobaynida g'ag'illaydi. O'rdaklarning g'ag'illashi – ko'ndirish, cheki yo'q kechirim so'rash, befoyda valaqlash.\"",
+      "variantlar": [
+        "1, 2, 3",
+        "1 va 2",
+        "faqat 3",
+        "faqat 1"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "11. Ushbu gap tarkibidagi qo'shimchalar soni va turi to'g'ri ko'rsatilgan javobni aniqlang.\n\"Odamgarchilikka intilish insonni barcha yomonliklardan qaytaradi.\"\n1. So'z yasovchi qo'shimcha – 2 ta\n2. Lug'aviy shakl yasovchi qo'shimcha – 3 ta\n3. Sintaktik shakl yasovchi qo'shimcha – 6 ta",
+      "variantlar": [
+        "1, 2",
+        "1, 3",
+        "faqat 2",
+        "2, 3"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "12. Qaysi gapda uslubiy xatolik kuzatilgan?",
+      "variantlar": [
+        "Oradan biroz o'tib, uning asarlari adabiy taqrizlarda, tanqidiy maqolalarda tilga olinadigan bo'ldi.",
+        "Mamlakat mudofaasidan qochgan kimsadan chumoli emas, hatto o'lim ham hazar qilishini fahmladi.",
+        "Qahramonlar o'z vatani uchun jonlarini fido qilib, minglarcha insonlarning joniga oro kirdilar.",
+        "Ota katta ro'zg'orni boshqarishni, yer-suv, mol-dunyo tasarrufini o'g'lining qo'liga tashlab ketish niyatida edi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "13. Ushbu parchada nutqning qaysi kommunikativ sifat(lar)i buzilgan?\n\"Sovuq terga botgan ona tun bo'yi shang'illab, behalovat bo'lib chiqdi. Nihoyat, u chaqnab turgan ko'z qobiqlarini ochdi.\"\n1. Nutqning aniqligi. 2. Nutqning mantiqiyligi. 3. Nutqning sofligi. 4. Nutqning jo'yaliligi.",
+      "variantlar": [
+        "1 va 4",
+        "1 va 2",
+        "1, 2, 4",
+        "2 va 4"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "14. Birinchi ustunda berilgan ma'lumotlarni ikkinchi ustundagi so'zlar bilan muvofiqlashtiring.\n1. Qator undoshli so'zlar hosil bo'lish o'rniga ko'ra bir guruhga mansub bo'lgan undoshlardan tashkil topgan\n2. Qo'sh undoshli so'zlar ovoz va shovqinning ishtirokiga ko'ra bir guruhga mansub bo'lgan undoshlardan tashkil topgan\n3. Tarkibidagi undoshlari hosil bo'lish o'rniga ko'ra bir guruhga mansub bo'lgan so'zlar\na) darra, muallim   b) tazarru, metall   c) tarz, standart   d) talx, farzand   e) bobom, vafo",
+      "variantlar": [
+        "1-c, 2-a, 3-d",
+        "1-a, 2-b, 3-c",
+        "1-a, 2-b, 3-d",
+        "1-c, 2-a, 3-e"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "15. Qaysi javobda \"qorin\" so'zining ma'no ko'chish turlari to'g'ri tartibda berilgan?\n1. \"...non toparmikanman, deb qorin g'amida maktab ochganim yo'q.\"\n2. \"...stolida qorni katta grafin suv bilan to'la turardi.\"\n3. \"O'sha meshqorin mening yonimga kelib, kechirim so'radi.\"",
+      "variantlar": [
+        "metafora, metafora, metonimiya",
+        "sinekdoxa, metafora, sinekdoxa",
+        "metonimiya, metafora, sinekdoxa",
+        "metonimiya, metafora, metonimiya"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "16. Quyidagi gapda qatnashgan qo'shimchalar haqida xato hukm berilgan javobni aniqlang.\n\"Bobur temuriylar sulolasining so'nggi yirik hukmdori edi. U tadbirkor va jasur lashkarboshi, adolatli hokim, ilmning turli sohalaridan yaxshigina xabardor yetuk olim edi.\"",
+      "variantlar": [
+        "Lug'aviy shakl yasovchilar bir turkumdagi so'zlar tarkibida qo'llangan.",
+        "Uch xil turkumdan hosil qilingan yasama sifatlar ishtirok etgan.",
+        "So'z yasovchi qo'shimchalar shakldoshligi ro'y bergan.",
+        "Qo'shimchalarning vazifasiga ko'ra barcha turi qatnashgan."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "17. Ushbu parchada qatnashgan fe'llar haqida hukmlarning nechtasi to'g'ri?\n\"Tarbiyali, axloqli qiz bola qiyoslab bo'lmas boylikdirki, bu kabi qizlar har yerda e'zozlanadi, hurmat qozonadi, ularni asrab-avaylab voyaga yetkazishda ota-onaning o'rni juda katta.\"\n1. Fe'lning uch xil vazifa shakli qo'llangan. 2. Fe'llarning tuzilishiga ko'ra uch turi qatnashgan. 3. Ikki xil nisbatdagi fe'llar ishtirok etgan. 4. O'timli va o'timsiz fe'llar qo'llangan. 5. Majhul va o'zlik nisbatdagi sof fe'llar mavjud.",
+      "variantlar": [
+        "bittasi",
+        "ikkitasi",
+        "uchtasi",
+        "to'rttasi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "18. Quyidagi gapda berilgan yordamchi so'z turkumiga oid birliklar haqida noto'g'ri hukmni aniqlang.\n\"Hech qachon qayg'uga yengilma. Qayg'urib ko'rding foydasi bo'ldimi? ... Shunday ekan, qayg'uga hech yengilma, balki hayotda tadbirli bo'l.\"",
+      "variantlar": [
+        "Bir o'rinda inkor yuklamasi qatnashgan (aslida \"hech\" ikki o'rinda qatnashgan).",
+        "Yuklamaning uch ma'no turiga oid so'zlar qatnashgan.",
+        "Ko'makchilar ikki xil gap bo'lagini shakllantirgan.",
+        "Sof va vazifadosh zidlov bog'lovchisi qatnashgan."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "19. Qaysi javobda gapdagi grammatik bog'lanishlar noto'g'ri berilgan?\n\"Hozirda dunyoning ko'plab mamlakatlarida kurash bo'yicha va sportning shu turi ustalari o'rtasidagi musobaqa va chempionatlarning muntazam o'tkazib kelinayotgani O'zbekistonda yashayotgan o'zbeklar, qolaversa, jahonning turli o'lkalarida yashayotgan millatdoshlarimiz uchun faxr va iftixordir.\"",
+      "variantlar": [
+        "mamlakatlarida o'tkazib kelinayotgani, millatdoshlarimiz uchun iftixordir",
+        "O'zbekistonda o'tkazib kelinayotgani, ko'plab chempionatlarning",
+        "o'tkazib kelinayotgani iftixordir, o'zbeklar uchun faxrdir",
+        "hozirda o'tkazib kelinayotgani, kurash bo'yicha chempionatlar"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "20. Qaysi qatorda qo'shma gap berilgan?",
+      "variantlar": [
+        "Menga to'yib-to'yib kuladigan, yig'laganda esa to'yib-to'yib yig'laydigan qalb ato etdingiz.",
+        "Birovlardan qolgan-qutgan baxt bilan kifoyalana beradiganlar qatorida hech qachon turmadim.",
+        "Umidjon deyarli har kuni bitta yangi ibratli ertak o'ylab toparkan, buvisiga so'zlab berarkan.",
+        "Kim bilsin, taqdirning xohishi, jilvasi yana qanday kutilmagan o'yinlar ko'rsatar ekan!"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "21-25-savollar uchun matn: Gazeta muharriri qog'oz yetishmasligi tufayli qarzga botgan. Shu payt tahririyatga doimiy shikoyatchi 527 varaqlik (ikki tomoniga yozilgan) ulkan qo'lyozma — prezidentning yolg'ondakam va'dalariga javob — olib keladi. Muharrir bu qo'lyozmani NASHR QILISH uchun emas, balki OG'IRLIGINI (qog'oz sifatida ishlatish uchun) so'raydi va uni qabul qiladi. Shikoyatchi o'zi muhim ish qilganiga ishonib, mamnun ketadi. Gazeta o'sha qog'ozda chop etiladi. Muharrir esa keyingi sonni yana nimaga bosishni o'ylab qoladi.\n\n21. Matn mazmunini qamrab oladigan sarlavhani aniqlang.",
+      "variantlar": [
+        "\"So'z qadri\"",
+        "\"Qog'ozga aylangan haqiqat\"",
+        "\"Ishonchli yolg'on\"",
+        "\"Yaxshilikka yomonlik\""
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "21-25-savollar uchun matn: Gazeta muharriri qog'oz yetishmasligi tufayli qarzga botgan. Shu payt tahririyatga doimiy shikoyatchi 527 varaqlik (ikki tomoniga yozilgan) ulkan qo'lyozma — prezidentning yolg'ondakam va'dalariga javob — olib keladi. Muharrir bu qo'lyozmani NASHR QILISH uchun emas, balki OG'IRLIGINI (qog'oz sifatida ishlatish uchun) so'raydi va uni qabul qiladi. Shikoyatchi o'zi muhim ish qilganiga ishonib, mamnun ketadi. Gazeta o'sha qog'ozda chop etiladi. Muharrir esa keyingi sonni yana nimaga bosishni o'ylab qoladi.\n\n22. Muallif uslubiga xos jihat(lar)ni aniqlang.\n1. Muallifning ayrim o'rinlarda kinoyadan foydalanib, asarning estetik qiymatini oshirgan.\n2. Muallif e'tiborini so'z o'yinlariga emas, asosan voqea rivojiga va obrazlarning ichki dunyosiga qaratgan.\n3. Muallif bu parchada sarkazm, ya'ni pinhona kesatiq uslubidan foydalanib asar badiiyatini boyitgan.\n4. Muallif uslubida rasmiy-idoraviy til ustuvor bo'lib, tahririyat muhitini to'liq ochib berishga xizmat qilgan.",
+      "variantlar": [
+        "1, 2, 3",
+        "1 va 3",
+        "1, 3, 4",
+        "1, 2, 4"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "21-25-savollar uchun matn: Gazeta muharriri qog'oz yetishmasligi tufayli qarzga botgan. Shu payt tahririyatga doimiy shikoyatchi 527 varaqlik (ikki tomoniga yozilgan) ulkan qo'lyozma — prezidentning yolg'ondakam va'dalariga javob — olib keladi. Muharrir bu qo'lyozmani NASHR QILISH uchun emas, balki OG'IRLIGINI (qog'oz sifatida ishlatish uchun) so'raydi va uni qabul qiladi. Shikoyatchi o'zi muhim ish qilganiga ishonib, mamnun ketadi. Gazeta o'sha qog'ozda chop etiladi. Muharrir esa keyingi sonni yana nimaga bosishni o'ylab qoladi.\n\n23. Matnda tasvirlangan obrazlarga berilgan ta'riflarni to'g'ri yoki noto'g'riga ajrating.\n1. Muharrir – strategik fikrlovchi, moddiy muammo yo'lida ma'naviy qadriyatlarni qurbon qilishga tayyor obraz.\n2. Shikoyatchi – sezgir va ziyrak, o'z asarining tahririyat ravnaqi uchun ahamiyatini anglab yetgan inson.\n3. Muharrir – g'amgin va tushkun, ammo kutilmagan yechim topilganda imkoniyatni qo'ldan boy bermaydigan uddaburon obraz.\n4. Shikoyatchi – o'z asari bilan ijtimoiy-siyosiy muammolarni hal qilishga bel bog'lagan, xalq manfaatini o'ylovchi inson.",
+      "variantlar": [
+        "1, 3, 4 – to'g'ri; 2 – noto'g'ri.",
+        "1, 2 – to'g'ri; 3, 4 – noto'g'ri.",
+        "1, 2, 3 – to'g'ri; 4 – noto'g'ri.",
+        "1, 3 – to'g'ri; 2, 4 – noto'g'ri."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "21-25-savollar uchun matn: Gazeta muharriri qog'oz yetishmasligi tufayli qarzga botgan. Shu payt tahririyatga doimiy shikoyatchi 527 varaqlik (ikki tomoniga yozilgan) ulkan qo'lyozma — prezidentning yolg'ondakam va'dalariga javob — olib keladi. Muharrir bu qo'lyozmani NASHR QILISH uchun emas, balki OG'IRLIGINI (qog'oz sifatida ishlatish uchun) so'raydi va uni qabul qiladi. Shikoyatchi o'zi muhim ish qilganiga ishonib, mamnun ketadi. Gazeta o'sha qog'ozda chop etiladi. Muharrir esa keyingi sonni yana nimaga bosishni o'ylab qoladi.\n\n24. Matnni o'qib qanday xulosa(lar)ga kelish mumkinligini aniqlang.\n1-xulosa: moddiy yetishmovchilik ijodiy muhitda so'z va mehnat qadrining pasayishiga sabab bo'ladi.\n2-xulosa: har qanday uzun va zerikarli qo'lyozmaning ham jamiyat uchun foydali jihatlari bo'lishi mumkin.\n3-xulosa: tahririyat madaniyat markazlaridan biri bo'lgani uchun yakka shaxs emas, xalq manfaatini ustun qo'yishi lozim.\n4-xulosa: saviyali ijodiy asarlar ham nashriyotning moddiy imkoniyatlari ta'siri ostida qolishi mumkin.",
+      "variantlar": [
+        "1, 2",
+        "1, 2, 3",
+        "faqat 1",
+        "1 va 3"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "21-25-savollar uchun matn: Gazeta muharriri qog'oz yetishmasligi tufayli qarzga botgan. Shu payt tahririyatga doimiy shikoyatchi 527 varaqlik (ikki tomoniga yozilgan) ulkan qo'lyozma — prezidentning yolg'ondakam va'dalariga javob — olib keladi. Muharrir bu qo'lyozmani NASHR QILISH uchun emas, balki OG'IRLIGINI (qog'oz sifatida ishlatish uchun) so'raydi va uni qabul qiladi. Shikoyatchi o'zi muhim ish qilganiga ishonib, mamnun ketadi. Gazeta o'sha qog'ozda chop etiladi. Muharrir esa keyingi sonni yana nimaga bosishni o'ylab qoladi.\n\n25. Hikoyaning mantiqiy davomi bo'lishi mumkin bo'lgan taxminlardan qaysi birining sodir bo'lish ehtimoli yuqori?\n1. Muharrir muammoni jiddiy o'ylay boshlaydi va qog'oz sotib oladi.\n2. Shikoyatchi maqolasi nashr etilmaganini bilib, sudga beradi.\n3. Muharrir keyingi sonni chiqarish uchun yana tushkunlikka tushadi va \"yangi qog'oz manbayi\" kelishini kutadi.\n4. Tahririyat katta daromad ko'rib, barcha qarzlaridan qutuladi.",
+      "variantlar": [
+        "1, 4",
+        "2, 4",
+        "faqat 3",
+        "faqat 1"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "26. Quyidagi to'rtlik qaysi asardan keltirilgan?\n\"Yay qish bila qarishti, Erdam yasin qurishti. Cherig tutup ko'rishti, O'qtag'ali otrushur.\"\n(Bahor bilan qish qarshilashdi, san'at-hunar yoyini qurishdi, saf tortib o'q otishda o'tkazishdi)",
+      "variantlar": [
+        "«Qutadg'u bilig» dostonidan",
+        "«Alp Er To'nga marsiyasi»dan",
+        "«Devonu lug'ot at-turk» asaridan (Mahmud Koshg'ariy to'plagan qadimiy she'riy parcha)",
+        "«Saddi Iskandariy» dostonidan"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "27. Shavkat Rahmon qalamiga mansub ushbu parcha yuzasidan bildirilgan to'g'ri hukmni aniqlang.\n\"Hammamiz quyoshda kuygan jizzamiz... mehnatdan yorilgan qo'llar qaltirar, o'z bekim yerida yursak maylimu?\"",
+      "variantlar": [
+        "\"Quyoshda kuygan jizza\", \"shishgan tizza\" kabi ramzlar orqali yurtini bosqinchilarga topshirgan boylarga ishora qilingan.",
+        "\"Mehnatdan yorilgan qo'llar qaltirar\" jumlasi orqali o'zbek xalqining chekkan og'ir zahmatlari qalamga olingan.",
+        "\"O'tganlar bari bek, qolgan javdirar\" jumlasi orqali jadidlar va milliy mustaqillik harakati rahnamolari tasvirlangan.",
+        "\"Gardanda ko'rinmas g'ullar shaldirar\" jumlasi orqali qatag'on siyosatining qurboni bo'lgan ziyolilar tasvirlangan."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "28. Quyidagi she'riy parcha haqidagi to'g'ri javobni belgilang.\n\"Ko'zlari cho'lpondek nozli sevgilim, Ko'zingga bir boqib, men sevdim seni! Xayoling eslarkan qonaydi dilim, Yolboray, go'zalim, unutma meni!\" (qofiya: sevgilim-dilim, seni-meni, ya'ni a-b-a-b)",
+      "variantlar": [
+        "Zarifa Saidnosirova qalamiga mansub bo'lib, tashbeh va mubolag'adan foydalanilgan.",
+        "Oybek qalamiga mansub bo'lib, haqiqiy oshiq qalbning holati ifoda etilgan, a-b-a-b tarzda qofiyalangan.",
+        "Usmon Azim qalamiga mansub bo'lib, yordan ayrilishni istamagan qalb tasvirlangan.",
+        "Cho'lpon qalamiga mansub bo'lib, go'zalim so'zi ramziy yurt ma'nosida qo'llangan."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "29. Alfons Dodening \"So'nggi saboq\" hikoyasidan olingan quyidagi parchaga mos to'g'ri javobni aniqlang.\n\"So'nggi fransuz tili darsi!.. Men bo'lsam zo'rg'a yoza olardim!... Butun umr savodsiz bo'lib qolaman!\"",
+      "variantlar": [
+        "Asar qahramoni Frans hokimiyatning ta'limga oid noto'g'ri qarorlari qurboni bo'lib qolayotganini ta'kidlab o'tadi.",
+        "Fransiyaning ba'zi hududlarida (urushdan keyin) joriy tilning bekor qilinishi ortidan paydo bo'lgan tashvish aks ettirilgan.",
+        "Ushbu parchada o'quvchilar bilim olishdan ko'ra bekorchi narsalarga vaqt sarflashni yoqtirishi ochib berilgan.",
+        "Bilim olishda har qanday to'siqlarni yengib o'tish kerakligi ifodalangan."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "30. Richard Baxning \"Oqchorloq Jonatan Livingston\" asaridan keltirilgan quyidagi parchaga mos BO'LMAGAN javobni aniqlang.\n\"Aksar oqchorloqlar uchishning jo'ngina qoidalari bilan qanoatlanadi... Jonatan Livingston uchun muhimi - parvoz.\"",
+      "variantlar": [
+        "Oqchorloqlar oddiy jamiyat vakillari ramzi, ularning maqsadi oziqa topish.",
+        "Ba'zi mavjudotlar faqat tirik qolish bilan kifoyalanadi, boshqalar mukammallik va erkinlik izlaydi.",
+        "Jonatan Livingston yuksak maqsad sari intiluvchi inson sifatida gavdalantiriladi.",
+        "Boshqa qushlardan ajralib, yolg'izlikda qolgan va uning ta'sirida o'zligini yo'qotayotgan qahramon holati keltirilgan."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "31. \"Otam juda olisda, ammo yaxshilab yugursak, albatta, yetib olamiz. Tevarakda chiyabo'rilarning ulishi eshitilyapti...\" Ushbu parcha kimning asaridan keltirilgan va qanday holat tasvirlangan?",
+      "variantlar": [
+        "Odil Yoqubovning \"Muzqaymoq\" hikoyasidan, otasini qidirib yo'lga chiqqan bola holati.",
+        "Xudoyberdi To'xtaboyevning \"Sariq devni minib\" romanidan, folbin sirini ochish uchun yo'lga chiqqan bola.",
+        "Jonni Rodarining \"Hurishni eplolmaydigan kuchukcha\" ertagidan, ustoz qidirib yo'lga chiqqan kuchukcha.",
+        "Isajon Sultonning \"Otamga nimadir bo'ldi\" hikoyasidan, otasidan xavotirlanib yo'lga chiqqan o'g'il."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "32. Redyard Kiplingning \"Maugli\" asaridan olingan quyidagi parchaga diqqat qiling. Ona bo'ri (Raksha) holatiga mos javob va ajratib ko'rsatilgan so'zlar ma'nosini aniqlang.\n\"Javobni esa men – Rakshadan eshit. Hoy Langri... odam bolasi menga tegishli va mening bag'rimda qoladi!\"",
+      "variantlar": [
+        "Ushbu parchada farzandlaridan ayrilgan Ona bo'rining holati ochib berilgan. Raksha – ma'buda nomi; langri – cho'loq.",
+        "Ushbu parchada Ona bo'rining yovuzlikka chiday olmasligi ifodalangan. Raksha – himoyachi; langri – oqsoq.",
+        "Ushbu parchada to'dasining, oilasining sha'ni uchun kurashgan Ona bo'ri holati tasvirlangan. Raksha – himoyachi; langri – g'ilay, ko'r.",
+        "Ushbu parchada Ona bo'rining Sherxondan ham kuchlilar borligini isbotlamoqchiligi ochib berilgan. Raksha – ona; langri – oqsoq."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "33. Quyidagi she'r haqida berilgan to'g'ri javobni belgilang.\n\"So'ldi chechaklarning Alvon ranglari... Umrim ham shundayin qisqa bo'lajak!...\" (5 qatorli, chechaklar rangi so'lishi - go'zallikning o'tkinchiligi haqida)",
+      "variantlar": [
+        "Ono Komati qalamiga mansub, Xurshid Davron tarjimasi, tanka janrida yozilgan.",
+        "Matsuo Basyo qalamiga mansub, Xurshid Davron tarjimasi, xokku janrida yozilgan.",
+        "Li Bo qalamiga mansub, Mirtemir tarjimasi, sonet janrida yozilgan.",
+        "Dante qalamiga mansub, Abdulla Oripov tarjimasi, tanka janrida yozilgan."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "34. Alisher Navoiyning \"Farhod va Shirin\" dostonidan keltirilgan quyidagi parcha haqidagi to'g'ri javobni aniqlang.\n\"Ki, Chin mulkiki, rashki naqshi Chindur... Sipohi yer yuzida qum hisobi, Ne qum, gardun uza anjum hisobi.\" (Chin mamlakati xoni, qo'shini qum va yulduzlardan ko'p)",
+      "variantlar": [
+        "Ushbu baytlarda Farhodning sifati tasvirlangan bo'lib, tug'ma iste'dodi, aql-zakovati tasvirlangan.",
+        "Ushbu baytlarda Xusrav Parvizning qudrati tasvirlangan bo'lib, Chin davlatida yakka qudratli ekaniga urg'u berilgan.",
+        "Ushbu baytlarda Farhodning otasi qudrati tasvirlangan bo'lib, qo'shini qum-u yulduzlardan ham ko'pligi mubolag'a qilingan.",
+        "Ushbu baytda Shirin o'lkasidagi insonlarning malika uchun qilgan mehnati tasvirlangan."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "35. Quyidagi she'r haqida keltirilgan ma'lumotlardan nechtasi to'g'ri berilgan?\n\"Tuzlukka moyil o'lki, ishing borg'ay ilgari... Ming qo'yni bir aso bila har yon surar shubon.\" (Navoiyga mansub to'rtlik)\n1) Ushbu to'rtlik Navoiy qalamiga mansub;\n2) a-b-a-b tarzda qofiyalangan, \"tuzluk\" so'zi \"qonun\" ma'nosida qo'llangan;\n3) Undosh tovush raviy bo'lib, muqayyad qofiya qatnashgan;\n4) \"Yuz\" so'zlari ikki ma'noda tajnisni yuzaga chiqargan;\n5) \"Shubon\" va \"kotib\" so'zlari to'g'rilik ma'nosida qo'llangan;\n6) Halol kishining ishi rivojlanishi haqida fikr bildirilgan.",
+      "variantlar": [
+        "bittasi",
+        "ikkitasi",
+        "uchtasi",
+        "to'rttasi"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "36. Kasb standarti sohalari hamda ularga xos zaruriy ko'nikmalarni moslashtiring.\n1) ta'lim samaradorligini ta'minlash\n2) o'zlashtirishni baholash va qayta aloqani taqdim etish\n\na) o'qitish metodikasi va amaliyotini moslashtirishda o'quvchilarning baholanishiga oid ma'lumotlarini talqin qilish\nb) o'quvchilarning bilimini baholash natijasida olingan ma'lumotlarni inobatga olgan holda rejalarni muvofiqlashtirish\nc) ta'limning aniq va o'lchanadigan natijalarini, aniq muddatlar uchun vazifalarni aniqlash\nd) har bir o'quvchining ehtiyojlari va qobiliyatlarini diagnostika qilish",
+      "variantlar": [
+        "1–d; 2–a",
+        "1–c; 2–b",
+        "1–d; 2–b",
+        "1–c; 2–a"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "37. Biologiya o'qituvchisi dars maqsadi sifatida \"O'quvchilar hujayra bo'linishi jarayonini yaxshi tushunib oladilar\" deb yozdi. Ekspert bu maqsadni o'lchamlilik mezonlariga zid deb hisobladi. Ushbu maqsadni o'lchamlilik mezonlariga moslash uchun uni qanday o'zgartirish kerak?",
+      "variantlar": [
+        "o'quvchilar hujayra bo'linishi jarayonini yaxshi bilib, tushunib oladilar",
+        "o'quvchilar hujayra bo'linishi jarayonini tasavvur qila oladilar",
+        "o'quvchilar hujayra bo'linishi jarayonini chuqur o'rganadilar",
+        "o'quvchilar hujayra bo'linishi jarayonini diagramma ko'rinishida chizib bera oladilar (aniq, kuzatiladigan natija)"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "38. Matematika darsida o'quvchi misolni noto'g'ri yechdi. O'qituvchi unga: \"Juda e'tiborsizsan, yana xato qilibsan\" deb aytdi. Ushbu fidbekni qanday qilib samarali holatga keltirish mumkin?",
+      "variantlar": [
+        "Senga past baho qo'yishga majburman, chunki natija yomon.",
+        "Bu misolni yechishda qat'iyatli bo'lishing kerak, o'zingga ishon va yana harakat qil.",
+        "Yechimning ikkinchi qatorida manfiy ishorani hisobga olmaganing natijaga ta'sir qilibdi (aniq, konstruktiv fidbek).",
+        "Sinfdoshlaringdan so'rab, xatongni to'g'rilab kel."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "39. 4-sinf o'qituvchisi chet tili darsida o'quvchilarning talaffuzini yaxshilash maqsadida darsning 25 daqiqasi davomida uzluksiz ravishda naushniklardan foydalangan holda audio matnlarni eshittirdi. O'quvchilar dars oxirida charchoq va quloqlarida og'riq sezishayotganini aytishdi. SanPiN me'yorlariga ko'ra, o'qituvchi qanday xatoga yo'l qo'ygan?",
+      "variantlar": [
+        "3-4 sinflar uchun naushnikda ishlash vaqti 10 daqiqadan oshmasligi kerak edi.",
+        "3-4 sinflar uchun naushnikda audio eshitishning maksimal vaqti 15 daqiqa (o'qituvchi buni oshirib yuborgan).",
+        "Ushbu sinflarda naushnikdan foydalanish umuman taqiqlangan.",
+        "O'qituvchi naushnik o'rniga karnaydan (naushniksiz) foydalanishi shart edi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "40. Quyidagilardan qaysi biri ta'lim samaradorligini ta'minlash sohasining mehnat harakati hisoblanadi?",
+      "variantlar": [
+        "Ta'lim natijalarini diagnostika qilish uchun turli usul va vositalardan foydalanish",
+        "Ta'lim jarayonini qo'llab-quvvatlash va ta'limiy muammolarni hal qilishda AKTdan foydalanish",
+        "O'zining ta'lim faoliyatini tahlil qilish va baholash, modifikatsiyani talab qiladigan yo'nalishlarni aniqlash",
+        "Darsning maqsadlari, o'quvchilarning yosh xususiyatlari va o'zlashtirishiga mos keladigan dars shakllari va usullarini rejalashtirish"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "41. Qaysi darajadagi topshiriqlar mazmuni o'quvchilarning, o'quv materialini qayta ishlamagan holda esda saqlab qolish qobiliyatini aniqlab beruvchi qonunlar, xossalar, formulalar, tushunchalar va atamalarning mohiyatini o'rganish, eslab qolish va idrok etishga mo'ljallangan?",
+      "variantlar": [
+        "reproduktiv",
+        "produktiv",
+        "mulohaza",
+        "tahlil"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "42. Ushbu tuzilish orqali darsning turini aniqlang.\na) tashkiliy qism; b) o'tilgan mavzuni takrorlash (uy vazifasini tekshirish); c) yangi mavzuni bayon qilish; g) o'rganilgan materialni mustahkamlash; d) o'quvchilarni baholash; e) uy vazifasini berish.",
+      "variantlar": [
+        "aralash",
+        "yangi bilimlarni bayon qilish",
+        "o'rganilganlarni takrorlash va mustahkamlash",
+        "o'quvchilarning bilim ko'nikma va malakarini nazorat qilish"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "43. Maktab direktori maktabda ishlash uchun nomzodlar orasidan kreativ kompetentligi yuqori o'qituvchini tanlab olmoqchi. Direktor nomzodlarni saralayotganda ularning qaysi xususiyatiga ko'proq e'tibor qaratishi lozim?",
+      "variantlar": [
+        "pedagogik faoliyatga nisbatan tanqidiy va ijodiy yondashishi, o'zining ijodkorlik malakalariga egaligini namoyish eta olishi",
+        "izchil ravishda kasbiy o'sishga intilishi, malaka darajasini oshirib borishi",
+        "favqulotda vaziyatlarda, pedagogik nizolar yuzaga kelganda oqilona qaror qabul qilish malakasiga egaligi",
+        "axborot muhitida zarur, muhim, foydali ma'lumotlarni izlash, yig'ish, saralash, qayta ishlash va ulardan foydalanishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "44. 9-10-sinf o'quvchilari uchun dars modulining oxirida nazorat ishi olindi. O'qituvchi natijalarni tahlil qilib, aksariyat o'quvchilar mavzuni to'liq tushunmaganini ko'rdi va keyingi darsda ushbu mavzuni boshqa metod bilan qayta tushuntirishga qaror qildi. Nazorat ishi aslida qanday maqsadni ko'zlab o'tkazilgan edi va u amalda qanday baholash vazifasini bajardi?",
+      "variantlar": [
+        "Xulosalovchi baholash sifatida o'tkazilgan, lekin qaror qabul qilish orqali ipsativ testga aylandi.",
+        "Shakllantiruvchi baholash sifatida o'tkazilgan va amalda ham xulosalovchi bo'lib xizmat qildi.",
+        "Aslida xulosalovchi baholash maqsadida olingan, qaror oqibatida shakllantiruvchi baholash vazifasini bajardi.",
+        "Rasmiy shaklda o'tkazilgani uchun har qanday holatda ham faqat xulosalovchi baholash hisoblanadi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "45. O'qituvchi yangi mavzuni tushuntirmoqda. U o'quvchilarga topshiriqni qanday bajarishni og'zaki tushuntirdi, ammo ba'zi o'zlashtirishi qiyin bo'lgan o'quvchilar topshiriqni qanday boshlashni bilmay o'tirishibdi. Inklyuziya qoidasiga ko'ra, o'qituvchi ushbu vaziyatda qaysi harakatni amalga oshirishi kerak edi?",
+      "variantlar": [
+        "O'quvchilar tushunib olguncha ko'rsatmalarni tez va baland ovozda takrorlashi kerak edi.",
+        "Topshiriqni faqat og'zaki tushuntirmasdan, sekin va aniq gapirib, uning qanday bajarilishini amalda ham ko'rsatib berishi kerak edi.",
+        "Bu o'quvchilarni ajratib, ularga darsga aloqasi bo'lmagan erkin o'yinlar berib qo'yishi kerak edi.",
+        "Topshiriqni boshqa, o'zlashtirishi yuqori bo'lgan o'quvchilar ular o'rniga bajarib berishini so'rashi kerak edi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "46. Shaxsga yo'naltirilgan ta'lim texnologiyalari (1, 2) va ularning mohiyatini ochib beruvchi izohlarni (A, B, C) o'zaro moslashtiring.\n1. O'yin texnologiyalari\n2. Masofaviy ta'lim\n\nA) Olingan bilim, ko'nikma va malakalarni mustahkamlash maqsadida tashkil etiladi. O'quvchilar o'zlariga zarur bilimni qulay vaqt va sharoitda olishlari mumkin.\nB) O'quvchilarni muayyan jarayonga tayyorlash, hayotiy voqelik va hodisalarda bevosita ishtirok etish uchun dastlabki ko'nikmalarni hosil qilishga xizmat qiladi.\nC) O'qituvchi va o'quvchi o'rtasidagi to'g'ridan to'g'ri, shaxsiy aloqasiz o'qitish imkonini beruvchi texnologiya va usullardan foydalaniladi. Multimedia mahsulotlariga ko'p murojaat qilinadi.",
+      "variantlar": [
+        "1 – B, 2 – A",
+        "1 – A, 2 – C",
+        "1 – B, 2 – C",
+        "1 – C, 2 – B"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "47. Tadqiqotchi o'quvchilarning muayyan yo'nalishlardagi layoqati, qobiliyati, bilim, ko'nikma va malakalari darajasini aniqlashni maqsad qilib, o'quvchilar tutgan kundaliklar, ular yozgan insho va yozma ishlar, referatlar, hisobotlarni o'rganib chiqdi hamda bir necha marta maktab ko'rgazmalari, bilimlar bellashuvlarini tashkil qildi. Bu tadqiqotchi pedagogika yo'nalishida tadqiqot olib borishning qaysi usulini tanlagan?",
+      "variantlar": [
+        "Test metodi",
+        "Bolalar ijodini o'rganish metodi",
+        "Ta'lim muassasasi hujjatlarini tahlil qilish metodi",
+        "Intervyu metodi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "48. Quyidagilardan qaysi biri PISA xalqaro baholash dasturining xususiyatlari hisoblanadi?\n1) faqat 8-sinf o'quvchilari qatnashadi; 2) o'quvchilarning tabiiy-ilmiy savodxonligi tekshiriladi; 3) o'quvchilarning o'qish savodxonligi tekshiriladi; 4) o'quvchilar ijtimoiy-kelib chiqishi haqida ma'lumot beradigan anketalar to'ldiradi; 5) 4-sinf o'quvchilarining matematik savodxonligi tekshiriladi.",
+      "variantlar": [
+        "1, 2, 5",
+        "3, 4, 5",
+        "2, 3, 4",
+        "1, 3, 5"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "49. O'qituvchi darsda suhbat metodidan foydalanmoqda. Javob berish istagida bo'lgan o'quvchilar soni ko'payib ketdi. U qanday yo'l tutishi lozim?",
+      "variantlar": [
+        "O'qituvchi va o'quvchilar javobdan qanoat hosil qilganlaridan so'ng yangi savolga o'tadi",
+        "O'qituvchi bir kishidan so'raydi va keyingi savolga o'tadi",
+        "O'qituvchi birinchi to'g'ri javob berilgunidan keyin yangi savolga o'tadi",
+        "O'qituvchi 2-3 kishidan so'raydi keyin yangi savolga o'tadi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "50. O'qituvchi o'quvchilarga uyning rasmini chizish va shu chizmalar asosida nutq tayyorlab kelishni topshirdi. O'quvchilar o'zlari chizgan uy loyihasini mehmon bo'lib kelgan ota-onalarga taqdim etishlari va loyihani \"sotishlari\" kerak edi (bir oy mobaynida o'rgangan notiqlik usullaridan foydalanib). O'qituvchi qaysi ta'lim metodidan foydalandi?",
+      "variantlar": [
+        "Ko'rgazmali metod",
+        "Amaliy metod (o'quvchilar real vaziyatda amaliy faoliyatni bajardilar)",
+        "Namoyish metodi",
+        "Suhbat metodi"
+      ],
+      "javob": 1
     }
   ]
 }
