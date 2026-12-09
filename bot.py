@@ -55,7 +55,11 @@ TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 AI_MODEL = os.environ.get("AI_MODEL", "claude-haiku-4-5")
 
-QUIZ_LENGTH = 10  # har bir test necha savoldan iborat bo'lishi
+QUIZ_LENGTH = 10  # oddiy (tezkor) test necha savoldan iborat bo'lishi
+
+PEDAGOGIKA_KEY = "pedagogika"  # attestatsiya/pedagogika.json fayli kaliti
+EXAM_SUBJECT_COUNT = 35  # to'liq imtihon simulyatsiyasida fandan necha savol
+EXAM_PEDAGOGIKA_COUNT = 15  # to'liq imtihon simulyatsiyasida pedagogikadan necha savol
 
 # ----------------------------------------------------------------------
 # Yo'nalishlarni (fanlar + pedagogika) yuklash
@@ -137,8 +141,12 @@ WELCOME_TEXT = (
     "\U0001F469‍\U0001F3EB <b>Assalomu alaykum!</b>\n\n"
     "Men — o'qituvchilar attestatsiyasiga (malaka oshirish imtihoniga) "
     "tayyorlanishda yordam beruvchi botman.\n\n"
-    "✅ Pedagogika-psixologiya yoki fan bo'yicha test tanlang — har "
+    "✅ Pedagogika-psixologiya yoki fan bo'yicha tezkor test tanlang — har "
     f"safar {QUIZ_LENGTH} ta tasodifiy savol bilan bilimingizni sinab ko'rasiz\n"
+    "✅ Yoki \U0001F3AF <b>To'liq imtihon simulyatsiyasi</b>ni tanlang — "
+    f"haqiqiy attestatsiya imtihoniga o'xshab {EXAM_SUBJECT_COUNT} ta fan "
+    f"savoli + {EXAM_PEDAGOGIKA_COUNT} ta pedagogika-psixologiya savoli "
+    f"({EXAM_SUBJECT_COUNT + EXAM_PEDAGOGIKA_COUNT} ta savol) bilan sinaladi\n"
     "✅ Yoki menga to'g'ridan-to'g'ri savol yozing — AI yordamida javob beraman\n\n"
     "Boshlash uchun pastdagi yo'nalishlardan birini tanlang \U0001F447"
 )
@@ -154,7 +162,36 @@ def subjects_keyboard() -> InlineKeyboardMarkup:
             row = []
     if row:
         buttons.append(row)
+    buttons.append(
+        [InlineKeyboardButton("\U0001F3AF To'liq imtihon simulyatsiyasi (50 savol)", callback_data="exam:menu")]
+    )
     return InlineKeyboardMarkup(buttons)
+
+
+def exam_subjects_keyboard() -> InlineKeyboardMarkup:
+    """Pedagogikadan tashqari barcha fanlarni ro'yxatlaydi — har biri
+    to'liq imtihon simulyatsiyasini (35 fan + 15 pedagogika) boshlaydi."""
+    buttons = []
+    row = []
+    for key, data in SUBJECTS.items():
+        if key == PEDAGOGIKA_KEY:
+            continue
+        row.append(InlineKeyboardButton(data["nomi"], callback_data=f"exam:subject:{key}"))
+        if len(row) == 2:
+            buttons.append(row)
+            row = []
+    if row:
+        buttons.append(row)
+    buttons.append([InlineKeyboardButton("⬅️ Orqaga", callback_data="back:subjects")])
+    return InlineKeyboardMarkup(buttons)
+
+
+EXAM_MENU_TEXT = (
+    "\U0001F3AF <b>To'liq imtihon simulyatsiyasi</b>\n\n"
+    f"Fan tanlang — {EXAM_SUBJECT_COUNT} ta shu fandan + {EXAM_PEDAGOGIKA_COUNT} ta "
+    "pedagogika-psixologiyadan bo'lgan savollar bilan, haqiqiy attestatsiya "
+    f"imtihoniga o'xshash to'liq test ({EXAM_SUBJECT_COUNT + EXAM_PEDAGOGIKA_COUNT} savol) boshlanadi."
+)
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -168,10 +205,16 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
         "\U0001F4D6 <b>Qanday foydalanish:</b>\n\n"
         "/start — yo'nalishlar ro'yxatini ko'rsatadi\n"
         "/test — yo'nalishlar ro'yxatini qayta chiqaradi\n\n"
-        "Yo'nalishni tugma orqali tanlang — shu zahoti 10 ta tasodifiy "
-        "savoldan iborat test boshlanadi. Shuningdek, menga oddiy xabar "
-        "sifatida har qanday pedagogika yoki fan bo'yicha savol yozishingiz "
-        "mumkin — masalan: <i>\"Formativ baholash nima?\"</i>",
+        f"Fan yoki pedagogika tugmasini bossangiz — {QUIZ_LENGTH} ta tasodifiy "
+        "savoldan iborat tezkor test boshlanadi.\n"
+        "\U0001F3AF \"To'liq imtihon simulyatsiyasi\" tugmasini bossangiz — fan "
+        f"tanlaganingizdan so'ng {EXAM_SUBJECT_COUNT} ta fan savoli + "
+        f"{EXAM_PEDAGOGIKA_COUNT} ta pedagogika-psixologiya savolidan iborat "
+        "to'liq (50 savollik) imtihon boshlanadi — xuddi haqiqiy attestatsiya "
+        "imtihonidagidek.\n\n"
+        "Shuningdek, menga oddiy xabar sifatida har qanday pedagogika yoki "
+        "fan bo'yicha savol yozishingiz mumkin — masalan: "
+        "<i>\"Formativ baholash nima?\"</i>",
         parse_mode=ParseMode.HTML,
     )
 
@@ -257,6 +300,46 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             context,
             chosen,
             title=f"{subject['nomi']} — test",
+            return_cb="back:subjects",
+            restart_cb=data,
+        )
+        return
+
+    if data == "exam:menu":
+        await query.edit_message_text(
+            EXAM_MENU_TEXT, parse_mode=ParseMode.HTML, reply_markup=exam_subjects_keyboard()
+        )
+        return
+
+    if data.startswith("exam:subject:"):
+        subject_key = data.split(":", 2)[2]
+        subject = SUBJECTS.get(subject_key)
+        pedagogika = SUBJECTS.get(PEDAGOGIKA_KEY)
+        if not subject:
+            await query.edit_message_text("Yo'nalish topilmadi.")
+            return
+        subj_questions = list(subject.get("savollar", []))
+        random.shuffle(subj_questions)
+        subj_part = subj_questions[:EXAM_SUBJECT_COUNT]
+
+        ped_part = []
+        if pedagogika:
+            ped_questions = list(pedagogika.get("savollar", []))
+            random.shuffle(ped_questions)
+            ped_part = ped_questions[:EXAM_PEDAGOGIKA_COUNT]
+
+        combined = subj_part + ped_part
+        note = ""
+        if len(subj_part) < EXAM_SUBJECT_COUNT or len(ped_part) < EXAM_PEDAGOGIKA_COUNT:
+            note = (
+                f"\n\n⚠️ Diqqat: savollar bazasi hali to'liq emas — jami "
+                f"{len(combined)} ta savol bilan davom etilmoqda."
+            )
+        await start_quiz(
+            query,
+            context,
+            combined,
+            title=f"{subject['nomi']} — to'liq imtihon simulyatsiyasi{note}",
             return_cb="back:subjects",
             restart_cb=data,
         )

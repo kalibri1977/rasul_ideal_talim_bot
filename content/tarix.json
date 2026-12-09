@@ -1,18 +1,355 @@
 {
   "nomi": "Tarix",
   "savollar": [
-    {"savol": "Amir Temur davlatining poytaxti qaysi shahar edi?", "variantlar": ["Buxoro", "Samarqand", "Xiva", "Qo'qon"], "javob": 1},
-    {"savol": "Amir Temur qaysi yillarda yashagan?", "variantlar": ["1336-1405", "1241-1301", "1405-1447", "1300-1370"], "javob": 0},
-    {"savol": "O'zbekiston qachon mustaqillikni e'lon qilgan?", "variantlar": ["1990-yil 20-iyun", "1991-yil 31-avgust", "1992-yil 8-dekabr", "1989-yil 1-yanvar"], "javob": 1},
-    {"savol": "Ikkinchi jahon urushi qaysi yillarda bo'lgan?", "variantlar": ["1914-1918", "1939-1945", "1941-1945", "1936-1940"], "javob": 1},
-    {"savol": "Ikkinchi jahon urushi qachon yakunlangan (Yaponiyaning taslim bo'lishi)?", "variantlar": ["1945-yil 9-may", "1945-yil 2-sentabr", "1944-yil 1-yanvar", "1946-yil 3-mart"], "javob": 1},
-    {"savol": "Sug'd davlatining markazi qaysi shahar edi?", "variantlar": ["Buxoro", "Samarqand", "Xiva", "Marg'ilon"], "javob": 1},
-    {"savol": "Buyuk Ipak yo'li nima uchun ahamiyatli edi?", "variantlar": ["Faqat harbiy maqsadda", "Savdo va madaniy almashinuv uchun", "Faqat diniy maqsadda", "Faqat sayohat uchun"], "javob": 1},
-    {"savol": "Mirzo Ulug'bek qaysi sohada mashhur bo'lgan?", "variantlar": ["Tibbiyot", "Astronomiya", "Harbiy san'at", "Adabiyot"], "javob": 1},
-    {"savol": "Ulug'bek rasadxonasi qaysi shaharda qurilgan?", "variantlar": ["Buxoro", "Samarqand", "Termiz", "Andijon"], "javob": 1},
-    {"savol": "Birinchi jahon urushi qaysi yillarda bo'lgan?", "variantlar": ["1914-1918", "1904-1905", "1939-1945", "1917-1920"], "javob": 0},
-    {"savol": "Jadidlarning asosiy maqsadi nima edi?", "variantlar": ["Urush qilish", "Xalqni ma'rifat orqali uyg'otish", "Savdo rivojlantirish", "Dehqonchilik"], "javob": 1},
-    {"savol": "O'zbekiston SSR qachon tashkil topgan?", "variantlar": ["1917-yil", "1924-yil", "1936-yil", "1941-yil"], "javob": 1},
-    {"savol": "O'zbekiston SSR qachongacha Sovet Ittifoqi tarkibida bo'lgan?", "variantlar": ["1985-yilgacha", "1991-yilgacha", "2000-yilgacha", "1980-yilgacha"], "javob": 1}
+    {
+      "savol": "Amir Temur davlatining poytaxti qaysi shahar edi?",
+      "variantlar": [
+        "Buxoro",
+        "Samarqand",
+        "Xiva",
+        "Qo'qon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Amir Temur qaysi yillarda yashagan?",
+      "variantlar": [
+        "1336-1405",
+        "1241-1301",
+        "1405-1447",
+        "1300-1370"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'zbekiston qachon mustaqillikni e'lon qilgan?",
+      "variantlar": [
+        "1990-yil 20-iyun",
+        "1991-yil 31-avgust",
+        "1992-yil 8-dekabr",
+        "1989-yil 1-yanvar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ikkinchi jahon urushi qaysi yillarda bo'lgan?",
+      "variantlar": [
+        "1914-1918",
+        "1939-1945",
+        "1941-1945",
+        "1936-1940"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ikkinchi jahon urushi qachon yakunlangan (Yaponiyaning taslim bo'lishi)?",
+      "variantlar": [
+        "1945-yil 9-may",
+        "1945-yil 2-sentabr",
+        "1944-yil 1-yanvar",
+        "1946-yil 3-mart"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Sug'd davlatining markazi qaysi shahar edi?",
+      "variantlar": [
+        "Buxoro",
+        "Samarqand",
+        "Xiva",
+        "Marg'ilon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Buyuk Ipak yo'li nima uchun ahamiyatli edi?",
+      "variantlar": [
+        "Faqat harbiy maqsadda",
+        "Savdo va madaniy almashinuv uchun",
+        "Faqat diniy maqsadda",
+        "Faqat sayohat uchun"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Mirzo Ulug'bek qaysi sohada mashhur bo'lgan?",
+      "variantlar": [
+        "Tibbiyot",
+        "Astronomiya",
+        "Harbiy san'at",
+        "Adabiyot"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ulug'bek rasadxonasi qaysi shaharda qurilgan?",
+      "variantlar": [
+        "Buxoro",
+        "Samarqand",
+        "Termiz",
+        "Andijon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Birinchi jahon urushi qaysi yillarda bo'lgan?",
+      "variantlar": [
+        "1914-1918",
+        "1904-1905",
+        "1939-1945",
+        "1917-1920"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Jadidlarning asosiy maqsadi nima edi?",
+      "variantlar": [
+        "Urush qilish",
+        "Xalqni ma'rifat orqali uyg'otish",
+        "Savdo rivojlantirish",
+        "Dehqonchilik"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston SSR qachon tashkil topgan?",
+      "variantlar": [
+        "1917-yil",
+        "1924-yil",
+        "1936-yil",
+        "1941-yil"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston SSR qachongacha Sovet Ittifoqi tarkibida bo'lgan?",
+      "variantlar": [
+        "1985-yilgacha",
+        "1991-yilgacha",
+        "2000-yilgacha",
+        "1980-yilgacha"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qadimgi Xorazm davlati qaysi hududda joylashgan edi?",
+      "variantlar": [
+        "Amudaryoning quyi oqimi",
+        "Farg'ona vodiysi",
+        "Zarafshon vohasi",
+        "Tibet platosi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qang' davlati qaysi davrda mavjud bo'lgan?",
+      "variantlar": [
+        "Miloddan avvalgi III asr - milodiy IV asr",
+        "XX asr",
+        "XV asr",
+        "VIII asr"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qo'qon xonligi qachon tashkil topgan (taxminan)?",
+      "variantlar": [
+        "XVIII asr boshi",
+        "XV asr",
+        "XX asr",
+        "X asr"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Buxoro amirligi qachongacha mavjud bo'lgan?",
+      "variantlar": [
+        "1920-yilgacha",
+        "1991-yilgacha",
+        "1945-yilgacha",
+        "1917-yilgacha"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Xiva xonligi qachon tugatilgan?",
+      "variantlar": [
+        "1920-yil",
+        "1924-yil",
+        "1991-yil",
+        "1917-yil"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Chor Rossiyasi Turkistonni qachon bosib olgan (asosiy bosqinlar davri)?",
+      "variantlar": [
+        "XVII asr",
+        "XIX asr ikkinchi yarmi",
+        "XX asr boshi",
+        "XVIII asr"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Turkiston general-gubernatorligi markazi qaysi shahar edi?",
+      "variantlar": [
+        "Buxoro",
+        "Toshkent",
+        "Xiva",
+        "Qo'qon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "1917-yilgi Oktabr to'ntarishidan keyin O'rta Osiyoda qanday hokimiyat o'rnatildi?",
+      "variantlar": [
+        "Monarxiya",
+        "Sovet hokimiyati",
+        "Xalifalik",
+        "Mustamlaka"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston SSR tarkibiga qachon Qoraqalpog'iston qo'shilgan?",
+      "variantlar": [
+        "1936-yil",
+        "1924-yil",
+        "1941-yil",
+        "1991-yil"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "1937-1938-yillardagi ommaviy qatag'onlar qaysi davrga to'g'ri keladi?",
+      "variantlar": [
+        "Stalin siyosati davri",
+        "Mustaqillik davri",
+        "Amir Temur davri",
+        "Qo'qon xonligi davri"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ikkinchi jahon urushi davrida O'zbekistondan necha kishi frontga safarbar qilingan (keng tarqalgan ma'lumotga ko'ra, taxminan)?",
+      "variantlar": [
+        "Yuz mingdan ortiq",
+        "1,5 milliondan ortiq",
+        "10 mingdan kam",
+        "Safarbarlik bo'lmagan"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "1966-yildagi Toshkent zilzilasidan keyin shahar qanday tiklandi?",
+      "variantlar": [
+        "Butun SSSR xalqlari yordamida",
+        "Yolg'iz o'zi",
+        "Tiklanmadi",
+        "Xorijiy davlatlar yordamida"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'zbekiston Respublikasining Davlat bayrog'i qachon qabul qilingan?",
+      "variantlar": [
+        "1991-yil 18-noyabr",
+        "1992-yil 8-dekabr",
+        "1993-yil 1-iyul",
+        "1995-yil 1-yanvar"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'zbekiston Respublikasining milliy valyutasi (so'm) qachon muomalaga kiritilgan?",
+      "variantlar": [
+        "1993-yil",
+        "1994-yil 1-iyul",
+        "1991-yil",
+        "2000-yil"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Birinchi jahon urushi qaysi voqeadan keyin boshlangan?",
+      "variantlar": [
+        "Avstriya-Vengriya valiahdi otilgandan keyin",
+        "Fransiya inqilobidan keyin",
+        "Rossiya inqilobidan keyin",
+        "Hech qaysi voqeadan keyin"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qadimgi Yunonistonda demokratiya tushunchasi qaysi shaharda rivojlangan?",
+      "variantlar": [
+        "Sparta",
+        "Afina",
+        "Rim",
+        "Troya"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qadimgi Rim imperiyasi qachon ikkiga (G'arbiy va Sharqiy) bo'lingan?",
+      "variantlar": [
+        "IV asr oxiri (395-yil)",
+        "I asr",
+        "X asr",
+        "XV asr"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'rta asrlarda Yevropada feodalizm tizimi nimaga asoslangan edi?",
+      "variantlar": [
+        "Yer egaligi va qaram dehqonchilik",
+        "Sanoat ishlab chiqarish",
+        "Dengiz savdosi",
+        "Bank tizimi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Buyuk Fransuz inqilobi qaysi yilda boshlangan?",
+      "variantlar": [
+        "1789-yil",
+        "1917-yil",
+        "1861-yil",
+        "1848-yil"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sovuq urush nimani anglatadi?",
+      "variantlar": [
+        "AQSH va SSSR o'rtasidagi ochiq harbiy to'qnashuv",
+        "AQSH va SSSR o'rtasidagi siyosiy-mafkuraviy qarama-qarshilik (ochiq urushsiz)",
+        "Ikkinchi jahon urushining boshqa nomi",
+        "Yevropa davlatlari o'rtasidagi savdo urushi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "SSSR qachon tarqalib ketdi?",
+      "variantlar": [
+        "1991-yil",
+        "1985-yil",
+        "2000-yil",
+        "1989-yil"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Amir Temur sulolasidan bo'lgan, buyuk olim va shoh kim edi?",
+      "variantlar": [
+        "Bobur",
+        "Chingizxon",
+        "Chor Nikolay",
+        "Spartak"
+      ],
+      "javob": 0
+    }
   ]
 }

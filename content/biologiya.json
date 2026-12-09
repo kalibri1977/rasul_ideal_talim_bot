@@ -1,21 +1,355 @@
 {
   "nomi": "Biologiya",
   "savollar": [
-    {"savol": "Hujayraning irsiy ma'lumotini qaysi qism saqlaydi?", "variantlar": ["Sitoplazma", "Yadro", "Membrana", "Mitoxondriya"], "javob": 1},
-    {"savol": "Hujayraning 'energiya stansiyasi' deb ataladigan qismi?", "variantlar": ["Yadro", "Membrana", "Mitoxondriya", "Sitoplazma"], "javob": 2},
-    {"savol": "Fotosintez natijasida qanday gaz ajraladi?", "variantlar": ["Karbonat angidrid", "Kislorod", "Azot", "Vodorod"], "javob": 1},
-    {"savol": "Fotosintez qaysi organoidda sodir bo'ladi?", "variantlar": ["Mitoxondriya", "Yadro", "Xloroplast", "Ribosoma"], "javob": 2},
-    {"savol": "Aa x Aa chatishtirishda nasldagi genotip nisbati qanday?", "variantlar": ["1:1", "1:2:1", "3:1", "2:2"], "javob": 1},
-    {"savol": "Dominant belgi odatda qanday harf bilan belgilanadi?", "variantlar": ["Kichik harf", "Bosh harf", "Raqam", "Belgilanmaydi"], "javob": 1},
-    {"savol": "Evolyutsiya nazariyasini kim yaratgan?", "variantlar": ["Mendel", "Darvin", "Pavlov", "Linney"], "javob": 1},
-    {"savol": "Tabiiy tanlanish nima?", "variantlar": ["Tasodifiy o'lim", "Muhitga moslashganlarning yashab qolishi", "Sun'iy ko'paytirish", "Genetik mutatsiya"], "javob": 1},
-    {"savol": "Ozuqa zanjirida produsent kim hisoblanadi?", "variantlar": ["Yirtqich", "O'txo'r", "O'simlik", "Parchalovchi"], "javob": 2},
-    {"savol": "Ekosistema nima?", "variantlar": ["Faqat o'simliklar yig'indisi", "Tirik organizmlar va muhitning o'zaro bog'liq majmui", "Faqat hayvonlar dunyosi", "Faqat suv resurslari"], "javob": 1},
-    {"savol": "Markaziy asab tizimiga nimalar kiradi?", "variantlar": ["Nervlar", "Bosh va orqa miya", "Mushaklar", "Teri"], "javob": 1},
-    {"savol": "Reflektor yoy nima uchun xizmat qiladi?", "variantlar": ["Ovqat hazm qilish uchun", "Tezkor himoya reaksiyasi uchun", "Qon aylanish uchun", "Nafas olish uchun"], "javob": 1},
-    {"savol": "Kichik qon aylanish doirasi qaysi organlar orasida bo'ladi?", "variantlar": ["Yurak va o'pka", "Yurak va buyrak", "Miya va yurak", "Jigar va oshqozon"], "javob": 0},
-    {"savol": "O'pkada qaysi gaz almashinuvi sodir bo'ladi?", "variantlar": ["Faqat kislorod chiqadi", "Kislorod qonga, CO₂ tashqariga", "Faqat azot", "Faqat suv bug'i"], "javob": 1},
-    {"savol": "Antibiotiklar nimaga qarshi ishlatiladi?", "variantlar": ["Viruslarga", "Bakteriyalarga", "Zamburug'larga", "Barchasiga"], "javob": 1},
-    {"savol": "Mikroorganizmlar har doim zararlimi?", "variantlar": ["Ha, har doim", "Yo'q, ba'zilari foydali", "Faqat o'simliklar uchun zararli", "Faqat suvda zararli"], "javob": 1}
+    {
+      "savol": "Hujayraning irsiy ma'lumotini qaysi qism saqlaydi?",
+      "variantlar": [
+        "Sitoplazma",
+        "Yadro",
+        "Membrana",
+        "Mitoxondriya"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Hujayraning 'energiya stansiyasi' deb ataladigan qismi?",
+      "variantlar": [
+        "Yadro",
+        "Membrana",
+        "Mitoxondriya",
+        "Sitoplazma"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Fotosintez natijasida qanday gaz ajraladi?",
+      "variantlar": [
+        "Karbonat angidrid",
+        "Kislorod",
+        "Azot",
+        "Vodorod"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Fotosintez qaysi organoidda sodir bo'ladi?",
+      "variantlar": [
+        "Mitoxondriya",
+        "Yadro",
+        "Xloroplast",
+        "Ribosoma"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Aa x Aa chatishtirishda nasldagi genotip nisbati qanday?",
+      "variantlar": [
+        "1:1",
+        "1:2:1",
+        "3:1",
+        "2:2"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Dominant belgi odatda qanday harf bilan belgilanadi?",
+      "variantlar": [
+        "Kichik harf",
+        "Bosh harf",
+        "Raqam",
+        "Belgilanmaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Evolyutsiya nazariyasini kim yaratgan?",
+      "variantlar": [
+        "Mendel",
+        "Darvin",
+        "Pavlov",
+        "Linney"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Tabiiy tanlanish nima?",
+      "variantlar": [
+        "Tasodifiy o'lim",
+        "Muhitga moslashganlarning yashab qolishi",
+        "Sun'iy ko'paytirish",
+        "Genetik mutatsiya"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ozuqa zanjirida produsent kim hisoblanadi?",
+      "variantlar": [
+        "Yirtqich",
+        "O'txo'r",
+        "O'simlik",
+        "Parchalovchi"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Ekosistema nima?",
+      "variantlar": [
+        "Faqat o'simliklar yig'indisi",
+        "Tirik organizmlar va muhitning o'zaro bog'liq majmui",
+        "Faqat hayvonlar dunyosi",
+        "Faqat suv resurslari"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Markaziy asab tizimiga nimalar kiradi?",
+      "variantlar": [
+        "Nervlar",
+        "Bosh va orqa miya",
+        "Mushaklar",
+        "Teri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Reflektor yoy nima uchun xizmat qiladi?",
+      "variantlar": [
+        "Ovqat hazm qilish uchun",
+        "Tezkor himoya reaksiyasi uchun",
+        "Qon aylanish uchun",
+        "Nafas olish uchun"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kichik qon aylanish doirasi qaysi organlar orasida bo'ladi?",
+      "variantlar": [
+        "Yurak va o'pka",
+        "Yurak va buyrak",
+        "Miya va yurak",
+        "Jigar va oshqozon"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'pkada qaysi gaz almashinuvi sodir bo'ladi?",
+      "variantlar": [
+        "Faqat kislorod chiqadi",
+        "Kislorod qonga, CO₂ tashqariga",
+        "Faqat azot",
+        "Faqat suv bug'i"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Antibiotiklar nimaga qarshi ishlatiladi?",
+      "variantlar": [
+        "Viruslarga",
+        "Bakteriyalarga",
+        "Zamburug'larga",
+        "Barchasiga"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Mikroorganizmlar har doim zararlimi?",
+      "variantlar": [
+        "Ha, har doim",
+        "Yo'q, ba'zilari foydali",
+        "Faqat o'simliklar uchun zararli",
+        "Faqat suvda zararli"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Homeostaz nima?",
+      "variantlar": [
+        "Organizm ichki muhitining barqarorligini saqlash",
+        "Hujayra bo'linishi",
+        "Issiqlik ishlab chiqarish",
+        "Ovqat hazm qilish"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Immunitet nima vazifani bajaradi?",
+      "variantlar": [
+        "Organizmni kasallik qo'zg'atuvchilardan himoya qiladi",
+        "Faqat ovqat hazm qiladi",
+        "Faqat harakat qiladi",
+        "Faqat ko'rish funksiyasini bajaradi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Inson tanasida ayirish (siydik chiqarish) tizimining asosiy organi?",
+      "variantlar": [
+        "Jigar",
+        "Buyrak",
+        "Oshqozon",
+        "Taloq"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Endokrin bezlar nima ishlab chiqaradi?",
+      "variantlar": [
+        "Fermentlar",
+        "Gormonlar",
+        "Vitaminlar",
+        "Antikorlar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Insulin gormonini qaysi organ ishlab chiqaradi?",
+      "variantlar": [
+        "Jigar",
+        "Me'da osti bezi (pankreas)",
+        "Buyrak usti bezi",
+        "Qalqonsimon bez"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'simliklarda suv va minerallar ildizdan barglarga qaysi to'qima orqali o'tadi?",
+      "variantlar": [
+        "Floema",
+        "Ksilema",
+        "Epidermis",
+        "Parenxima"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'simliklarda assimilyatlar (organik moddalar) barglardan boshqa qismlarga qaysi to'qima orqali tashiladi?",
+      "variantlar": [
+        "Ksilema",
+        "Floema",
+        "Kutikula",
+        "Stoma"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Hayvonlar dunyosi tasnifida umurtqali hayvonlarning qaysi sinfi tuxum qo'yadi?",
+      "variantlar": [
+        "Sudralib yuruvchilar",
+        "Baliqlar",
+        "Qushlar",
+        "Barcha yuqoridagilar tuxum qo'yadi"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Viruslar qaysi xususiyatga ega?",
+      "variantlar": [
+        "Mustaqil ko'payadi",
+        "Faqat tirik hujayra ichida ko'payadi",
+        "Hujayra tuzilishiga ega",
+        "Fotosintez qiladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Biotexnologiya nima?",
+      "variantlar": [
+        "Tirik organizmlar yoki ularning qismlaridan foydalanib mahsulot olish fani",
+        "Faqat kompyuter dasturlash",
+        "Faqat qurilish texnologiyasi",
+        "Faqat kimyoviy sintez"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Odam qon guruhlari nechta asosiy turga bo'linadi (AB0 tizimi)?",
+      "variantlar": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Gen mutatsiyasi nima?",
+      "variantlar": [
+        "DNK tuzilishidagi o'zgarish",
+        "Faqat tashqi ko'rinish o'zgarishi",
+        "Faqat xulq-atvor o'zgarishi",
+        "Organizmning o'limi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Populyatsiya nima?",
+      "variantlar": [
+        "Bir turga mansub, ma'lum hududda yashovchi organizmlar to'plami",
+        "Faqat bitta organizm",
+        "Butun biosfera",
+        "Faqat o'simliklar"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Fotosintez tenglamasida reaksiyaga kiruvchi asosiy moddalar qaysilar?",
+      "variantlar": [
+        "Kislorod va glyukoza",
+        "Karbonat angidrid va suv",
+        "Azot va vodorod",
+        "Oltingugurt va temir"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Nafas olish jarayonida hujayrada energiya qaysi modda shaklida saqlanadi?",
+      "variantlar": [
+        "DNK",
+        "ATP",
+        "RNK",
+        "Glyukoza"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Amyoba qaysi organizmlar guruhiga kiradi?",
+      "variantlar": [
+        "Ko'p hujayrali hayvonlar",
+        "Bir hujayrali organizmlar (protozoa)",
+        "O'simliklar",
+        "Zamburug'lar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Antibiotiklarga chidamlilik qanday hodisa?",
+      "variantlar": [
+        "Bakteriyalarning tabiiy tanlanish orqali antibiotikka moslashishi",
+        "Virusning yo'qolishi",
+        "Hujayra bo'linishining to'xtashi",
+        "Fotosintezning kuchayishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ekologik faktorlar nechta asosiy guruhga bo'linadi?",
+      "variantlar": [
+        "Faqat 1 ta",
+        "Abiotik, biotik va antropogen",
+        "Faqat biotik",
+        "Faqat abiotik"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qon tarkibidagi qizil qon tanachalari (eritrotsitlar) asosiy vazifasi?",
+      "variantlar": [
+        "Immunitetni ta'minlash",
+        "Kislorod tashish",
+        "Qon ivishini ta'minlash",
+        "Gormon ishlab chiqarish"
+      ],
+      "javob": 1
+    }
   ]
 }

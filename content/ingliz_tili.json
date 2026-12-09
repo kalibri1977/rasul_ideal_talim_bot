@@ -1,16 +1,355 @@
 {
   "nomi": "Ingliz tili",
   "savollar": [
-    {"savol": "She ___ (go) to school every day. To'g'ri shaklni tanlang.", "variantlar": ["go", "goes", "going", "gone"], "javob": 1},
-    {"savol": "Present Simple qachon ishlatiladi?", "variantlar": ["Hozir sodir bo'layotgan harakat", "Doimiy/odatiy harakatlar", "Kelajak reja", "O'tgan harakat"], "javob": 1},
-    {"savol": "Present Perfect qanday shakllanadi?", "variantlar": ["will+V1", "have/has+V3", "be+V-ing", "did+V1"], "javob": 1},
-    {"savol": "'I ___ finished my homework.' bo'shliqqa mos so'z?", "variantlar": ["have", "has", "had", "having"], "javob": 0},
-    {"savol": "Qobiliyatni ifodalash uchun qaysi modal fe'l ishlatiladi?", "variantlar": ["Must", "Can", "Should", "Will"], "javob": 1},
-    {"savol": "Maslahat berish uchun qaysi modal fe'l ishlatiladi?", "variantlar": ["Can", "Must", "Should", "May"], "javob": 2},
-    {"savol": "'Go' fe'lining Past Simple shakli qaysi?", "variantlar": ["Goed", "Went", "Gone", "Going"], "javob": 1},
-    {"savol": "Spontan qarorni ifodalash uchun qaysi shakl ishlatiladi?", "variantlar": ["Going to", "Will", "Present Simple", "Past Simple"], "javob": 1},
-    {"savol": "First conditional qanday holatlar uchun ishlatiladi?", "variantlar": ["Xayoliy o'tmish", "Real kelajak", "Umumiy haqiqat", "O'tgan harakat"], "javob": 1},
-    {"savol": "Passive Voice qanday shakllanadi?", "variantlar": ["be+V3", "have+V3", "will+V1", "be+V-ing"], "javob": 0},
-    {"savol": "'Good' so'zining qiyosiy (comparative) darajasi qaysi?", "variantlar": ["Gooder", "Better", "More good", "Best"], "javob": 1}
+    {
+      "savol": "She ___ (go) to school every day. To'g'ri shaklni tanlang.",
+      "variantlar": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Present Simple qachon ishlatiladi?",
+      "variantlar": [
+        "Hozir sodir bo'layotgan harakat",
+        "Doimiy/odatiy harakatlar",
+        "Kelajak reja",
+        "O'tgan harakat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Present Perfect qanday shakllanadi?",
+      "variantlar": [
+        "will+V1",
+        "have/has+V3",
+        "be+V-ing",
+        "did+V1"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'I ___ finished my homework.' bo'shliqqa mos so'z?",
+      "variantlar": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qobiliyatni ifodalash uchun qaysi modal fe'l ishlatiladi?",
+      "variantlar": [
+        "Must",
+        "Can",
+        "Should",
+        "Will"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Maslahat berish uchun qaysi modal fe'l ishlatiladi?",
+      "variantlar": [
+        "Can",
+        "Must",
+        "Should",
+        "May"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "'Go' fe'lining Past Simple shakli qaysi?",
+      "variantlar": [
+        "Goed",
+        "Went",
+        "Gone",
+        "Going"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Spontan qarorni ifodalash uchun qaysi shakl ishlatiladi?",
+      "variantlar": [
+        "Going to",
+        "Will",
+        "Present Simple",
+        "Past Simple"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "First conditional qanday holatlar uchun ishlatiladi?",
+      "variantlar": [
+        "Xayoliy o'tmish",
+        "Real kelajak",
+        "Umumiy haqiqat",
+        "O'tgan harakat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Passive Voice qanday shakllanadi?",
+      "variantlar": [
+        "be+V3",
+        "have+V3",
+        "will+V1",
+        "be+V-ing"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'Good' so'zining qiyosiy (comparative) darajasi qaysi?",
+      "variantlar": [
+        "Gooder",
+        "Better",
+        "More good",
+        "Best"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'She is ___ (read) a book now.' to'g'ri shakl?",
+      "variantlar": [
+        "read",
+        "reads",
+        "reading",
+        "readed"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Present Continuous qachon ishlatiladi?",
+      "variantlar": [
+        "Hozir sodir bo'layotgan harakat uchun",
+        "Doimiy harakat uchun",
+        "O'tgan harakat uchun",
+        "Umumiy haqiqat uchun"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Past Continuous qanday shakllanadi?",
+      "variantlar": [
+        "was/were + V-ing",
+        "have/has + V3",
+        "will + V1",
+        "did + V1"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Present Perfect Continuous qanday shakllanadi?",
+      "variantlar": [
+        "have/has been + V-ing",
+        "was/were + V-ing",
+        "will have + V3",
+        "did + V-ing"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'a' va 'an' artikllari qachon ishlatiladi?",
+      "variantlar": [
+        "Noaniq, birlik sanaladigan otlar bilan",
+        "Faqat ko'plik otlar bilan",
+        "Faqat aniq otlar bilan",
+        "Hech qachon ishlatilmaydi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'the' artikli qachon ishlatiladi?",
+      "variantlar": [
+        "Aniq, bilingan narsa haqida gapirilganda",
+        "Faqat umumiy narsalar haqida",
+        "Faqat sonlar bilan",
+        "Hech qachon"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'in', 'on', 'at' - bular qanday so'z turkumi?",
+      "variantlar": [
+        "Bog'lovchi",
+        "Predlog (ko'makchi)",
+        "Fe'l",
+        "Sifat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Savol gapida yordamchi fe'l odatda qayerga qo'yiladi?",
+      "variantlar": [
+        "Gap oxiriga",
+        "Ega oldidan",
+        "Ega bilan kesim orasiga",
+        "Hech qaerga qo'yilmaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Reported speech (ko'chirma gap)da 'say' so'zidan keyin to'g'ridan-to'g'ri nutqdagi zamon odatda qanday o'zgaradi?",
+      "variantlar": [
+        "O'zgarmaydi",
+        "Bir zamon orqaga suriladi",
+        "Kelasi zamonga o'tadi",
+        "Doim Present bo'ladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Relative clause (aniqlovchi ergash gap)da odamlar uchun qaysi so'z ishlatiladi?",
+      "variantlar": [
+        "which",
+        "who",
+        "what",
+        "whose (faqat)"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Relative clause'da narsalar uchun qaysi so'z ishlatiladi?",
+      "variantlar": [
+        "who",
+        "which",
+        "whom",
+        "-"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Gerund (fe'l+ing, ot vazifasida) qanday hosil bo'ladi?",
+      "variantlar": [
+        "V+ing",
+        "V+ed",
+        "to+V",
+        "V3"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'I enjoy ___ (read) books.' to'g'ri shakl?",
+      "variantlar": [
+        "read",
+        "to read",
+        "reading",
+        "reads"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "'I want ___ (go) home.' to'g'ri shakl?",
+      "variantlar": [
+        "go",
+        "going",
+        "to go",
+        "went"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Inglizcha oddiy gapda so'z tartibi odatda qanday?",
+      "variantlar": [
+        "Kesim-Ega-To'ldiruvchi",
+        "Ega-Kesim-To'ldiruvchi (SVO)",
+        "To'ldiruvchi-Ega-Kesim",
+        "Erkin tartib"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Happy' so'zining antonimi (zid ma'nolisi)?",
+      "variantlar": [
+        "Joyful",
+        "Sad",
+        "Glad",
+        "Cheerful"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Big' so'zining sinonimi?",
+      "variantlar": [
+        "Small",
+        "Large",
+        "Tiny",
+        "Little"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Give up' iboraviy fe'li (phrasal verb) nimani anglatadi?",
+      "variantlar": [
+        "Davom ettirmoq",
+        "Voz kechmoq, tashlab qo'ymoq",
+        "Boshlamoq",
+        "Yordam bermoq"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Look after' iboraviy fe'li nimani anglatadi?",
+      "variantlar": [
+        "G'amxo'rlik qilmoq, qaramoq",
+        "Qidirmoq",
+        "Nafratlanmoq",
+        "Unutmoq"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Modal fe'l 'must' qanday ma'noni bildiradi?",
+      "variantlar": [
+        "Ruxsat",
+        "Majburiyat (zarurat)",
+        "Shubha",
+        "Imkoniyat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Zero conditional (0-conditional) qachon ishlatiladi?",
+      "variantlar": [
+        "Umumiy haqiqat va ilmiy faktlar uchun",
+        "Faqat o'tmish uchun",
+        "Faqat kelasi uchun",
+        "Faqat xayoliy vaziyat uchun"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Second conditional qanday vaziyatlar uchun ishlatiladi?",
+      "variantlar": [
+        "Real kelajak",
+        "Xayoliy, hozirgi/kelajakdagi imkonsiz vaziyat",
+        "O'tmishdagi real voqea",
+        "Umumiy haqiqat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Much' va 'many' so'zlarining farqi nimada?",
+      "variantlar": [
+        "'Much' sanaladigan, 'many' sanalmaydigan otlar bilan",
+        "'Many' sanaladigan, 'much' sanalmaydigan otlar bilan",
+        "Farqi yo'q",
+        "Ikkalasi ham fe'l bilan ishlatiladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'a few' va 'a little' farqi?",
+      "variantlar": [
+        "'a few' sanaladigan, 'a little' sanalmaydigan otlar bilan ishlatiladi",
+        "Farqi yo'q",
+        "Ikkalasi faqat ko'plik otlar bilan",
+        "Ikkalasi faqat fe'l bilan"
+      ],
+      "javob": 0
+    }
   ]
 }

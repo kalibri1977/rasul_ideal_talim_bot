@@ -1,24 +1,355 @@
 {
   "nomi": "Fizika",
   "savollar": [
-    {"savol": "Nyutonning 2-qonuni formulasi qaysi?", "variantlar": ["F=ma", "F=mv", "F=m/a", "F=ma²"], "javob": 0},
-    {"savol": "Jismga tashqi kuch ta'sir qilmasa, u qanday harakatda bo'ladi (1-qonun)?",
-     "variantlar": ["Tezlanuvchi harakatda", "Tinch holatda yoki to'g'ri chiziqli tekis harakatda", "Aylanma harakatda", "To'xtaydi"], "javob": 1},
-    {"savol": "Om qonuni formulasi?", "variantlar": ["I=U/R", "I=U·R", "I=U+R", "I=R/U"], "javob": 0},
-    {"savol": "Elektr quvvati formulasi?", "variantlar": ["P=U/I", "P=U·I", "P=I/U", "P=U-I"], "javob": 1},
-    {"savol": "Kinetik energiya formulasi?", "variantlar": ["E=mgh", "E=mv²/2", "E=mv", "E=m/v"], "javob": 1},
-    {"savol": "Potensial energiya formulasi?", "variantlar": ["E=mgh", "E=mv²/2", "E=ma", "E=Fs"], "javob": 0},
-    {"savol": "Termodinamikaning 1-qonuni formulasi?", "variantlar": ["Q=ΔU+A", "Q=ΔU-A", "Q=A-ΔU", "Q=ΔU·A"], "javob": 0},
-    {"savol": "Issiqlik miqdori formulasi?", "variantlar": ["Q=cm/Δt", "Q=cmΔt", "Q=c/mΔt", "Q=c+mΔt"], "javob": 1},
-    {"savol": "Chastota va davr orasidagi bog'lanish qanday?", "variantlar": ["f=T", "f=1/T", "f=T²", "f=2T"], "javob": 1},
-    {"savol": "Matematik mayatnik davri formulasi?", "variantlar": ["T=2π√(l/g)", "T=2πlg", "T=√(l/g)", "T=2π(l/g)"], "javob": 0},
-    {"savol": "Yorug'likning qaytish qonuniga ko'ra:", "variantlar": ["Tushish burchagi qaytish burchagidan katta", "Tushish burchagi qaytish burchagiga teng", "Tushish burchagi qaytish burchagidan kichik", "Bog'liqlik yo'q"], "javob": 1},
-    {"savol": "Yorug'likning bir muhitdan ikkinchisiga o'tishda yo'nalishini o'zgartirishi qanday ataladi?",
-     "variantlar": ["Qaytish", "Sinish", "Difraksiya", "Interferensiya"], "javob": 1},
-    {"savol": "Elektromagnit induksiya qaysi qonunga asoslangan?", "variantlar": ["Om qonuni", "Faradey qonuni", "Nyuton qonuni", "Pifagor teoremasi"], "javob": 1},
-    {"savol": "Elektromagnit induksiya hodisasi qayerda qo'llaniladi?",
-     "variantlar": ["Faqat soatlarda", "Generator va transformatorlarda", "Faqat batareyalarda", "Faqat lampalarda"], "javob": 1},
-    {"savol": "Massa soni (A) nimaga teng?", "variantlar": ["Faqat protonlar soniga", "Faqat neytronlar soniga", "Protonlar+neytronlar soniga", "Elektronlar soniga"], "javob": 2},
-    {"savol": "Radioaktivlik nima?", "variantlar": ["Yadroning barqarorligi", "Beqaror yadrolarning o'z-o'zidan parchalanishi", "Elektronlarning harakati", "Protonlarning parchalanishi"], "javob": 1}
+    {
+      "savol": "Nyutonning 2-qonuni formulasi qaysi?",
+      "variantlar": [
+        "F=ma",
+        "F=mv",
+        "F=m/a",
+        "F=ma²"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Jismga tashqi kuch ta'sir qilmasa, u qanday harakatda bo'ladi (1-qonun)?",
+      "variantlar": [
+        "Tezlanuvchi harakatda",
+        "Tinch holatda yoki to'g'ri chiziqli tekis harakatda",
+        "Aylanma harakatda",
+        "To'xtaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Om qonuni formulasi?",
+      "variantlar": [
+        "I=U/R",
+        "I=U·R",
+        "I=U+R",
+        "I=R/U"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Elektr quvvati formulasi?",
+      "variantlar": [
+        "P=U/I",
+        "P=U·I",
+        "P=I/U",
+        "P=U-I"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kinetik energiya formulasi?",
+      "variantlar": [
+        "E=mgh",
+        "E=mv²/2",
+        "E=mv",
+        "E=m/v"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Potensial energiya formulasi?",
+      "variantlar": [
+        "E=mgh",
+        "E=mv²/2",
+        "E=ma",
+        "E=Fs"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Termodinamikaning 1-qonuni formulasi?",
+      "variantlar": [
+        "Q=ΔU+A",
+        "Q=ΔU-A",
+        "Q=A-ΔU",
+        "Q=ΔU·A"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Issiqlik miqdori formulasi?",
+      "variantlar": [
+        "Q=cm/Δt",
+        "Q=cmΔt",
+        "Q=c/mΔt",
+        "Q=c+mΔt"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Chastota va davr orasidagi bog'lanish qanday?",
+      "variantlar": [
+        "f=T",
+        "f=1/T",
+        "f=T²",
+        "f=2T"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Matematik mayatnik davri formulasi?",
+      "variantlar": [
+        "T=2π√(l/g)",
+        "T=2πlg",
+        "T=√(l/g)",
+        "T=2π(l/g)"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Yorug'likning qaytish qonuniga ko'ra:",
+      "variantlar": [
+        "Tushish burchagi qaytish burchagidan katta",
+        "Tushish burchagi qaytish burchagiga teng",
+        "Tushish burchagi qaytish burchagidan kichik",
+        "Bog'liqlik yo'q"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yorug'likning bir muhitdan ikkinchisiga o'tishda yo'nalishini o'zgartirishi qanday ataladi?",
+      "variantlar": [
+        "Qaytish",
+        "Sinish",
+        "Difraksiya",
+        "Interferensiya"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Elektromagnit induksiya qaysi qonunga asoslangan?",
+      "variantlar": [
+        "Om qonuni",
+        "Faradey qonuni",
+        "Nyuton qonuni",
+        "Pifagor teoremasi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Elektromagnit induksiya hodisasi qayerda qo'llaniladi?",
+      "variantlar": [
+        "Faqat soatlarda",
+        "Generator va transformatorlarda",
+        "Faqat batareyalarda",
+        "Faqat lampalarda"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Massa soni (A) nimaga teng?",
+      "variantlar": [
+        "Faqat protonlar soniga",
+        "Faqat neytronlar soniga",
+        "Protonlar+neytronlar soniga",
+        "Elektronlar soniga"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Radioaktivlik nima?",
+      "variantlar": [
+        "Yadroning barqarorligi",
+        "Beqaror yadrolarning o'z-o'zidan parchalanishi",
+        "Elektronlarning harakati",
+        "Protonlarning parchalanishi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Jismning tezlanishi nima?",
+      "variantlar": [
+        "Tezlik o'zgarish tezligi",
+        "Masofa",
+        "Vaqt",
+        "Impuls"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Erkin tushish tezlanishi (g) qancha (taxminan)?",
+      "variantlar": [
+        "5 m/s²",
+        "9.8 m/s²",
+        "15 m/s²",
+        "20 m/s²"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Impuls formulasi?",
+      "variantlar": [
+        "p=mv",
+        "p=ma",
+        "p=mgh",
+        "p=Fs"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Mexanik ish formulasi?",
+      "variantlar": [
+        "A=F/s",
+        "A=Fs",
+        "A=F+s",
+        "A=Fs²"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Quvvat formulasi?",
+      "variantlar": [
+        "N=A/t",
+        "N=At",
+        "N=A+t",
+        "N=t/A"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Arximed qonuniga ko'ra, suyuqlikka botirilgan jismga ta'sir etuvchi ko'tarish kuchi nimaga teng?",
+      "variantlar": [
+        "Jism og'irligiga",
+        "Siqib chiqarilgan suyuqlik og'irligiga",
+        "Jism hajmiga",
+        "Suyuqlik zichligiga"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Bosim formulasi?",
+      "variantlar": [
+        "p=F/S",
+        "p=FS",
+        "p=F+S",
+        "p=S/F"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tovush tezligi havoda (taxminan, 20°C da) qancha?",
+      "variantlar": [
+        "150 m/s",
+        "340 m/s",
+        "500 m/s",
+        "1000 m/s"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Elektr zaryadining SI tizimidagi birligi?",
+      "variantlar": [
+        "Amper",
+        "Kulon",
+        "Volt",
+        "Om"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Parallel ulangan qarshiliklarda umumiy qarshilik qanday hisoblanadi?",
+      "variantlar": [
+        "Yig'indisiga teng",
+        "1/R=1/R1+1/R2+...",
+        "Ko'paytmasiga teng",
+        "Farqiga teng"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ketma-ket ulangan qarshiliklarda umumiy qarshilik qanday hisoblanadi?",
+      "variantlar": [
+        "R=R1+R2+...",
+        "1/R=1/R1+1/R2",
+        "R=R1×R2",
+        "R=R1-R2"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Magnit maydon kuchlanganligi qaysi harf bilan belgilanadi?",
+      "variantlar": [
+        "E",
+        "B (yoki H)",
+        "I",
+        "U"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Elektr toki magnit maydonda qanday kuch ta'sirida bo'ladi?",
+      "variantlar": [
+        "Gravitatsiya kuchi",
+        "Amper kuchi",
+        "Arximed kuchi",
+        "Ishqalanish kuchi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Issiqlik dvigatelining FIK (foydali ish koeffitsienti) nimani bildiradi?",
+      "variantlar": [
+        "Sarflangan energiyaning foydali ishga aylangan qismini",
+        "Umumiy energiyani",
+        "Faqat issiqlikni",
+        "Hajmni"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Molekulalarning tartibsiz harakati qanday ataladi?",
+      "variantlar": [
+        "Broun harakati",
+        "Tebranma harakat",
+        "Aylanma harakat",
+        "Notekis harakat"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Gazning holat tenglamasi (Mendeleyev-Klapeyron) qaysi?",
+      "variantlar": [
+        "pV=nRT",
+        "pV=nR/T",
+        "p=VRT",
+        "pV=RT/n"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Jism qattiq, suyuq va gazsimon holatlar orasida o'tishda nima o'zgaradi?",
+      "variantlar": [
+        "Massasi",
+        "Agregat holati",
+        "Zaryadi",
+        "Rangi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yorug'likning tarqalish tezligi vakuumda qancha (taxminan)?",
+      "variantlar": [
+        "300 000 km/s",
+        "150 000 km/s",
+        "1000 km/s",
+        "3000 km/s"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Linzaning optik kuchi qanday birlikda o'lchanadi?",
+      "variantlar": [
+        "Lyuks",
+        "Dioptriya",
+        "Vatt",
+        "Kandela"
+      ],
+      "javob": 1
+    }
   ]
 }

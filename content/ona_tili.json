@@ -1,17 +1,355 @@
 {
   "nomi": "Ona tili va adabiyot",
   "savollar": [
-    {"savol": "Gapning bosh bo'laklari qaysilar?", "variantlar": ["Aniqlovchi, hol", "Ega, kesim", "To'ldiruvchi, hol", "Barcha ikkinchi darajali bo'laklar"], "javob": 1},
-    {"savol": "'Tez' so'zi gapda qanday bo'lak bo'lib keladi?", "variantlar": ["Ega", "Kesim", "Hol", "Aniqlovchi"], "javob": 2},
-    {"savol": "'Chiroyli' so'zi qaysi turkumga kiradi?", "variantlar": ["Ot", "Sifat", "Son", "Fe'l"], "javob": 1},
-    {"savol": "'Yozmoq' so'zi qaysi turkumga kiradi?", "variantlar": ["Ot", "Sifat", "Fe'l", "Ravish"], "javob": 2},
-    {"savol": "Alisher Navoiyning 'Xamsa' asari nechta dostondan iborat?", "variantlar": ["3", "4", "5", "6"], "javob": 2},
-    {"savol": "Alisher Navoiy qaysi asrda yashagan?", "variantlar": ["XIV-XV asr", "XV-XVI asr", "XVI-XVII asr", "XIII asr"], "javob": 1},
-    {"savol": "Ergashgan qo'shma gapda qanday bog'lovchi/qo'shimcha ishlatiladi?", "variantlar": ["va, lekin", "agar, chunki, -sa", "yoki, ham", "ammo, biroq"], "javob": 1},
-    {"savol": "Atoqli otlar qanday yoziladi?", "variantlar": ["Kichik harf bilan", "Bosh harf bilan", "Qavs ichida", "Tire bilan"], "javob": 1},
-    {"savol": "O'zbek adabiyotidagi birinchi roman qaysi?", "variantlar": ["Mehrobdan chayon", "O'tkan kunlar", "Sarob", "Qutlug' qon"], "javob": 1},
-    {"savol": "'O'tkan kunlar' romani kim tomonidan yozilgan?", "variantlar": ["Cho'lpon", "Abdulla Qodiriy", "Abdulla Oripov", "Oybek"], "javob": 1},
-    {"savol": "'Yulduzdek yarqiragan ko'zlar' iborasida qaysi tasvir vositasi ishlatilgan?", "variantlar": ["Metafora", "O'xshatish", "Mubolag'a", "Jonlantirish"], "javob": 1},
-    {"savol": "O'zbek tilida nechta unli tovush bor?", "variantlar": ["5", "6", "7", "8"], "javob": 1}
+    {
+      "savol": "Gapning bosh bo'laklari qaysilar?",
+      "variantlar": [
+        "Aniqlovchi, hol",
+        "Ega, kesim",
+        "To'ldiruvchi, hol",
+        "Barcha ikkinchi darajali bo'laklar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Tez' so'zi gapda qanday bo'lak bo'lib keladi?",
+      "variantlar": [
+        "Ega",
+        "Kesim",
+        "Hol",
+        "Aniqlovchi"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "'Chiroyli' so'zi qaysi turkumga kiradi?",
+      "variantlar": [
+        "Ot",
+        "Sifat",
+        "Son",
+        "Fe'l"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Yozmoq' so'zi qaysi turkumga kiradi?",
+      "variantlar": [
+        "Ot",
+        "Sifat",
+        "Fe'l",
+        "Ravish"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Alisher Navoiyning 'Xamsa' asari nechta dostondan iborat?",
+      "variantlar": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Alisher Navoiy qaysi asrda yashagan?",
+      "variantlar": [
+        "XIV-XV asr",
+        "XV-XVI asr",
+        "XVI-XVII asr",
+        "XIII asr"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ergashgan qo'shma gapda qanday bog'lovchi/qo'shimcha ishlatiladi?",
+      "variantlar": [
+        "va, lekin",
+        "agar, chunki, -sa",
+        "yoki, ham",
+        "ammo, biroq"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Atoqli otlar qanday yoziladi?",
+      "variantlar": [
+        "Kichik harf bilan",
+        "Bosh harf bilan",
+        "Qavs ichida",
+        "Tire bilan"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbek adabiyotidagi birinchi roman qaysi?",
+      "variantlar": [
+        "Mehrobdan chayon",
+        "O'tkan kunlar",
+        "Sarob",
+        "Qutlug' qon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'O'tkan kunlar' romani kim tomonidan yozilgan?",
+      "variantlar": [
+        "Cho'lpon",
+        "Abdulla Qodiriy",
+        "Abdulla Oripov",
+        "Oybek"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Yulduzdek yarqiragan ko'zlar' iborasida qaysi tasvir vositasi ishlatilgan?",
+      "variantlar": [
+        "Metafora",
+        "O'xshatish",
+        "Mubolag'a",
+        "Jonlantirish"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbek tilida nechta unli tovush bor?",
+      "variantlar": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ot so'z turkumi nimani bildiradi?",
+      "variantlar": [
+        "Harakatni",
+        "Predmetni",
+        "Belgini",
+        "Holatni"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Son so'z turkumi nimani ifodalaydi?",
+      "variantlar": [
+        "Miqdor yoki tartibni",
+        "Harakatni",
+        "Belgini",
+        "O'rinni"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Olmosh nima?",
+      "variantlar": [
+        "Ot, sifat, son o'rnida qo'llanadigan so'z turkumi",
+        "Fe'lning bir turi",
+        "Gap bo'lagi emas",
+        "Qo'shimcha turi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ravish so'z turkumi odatda qaysi so'roqqa javob beradi?",
+      "variantlar": [
+        "Kim? Nima?",
+        "Qanday? Qachon? Qayerda?",
+        "Nechanchi?",
+        "Kimning?"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Undov so'zlar nimani ifodalaydi?",
+      "variantlar": [
+        "His-tuyg'u yoki da'vatni",
+        "Predmetni",
+        "Sonni",
+        "Harakatni"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ega va kesim o'rtasidagi bog'lanish qanday ataladi?",
+      "variantlar": [
+        "Moslashuv",
+        "Predikativ munosabat",
+        "Boshqaruv",
+        "Bitishuv"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Uyushiq bo'laklar orasiga odatda qanday tinish belgisi qo'yiladi?",
+      "variantlar": [
+        "Nuqta",
+        "Vergul",
+        "Ikki nuqta",
+        "Qo'shtirnoq"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kirish so'zlar gapda qanday ajratiladi?",
+      "variantlar": [
+        "Vergul bilan ajratiladi",
+        "Ajratilmaydi",
+        "Qavs ichiga olinadi doim",
+        "Katta harf bilan yoziladi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sodda gap nechta grammatik asosga ega bo'ladi?",
+      "variantlar": [
+        "Bitta",
+        "Ikkita",
+        "Uchta",
+        "Cheklanmagan"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qo'shma gap nechta sodda gapdan tashkil topadi?",
+      "variantlar": [
+        "Faqat bitta",
+        "Kamida ikkita",
+        "Hech qanday qoida yo'q",
+        "Faqat uchta"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Abdulla Oripov qaysi sohada ijod qilgan?",
+      "variantlar": [
+        "Faqat nasr",
+        "She'riyat (shoir)",
+        "Faqat tarjima",
+        "Faqat dramaturgiya"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Cho'lpon qaysi adabiy oqim vakili sifatida tanilgan?",
+      "variantlar": [
+        "Jadidchilik adabiyoti",
+        "Qadimgi adabiyot",
+        "Faqat tarjima adabiyoti",
+        "G'arb romantizmi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Oybekning mashhur romani qaysi?",
+      "variantlar": [
+        "O'tkan kunlar",
+        "Navoiy",
+        "Sarob",
+        "Shum bola"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'Shum bola' asari kim tomonidan yozilgan?",
+      "variantlar": [
+        "G'afur G'ulom",
+        "Abdulla Qahhor",
+        "Said Ahmad",
+        "Oybek"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Zulfiya qaysi sohada tanilgan shaxs?",
+      "variantlar": [
+        "Shoira",
+        "Olima-fizik",
+        "Davlat arbobi",
+        "Rassom"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Metafora nima?",
+      "variantlar": [
+        "Ikki narsani 'kabi', 'dek' so'zlari bilan solishtirish",
+        "Ko'chma ma'noda, yashirin o'xshatish",
+        "Ortiqcha bo'rttirish",
+        "Narsani jonlantirish"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Jonlantirish (personifikatsiya) badiiy san'ati nima?",
+      "variantlar": [
+        "Jonsiz narsalarga jon xususiyatini berish",
+        "Ikki narsani solishtirish",
+        "Ortiqcha bo'rttirish",
+        "Kichraytirish"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qofiya nima?",
+      "variantlar": [
+        "She'r qatorlaridagi oxirgi so'zlarning ohangdosh takrorlanishi",
+        "Bo'g'inlar soni",
+        "Mavzu",
+        "Janr"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'zbek tilida nechta undosh tovush bor (taxminan)?",
+      "variantlar": [
+        "10 ta",
+        "24 ta",
+        "15 ta",
+        "30 ta"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qo'shma so'zlar qanday yoziladi (asosiy qoida)?",
+      "variantlar": [
+        "Har doim chiziqcha bilan",
+        "Qoidalarga ko'ra qo'shib yoki chiziqcha bilan yoziladi",
+        "Har doim ajratib yoziladi",
+        "Faqat bosh harf bilan"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Sifatdosh fe'lning qaysi shakli hisoblanadi?",
+      "variantlar": [
+        "Fe'lning harakat nomi shakli",
+        "Fe'l va sifat xususiyatini birlashtirgan shakl",
+        "Faqat kesim bo'lib keladigan shakl",
+        "Undalma"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ravishdosh fe'lning qaysi shakli hisoblanadi?",
+      "variantlar": [
+        "Harakatning boshqa harakatga qo'shimcha holatini bildiruvchi shakl",
+        "Faqat kelasi zamon shakli",
+        "Faqat o'tgan zamon shakli",
+        "Ot turkumi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Murojaat (undalma) gap bo'lagi hisoblanadimi?",
+      "variantlar": [
+        "Ha, ikkinchi darajali bo'lak",
+        "Yo'q, gap bo'lagi emas",
+        "Ha, ega hisoblanadi",
+        "Ha, kesim hisoblanadi"
+      ],
+      "javob": 1
+    }
   ]
 }

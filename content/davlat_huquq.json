@@ -1,45 +1,355 @@
 {
   "nomi": "Davlat va huquq asoslari",
   "savollar": [
-    {"savol": "O'zbekiston Respublikasining birinchi Konstitutsiyasi qachon qabul qilingan?",
-     "variantlar": ["1991-yil 31-avgust", "1992-yil 8-dekabr", "1990-yil 20-iyun", "1993-yil 1-yanvar"], "javob": 1},
-    {"savol": "Yangi tahrirdagi Konstitutsiya qachon referendum orqali qabul qilindi?",
-     "variantlar": ["2021-yil 1-yanvar", "2022-yil 9-may", "2023-yil 30-aprel", "2024-yil 8-dekabr"], "javob": 2},
-    {"savol": "Konstitutsiyaga ko'ra, O'zbekiston qanday davlat?",
-     "variantlar": ["Monarxiya", "Suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat", "Federativ davlat", "Diniy davlat"], "javob": 1},
-    {"savol": "O'zbekiston Respublikasida davlat hokimiyatining yagona manbai kim?",
-     "variantlar": ["Prezident", "Xalq", "Oliy Majlis", "Konstitutsiyaviy sud"], "javob": 1},
-    {"savol": "Davlat hokimiyati necha tarmoqqa bo'linadi?",
-     "variantlar": ["2 ta", "3 ta: qonun chiqaruvchi, ijro etuvchi, sud hokimiyati", "4 ta", "Bo'linmaydi"], "javob": 1},
-    {"savol": "O'zbekiston Respublikasi Oliy Majlisi nechta palatadan iborat?",
-     "variantlar": ["1 ta (bir palatali)", "2 ta: Qonunchilik palatasi va Senat", "3 ta", "Palatalarga bo'linmaydi"], "javob": 1},
-    {"savol": "O'zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
-     "variantlar": ["4 yil", "5 yil", "6 yil", "7 yil"], "javob": 3},
-    {"savol": "Bir shaxs ketma-ket necha muddat Prezident bo'la oladi?",
-     "variantlar": ["Faqat 1 marta", "Ketma-ket 2 muddatdan ortiq bo'la olmaydi", "Cheklanmagan", "3 marta"], "javob": 1},
-    {"savol": "O'zbekiston Respublikasi Prezidenti lavozimiga nomzodning eng kam yoshi?",
-     "variantlar": ["30 yosh", "35 yosh", "40 yosh", "25 yosh"], "javob": 1},
-    {"savol": "O'zbekiston Respublikasining poytaxti qaysi shahar?",
-     "variantlar": ["Samarqand", "Buxoro", "Toshkent", "Andijon"], "javob": 2},
-    {"savol": "O'zbekiston Respublikasining davlat tili qaysi?",
-     "variantlar": ["Rus tili", "O'zbek tili", "Qoraqalpoq tili", "Ingliz tili"], "javob": 1},
-    {"savol": "Mamlakatda sud tizimining yuqori bosqichi qaysi organ hisoblanadi?",
-     "variantlar": ["Bosh prokuratura", "Oliy sud", "Ichki ishlar vazirligi", "Adliya vazirligi"], "javob": 1},
-    {"savol": "Fuqarolik-huquqiy layoqat (to'liq) qaysi yoshdan boshlanadi?",
-     "variantlar": ["14 yoshdan", "16 yoshdan", "18 yoshdan", "21 yoshdan"], "javob": 2},
-    {"savol": "Umumiy qoidaga ko'ra, jinoiy javobgarlik necha yoshdan boshlanadi?",
-     "variantlar": ["14 yoshdan", "16 yoshdan", "18 yoshdan", "21 yoshdan"], "javob": 1},
-    {"savol": "Og'ir va o'ta og'ir jinoyatlarning ayrim turlari uchun jinoiy javobgarlik necha yoshdan belgilangan?",
-     "variantlar": ["12 yoshdan", "14 yoshdan", "16 yoshdan", "18 yoshdan"], "javob": 1},
-    {"savol": "Mahalliy hokimiyat vakili bo'lgan mansabdor shaxs qanday ataladi?",
-     "variantlar": ["Senator", "Hokim", "Vazir", "Prokuror"], "javob": 1},
-    {"savol": "O'zbekiston qachon Birlashgan Millatlar Tashkilotiga (BMT) a'zo bo'lgan?",
-     "variantlar": ["1991-yil 31-avgust", "1992-yil 2-mart", "1995-yil 1-yanvar", "1989-yil 9-may"], "javob": 1},
-    {"savol": "Inson huquqlari umumjahon deklaratsiyasi qaysi yilda qabul qilingan?",
-     "variantlar": ["1945-yil", "1948-yil", "1950-yil", "1991-yil"], "javob": 1},
-    {"savol": "Davlatning asosiy qonuni, eng yuqori yuridik kuchga ega hujjati qanday ataladi?",
-     "variantlar": ["Farmon", "Konstitutsiya", "Qaror", "Kodeks"], "javob": 1},
-    {"savol": "Jinoyat, fuqarolik, ma'muriy huquq buzilishi uchun javobgarlik choralarini belgilaydigan asosiy hujjat qanday ataladi?",
-     "variantlar": ["Nizom", "Kodeks", "Bayonnoma", "Reglament"], "javob": 1}
+    {
+      "savol": "O'zbekiston Respublikasining birinchi Konstitutsiyasi qachon qabul qilingan?",
+      "variantlar": [
+        "1991-yil 31-avgust",
+        "1992-yil 8-dekabr",
+        "1990-yil 20-iyun",
+        "1993-yil 1-yanvar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yangi tahrirdagi Konstitutsiya qachon referendum orqali qabul qilindi?",
+      "variantlar": [
+        "2021-yil 1-yanvar",
+        "2022-yil 9-may",
+        "2023-yil 30-aprel",
+        "2024-yil 8-dekabr"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Konstitutsiyaga ko'ra, O'zbekiston qanday davlat?",
+      "variantlar": [
+        "Monarxiya",
+        "Suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat",
+        "Federativ davlat",
+        "Diniy davlat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston Respublikasida davlat hokimiyatining yagona manbai kim?",
+      "variantlar": [
+        "Prezident",
+        "Xalq",
+        "Oliy Majlis",
+        "Konstitutsiyaviy sud"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Davlat hokimiyati necha tarmoqqa bo'linadi?",
+      "variantlar": [
+        "2 ta",
+        "3 ta: qonun chiqaruvchi, ijro etuvchi, sud hokimiyati",
+        "4 ta",
+        "Bo'linmaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston Respublikasi Oliy Majlisi nechta palatadan iborat?",
+      "variantlar": [
+        "1 ta (bir palatali)",
+        "2 ta: Qonunchilik palatasi va Senat",
+        "3 ta",
+        "Palatalarga bo'linmaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+      "variantlar": [
+        "4 yil",
+        "5 yil",
+        "6 yil",
+        "7 yil"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bir shaxs ketma-ket necha muddat Prezident bo'la oladi?",
+      "variantlar": [
+        "Faqat 1 marta",
+        "Ketma-ket 2 muddatdan ortiq bo'la olmaydi",
+        "Cheklanmagan",
+        "3 marta"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston Respublikasi Prezidenti lavozimiga nomzodning eng kam yoshi?",
+      "variantlar": [
+        "30 yosh",
+        "35 yosh",
+        "40 yosh",
+        "25 yosh"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston Respublikasining poytaxti qaysi shahar?",
+      "variantlar": [
+        "Samarqand",
+        "Buxoro",
+        "Toshkent",
+        "Andijon"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "O'zbekiston Respublikasining davlat tili qaysi?",
+      "variantlar": [
+        "Rus tili",
+        "O'zbek tili",
+        "Qoraqalpoq tili",
+        "Ingliz tili"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Mamlakatda sud tizimining yuqori bosqichi qaysi organ hisoblanadi?",
+      "variantlar": [
+        "Bosh prokuratura",
+        "Oliy sud",
+        "Ichki ishlar vazirligi",
+        "Adliya vazirligi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Fuqarolik-huquqiy layoqat (to'liq) qaysi yoshdan boshlanadi?",
+      "variantlar": [
+        "14 yoshdan",
+        "16 yoshdan",
+        "18 yoshdan",
+        "21 yoshdan"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Umumiy qoidaga ko'ra, jinoiy javobgarlik necha yoshdan boshlanadi?",
+      "variantlar": [
+        "14 yoshdan",
+        "16 yoshdan",
+        "18 yoshdan",
+        "21 yoshdan"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Og'ir va o'ta og'ir jinoyatlarning ayrim turlari uchun jinoiy javobgarlik necha yoshdan belgilangan?",
+      "variantlar": [
+        "12 yoshdan",
+        "14 yoshdan",
+        "16 yoshdan",
+        "18 yoshdan"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Mahalliy hokimiyat vakili bo'lgan mansabdor shaxs qanday ataladi?",
+      "variantlar": [
+        "Senator",
+        "Hokim",
+        "Vazir",
+        "Prokuror"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston qachon Birlashgan Millatlar Tashkilotiga (BMT) a'zo bo'lgan?",
+      "variantlar": [
+        "1991-yil 31-avgust",
+        "1992-yil 2-mart",
+        "1995-yil 1-yanvar",
+        "1989-yil 9-may"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Inson huquqlari umumjahon deklaratsiyasi qaysi yilda qabul qilingan?",
+      "variantlar": [
+        "1945-yil",
+        "1948-yil",
+        "1950-yil",
+        "1991-yil"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Davlatning asosiy qonuni, eng yuqori yuridik kuchga ega hujjati qanday ataladi?",
+      "variantlar": [
+        "Farmon",
+        "Konstitutsiya",
+        "Qaror",
+        "Kodeks"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Jinoyat, fuqarolik, ma'muriy huquq buzilishi uchun javobgarlik choralarini belgilaydigan asosiy hujjat qanday ataladi?",
+      "variantlar": [
+        "Nizom",
+        "Kodeks",
+        "Bayonnoma",
+        "Reglament"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Mehnat shartnomasi kim o'rtasida tuziladi?",
+      "variantlar": [
+        "Faqat davlat organlari o'rtasida",
+        "Ish beruvchi va ishchi (xodim) o'rtasida",
+        "Faqat sudlar o'rtasida",
+        "Faqat xorijiy kompaniyalar o'rtasida"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Nikoh tuzish uchun O'zbekistonda belgilangan eng kam yosh (umumiy qoida)?",
+      "variantlar": [
+        "16 yosh",
+        "18 yosh",
+        "21 yosh",
+        "25 yosh"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ma'muriy huquqbuzarlik uchun qanday javobgarlik nazarda tutiladi?",
+      "variantlar": [
+        "Jinoiy javobgarlik",
+        "Ma'muriy jazo (jarima, ogohlantirish va h.k.)",
+        "Intizomiy javobgarlik faqat",
+        "Moddiy javobgarlik faqat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Konstitutsiyaviy sud qanday vazifani bajaradi?",
+      "variantlar": [
+        "Oddiy fuqarolik ishlarini ko'radi",
+        "Qonunlarning Konstitutsiyaga muvofiqligini tekshiradi",
+        "Jinoyat ishlarini ko'radi",
+        "Mehnat nizolarini hal qiladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Prokuratura organlarining asosiy vazifasi nima?",
+      "variantlar": [
+        "Qonunlarning aniq va bir xilda bajarilishi ustidan nazorat olib borish",
+        "Faqat soliq yig'ish",
+        "Faqat ta'lim berish",
+        "Faqat qurilish ishlari"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Advokat kim?",
+      "variantlar": [
+        "Jinoyatchi",
+        "Huquqiy yordam ko'rsatuvchi malakali mutaxassis",
+        "Sudya",
+        "Prokuror"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Korrupsiya nima?",
+      "variantlar": [
+        "Mansabdor shaxsning o'z vakolatidan shaxsiy manfaat uchun noqonuniy foydalanishi",
+        "Qonunga rioya qilish",
+        "Davlat xizmati",
+        "Ijtimoiy yordam"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Fuqarolik jamiyati institutlariga nimalar kiradi?",
+      "variantlar": [
+        "Faqat davlat organlari",
+        "Nodavlat notijorat tashkilotlar, fuqarolarning o'zini o'zi boshqarish organlari (masalan, mahalla)",
+        "Faqat harbiy tuzilmalar",
+        "Faqat xorijiy tashkilotlar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Mahalla fuqarolarning o'zini o'zi boshqarish organi sifatida qaysi darajada faoliyat yuritadi?",
+      "variantlar": [
+        "Mamlakat darajasida",
+        "Hudud (mahalla) darajasida, fuqarolar yig'inlari orqali",
+        "Xalqaro darajada",
+        "Faqat shaharda, qishloqda yo'q"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Inson huquqlari bo'yicha O'zbekiston Respublikasi Oliy Majlisi huzuridagi vakolatli vakil qanday ataladi?",
+      "variantlar": [
+        "Bosh prokuror",
+        "Ombudsman",
+        "Spiker",
+        "Hokim"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Xalqaro huquq nimani tartibga soladi?",
+      "variantlar": [
+        "Faqat bitta davlat ichidagi munosabatlarni",
+        "Davlatlar va xalqaro tashkilotlar o'rtasidagi munosabatlarni",
+        "Faqat oilaviy munosabatlarni",
+        "Faqat savdo munosabatlarini"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qonun loyihasi odatda qaysi organ tomonidan ko'rib chiqiladi va qabul qilinadi?",
+      "variantlar": [
+        "Oliy sud",
+        "Oliy Majlis (parlament)",
+        "Vazirlar Mahkamasi yolg'iz",
+        "Mahalla qo'mitasi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Prezident tomonidan qabul qilingan hujjat qanday ataladi?",
+      "variantlar": [
+        "Qonun",
+        "Farmon",
+        "Kodeks",
+        "Nizom"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Fuqarolik huquqbuzarligi uchun javobgarlik turi qanday ataladi?",
+      "variantlar": [
+        "Jinoiy javobgarlik",
+        "Fuqarolik-huquqiy javobgarlik (zararni qoplash va h.k.)",
+        "Ma'muriy jazo",
+        "Intizomiy jazo"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Inson huquqlarining asosiy toifalariga nimalar kiradi?",
+      "variantlar": [
+        "Faqat siyosiy huquqlar",
+        "Fuqarolik, siyosiy, iqtisodiy, ijtimoiy va madaniy huquqlar",
+        "Faqat iqtisodiy huquqlar",
+        "Faqat harbiy huquqlar"
+      ],
+      "javob": 1
+    }
   ]
 }

@@ -1,23 +1,355 @@
 {
   "nomi": "Kimyo",
   "savollar": [
-    {"savol": "Davriy sistemada davrlar qanday joylashgan?", "variantlar": ["Vertikal ustunlar", "Gorizontal qatorlar", "Diagonal", "Aylana shaklida"], "javob": 1},
-    {"savol": "Guruh raqami odatda nimani bildiradi?", "variantlar": ["Davrlar sonini", "Tashqi qatlamdagi elektronlar sonini", "Neytronlar sonini", "Izotoplar sonini"], "javob": 1},
-    {"savol": "A+B→AB qaysi reaksiya turi?", "variantlar": ["Ajralish", "Birikish", "O'rin olish", "Almashinish"], "javob": 1},
-    {"savol": "Fe+CuSO₄→FeSO₄+Cu qaysi reaksiya turi?", "variantlar": ["Birikish", "Ajralish", "O'rin olish", "Almashinish"], "javob": 2},
-    {"savol": "1 mol moddada necha zarracha bor (Avogadro soni)?", "variantlar": ["6.022×10²²", "6.022×10²³", "6.022×10²⁴", "6.022×10²¹"], "javob": 1},
-    {"savol": "n=m/M formulasida M nima?", "variantlar": ["Mol miqdori", "Massa", "Molyar massa", "Hajm"], "javob": 2},
-    {"savol": "Kislotalar eritmada qaysi ionni hosil qiladi?", "variantlar": ["OH⁻", "H⁺", "Na⁺", "Cl⁻"], "javob": 1},
-    {"savol": "pH=7 bo'lsa, muhit qanday bo'ladi?", "variantlar": ["Kislotali", "Ishqoriy", "Neytral", "Aniqlab bo'lmaydi"], "javob": 2},
-    {"savol": "Alkanlar formulasi qanday?", "variantlar": ["CnH2n", "CnH2n+2", "CnH2n-2", "CnHn"], "javob": 1},
-    {"savol": "Metan formulasi?", "variantlar": ["CH4", "C2H4", "C2H6", "CH2"], "javob": 0},
-    {"savol": "Foiz konsentratsiya formulasi qaysi?",
-     "variantlar": ["(erigan modda/eritma)×100%", "erigan modda/suv", "eritma/erigan modda", "suv/eritma"], "javob": 0},
-    {"savol": "20g tuzni 180g suvda eritganda, eritma konsentratsiyasi necha % bo'ladi?",
-     "variantlar": ["5%", "10%", "20%", "2%"], "javob": 1},
-    {"savol": "Oksidlanish nima?", "variantlar": ["Elektron olish", "Elektron berish", "Proton olish", "Neytron berish"], "javob": 1},
-    {"savol": "Qaytarilish jarayonida valentlik qanday o'zgaradi?", "variantlar": ["Ortadi", "Kamayadi", "O'zgarmaydi", "Nolga teng bo'ladi"], "javob": 1},
-    {"savol": "Metallar qanday xususiyatga ega?", "variantlar": ["Elektr o'tkazmaydi", "Yaxshi elektr o'tkazadi", "Faqat gazsimon", "Faqat suyuq"], "javob": 1},
-    {"savol": "Davriy sistemada metallmaslar qayerda joylashgan?", "variantlar": ["Chapda va pastda", "O'ngda va yuqorida", "Markazda", "Faqat pastki qatorda"], "javob": 1}
+    {
+      "savol": "Davriy sistemada davrlar qanday joylashgan?",
+      "variantlar": [
+        "Vertikal ustunlar",
+        "Gorizontal qatorlar",
+        "Diagonal",
+        "Aylana shaklida"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Guruh raqami odatda nimani bildiradi?",
+      "variantlar": [
+        "Davrlar sonini",
+        "Tashqi qatlamdagi elektronlar sonini",
+        "Neytronlar sonini",
+        "Izotoplar sonini"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "A+B→AB qaysi reaksiya turi?",
+      "variantlar": [
+        "Ajralish",
+        "Birikish",
+        "O'rin olish",
+        "Almashinish"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Fe+CuSO₄→FeSO₄+Cu qaysi reaksiya turi?",
+      "variantlar": [
+        "Birikish",
+        "Ajralish",
+        "O'rin olish",
+        "Almashinish"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "1 mol moddada necha zarracha bor (Avogadro soni)?",
+      "variantlar": [
+        "6.022×10²²",
+        "6.022×10²³",
+        "6.022×10²⁴",
+        "6.022×10²¹"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "n=m/M formulasida M nima?",
+      "variantlar": [
+        "Mol miqdori",
+        "Massa",
+        "Molyar massa",
+        "Hajm"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Kislotalar eritmada qaysi ionni hosil qiladi?",
+      "variantlar": [
+        "OH⁻",
+        "H⁺",
+        "Na⁺",
+        "Cl⁻"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "pH=7 bo'lsa, muhit qanday bo'ladi?",
+      "variantlar": [
+        "Kislotali",
+        "Ishqoriy",
+        "Neytral",
+        "Aniqlab bo'lmaydi"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Alkanlar formulasi qanday?",
+      "variantlar": [
+        "CnH2n",
+        "CnH2n+2",
+        "CnH2n-2",
+        "CnHn"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Metan formulasi?",
+      "variantlar": [
+        "CH4",
+        "C2H4",
+        "C2H6",
+        "CH2"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Foiz konsentratsiya formulasi qaysi?",
+      "variantlar": [
+        "(erigan modda/eritma)×100%",
+        "erigan modda/suv",
+        "eritma/erigan modda",
+        "suv/eritma"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "20g tuzni 180g suvda eritganda, eritma konsentratsiyasi necha % bo'ladi?",
+      "variantlar": [
+        "5%",
+        "10%",
+        "20%",
+        "2%"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Oksidlanish nima?",
+      "variantlar": [
+        "Elektron olish",
+        "Elektron berish",
+        "Proton olish",
+        "Neytron berish"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qaytarilish jarayonida valentlik qanday o'zgaradi?",
+      "variantlar": [
+        "Ortadi",
+        "Kamayadi",
+        "O'zgarmaydi",
+        "Nolga teng bo'ladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Metallar qanday xususiyatga ega?",
+      "variantlar": [
+        "Elektr o'tkazmaydi",
+        "Yaxshi elektr o'tkazadi",
+        "Faqat gazsimon",
+        "Faqat suyuq"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Davriy sistemada metallmaslar qayerda joylashgan?",
+      "variantlar": [
+        "Chapda va pastda",
+        "O'ngda va yuqorida",
+        "Markazda",
+        "Faqat pastki qatorda"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ion bog'lanish qanday atomlar orasida hosil bo'ladi?",
+      "variantlar": [
+        "Faqat metallar orasida",
+        "Metall va metallmas orasida",
+        "Faqat metallmaslar orasida",
+        "Faqat gazlar orasida"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kovalent bog'lanish nima?",
+      "variantlar": [
+        "Ionlar orasidagi tortishish",
+        "Umumiy elektron juftlik orqali bog'lanish",
+        "Faqat metallarda uchraydigan bog'lanish",
+        "Yadrolar orasidagi bog'lanish"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Katalizator nima qiladi?",
+      "variantlar": [
+        "Reaksiya tezligini o'zgartiradi, o'zi sarflanmaydi",
+        "Reaksiyada butunlay sarflanadi",
+        "Faqat harorat oshiradi",
+        "Mahsulot miqdorini kamaytiradi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Oksidlar deb qaysi birikmalar ataladi?",
+      "variantlar": [
+        "Element va vodorod birikmasi",
+        "Element va kislorod birikmasi",
+        "Element va azot birikmasi",
+        "Ikki metall birikmasi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Tuzlar qanday hosil bo'ladi (asosiy usul)?",
+      "variantlar": [
+        "Kislota va asos reaksiyasidan (neytrallanish)",
+        "Faqat suv bilan",
+        "Faqat yonish orqali",
+        "Faqat erish orqali"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Mendeleyev davriy qonuni nimaga asoslangan?",
+      "variantlar": [
+        "Elementlarning atom massasi (va atom nomeri) ortishi bilan xossalarning davriy takrorlanishiga",
+        "Elementlarning rangiga",
+        "Elementlarning hidiga",
+        "Elementlarning zichligiga"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Elektroliz jarayoni nima?",
+      "variantlar": [
+        "Elektr toki ta'sirida moddaning parchalanishi",
+        "Issiqlik orqali erish",
+        "Yorug'lik ta'sirida reaksiya",
+        "Bosim orqali siqilish"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ekzotermik reaksiya nima?",
+      "variantlar": [
+        "Issiqlik yutuvchi reaksiya",
+        "Issiqlik ajratuvchi reaksiya",
+        "Faqat sovuqda boruvchi reaksiya",
+        "Reaksiya umuman bormaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Endotermik reaksiya nima?",
+      "variantlar": [
+        "Issiqlik ajratadi",
+        "Issiqlik yutadi",
+        "Hech narsa o'zgarmaydi",
+        "Faqat qattiq moddalarda bo'ladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kimyoviy muvozanat holati nimani bildiradi?",
+      "variantlar": [
+        "Reaksiya to'xtaydi",
+        "To'g'ri va teskari reaksiya tezliklari tenglashadi",
+        "Mahsulot butunlay yo'qoladi",
+        "Reaksiya boshlanmaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Polimer nima?",
+      "variantlar": [
+        "Kichik molekula",
+        "Ko'p sonli monomer birliklardan tashkil topgan yirik molekula",
+        "Faqat tabiiy modda",
+        "Faqat gazsimon modda"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Gidroliz nima?",
+      "variantlar": [
+        "Suv ishtirokida moddaning parchalanishi",
+        "Issiqlik bilan erish",
+        "Yorug'lik bilan reaksiya",
+        "Bosim bilan siqilish"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Galogenlar davriy sistemaning qaysi guruhiga kiradi?",
+      "variantlar": [
+        "I guruh",
+        "VII guruh (17-guruh)",
+        "VIII guruh",
+        "IV guruh"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Ishqoriy metallar qaysi guruhga kiradi?",
+      "variantlar": [
+        "I guruh (1-guruh)",
+        "VII guruh",
+        "VIII guruh (inert gazlar)",
+        "III guruh"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Inert (nodir) gazlar nima uchun kimyoviy jihatdan faol emas?",
+      "variantlar": [
+        "Tashqi elektron qatlami to'liq to'lgan",
+        "Ularda elektron yo'q",
+        "Ular juda og'ir",
+        "Ular suyuq holatda"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Molyar hajm (normal sharoitda, 1 mol gaz uchun) qancha?",
+      "variantlar": [
+        "11.2 l",
+        "22.4 l",
+        "44.8 l",
+        "1 l"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Gazlarning Avogadro qonuniga ko'ra, bir xil sharoitda teng hajmdagi gazlarda nima teng bo'ladi?",
+      "variantlar": [
+        "Massasi",
+        "Zarrachalar soni",
+        "Zichligi",
+        "Rangi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qaytmas reaksiya nima?",
+      "variantlar": [
+        "Faqat bir yo'nalishda boradigan reaksiya",
+        "Ikki yo'nalishda boradigan reaksiya",
+        "Hech qachon bormaydigan reaksiya",
+        "Faqat issiqlikda boradigan"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Indikatorlar nima uchun ishlatiladi?",
+      "variantlar": [
+        "Haroratni o'lchash uchun",
+        "Muhitni (kislotali/ishqoriy) aniqlash uchun",
+        "Bosimni o'lchash uchun",
+        "Zichlikni aniqlash uchun"
+      ],
+      "javob": 1
+    }
   ]
 }
