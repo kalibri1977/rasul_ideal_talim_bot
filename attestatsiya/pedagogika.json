@@ -1,86 +1,155 @@
 {
-  "nomi": "Pedagogika va psixologiya (Attestatsiya)",
-  "manba_eslatma": "Quyidagi savollarning bir qismi (1-10) Pedagogik mahorat va xalqaro baholash ilmiy-amaliy markazi e'lon qilgan rasmiy namunaviy savollar asosida (infoedu.uz, oliygoh.uz) tuzilgan. Qolganlari (11-20) umumiy pedagogika-psixologiya kursi asosida qo'shimcha mashq savollari sifatida tayyorlangan. Bu haqiqiy imtihon banki emas, tayyorgarlik uchun namunadir.",
+  "nomi": "🧠 Pedagogika va psixologiya",
   "savollar": [
-    {"savol": "O'quvchilar bilim darajasini oldindan tashxis qilish ta'lim jarayonini texnologik loyihalashning nechanchi bosqichida amalga oshiriladi?",
-     "variantlar": ["1-bosqichda", "2-bosqichda", "3-bosqichda", "4-bosqichda"], "javob": 2},
-    {"savol": "Ta'lim jarayonining texnologik loyihalashi nechta bosqichdan iborat?",
-     "variantlar": ["2 ta", "3 ta", "4 ta", "5 ta"], "javob": 1},
-    {"savol": "\"Ta'lim texnologiyasi\" nechta bosqichda shakllangan?",
-     "variantlar": ["2 ta", "3 ta", "4 ta", "5 ta"], "javob": 1},
-    {"savol": "O'qituvchining qaysi ijodkorligi ijtimoiy ahamiyatga ega bo'lgan yangi nazariyalar yaratishga qaratilgan?",
-     "variantlar": ["Metodik ijodkorlik", "Kreativ ijodkorlik", "Tashkiliy ijodkorlik", "Ijrochilik ijodkorligi"], "javob": 1},
-    {"savol": "O'quv mashg'ulotlari yoki tarbiyaviy tadbirlarni metodik jihatdan to'g'ri tashkil qila olish qobiliyati qanday nomlanadi?",
-     "variantlar": ["Gnostik qobiliyat", "Konstruktiv qobiliyat", "Kommunikativ qobiliyat", "Perseptiv qobiliyat"], "javob": 1},
-    {"savol": "Ta'lim-tarbiya jarayonining mohiyati va qonuniyatlarini anglashga imkon beradigan o'qituvchiga xos individual xususiyat?",
-     "variantlar": ["Tashkilotchilik qobiliyati", "Konstruktiv qobiliyat", "Anglash (gnostik) qobiliyati", "Kommunikativ qobiliyat"], "javob": 2},
-    {"savol": "Pedagogik texnologiyaning didaktik maqsadlari nimani anglatadi?",
-     "variantlar": ["Tarbiyaviy maqsad", "Rivojlantiruvchi maqsad", "Nazorat maqsadi", "Metodik maqsad"], "javob": 1},
-    {"savol": "O'qitish jarayonini tashkil etishda keng tarqalgan yondashuvlar qaysilar?",
-     "variantlar": ["Individual, guruhli, frontal", "Faqat frontal", "Faqat individual", "Masofaviy va kontakt"], "javob": 0},
-    {"savol": "O'quvchining o'quv-bilim faoliyati tuzilmasi qanday bosqichlardan iborat?",
-     "variantlar": [
-       "Mo'ljalli, boshqaruvchi, tekshiruvchi, kuzatuvchi harakatlar bosqichi",
-       "Faqat boshlang'ich va yakuniy bosqich",
-       "Tashkiliy va nazorat bosqichi",
-       "Kirish, asosiy, xulosa bosqichi"
-     ], "javob": 0},
-    {"savol": "Mutaxassis sifatida o'qituvchilarda ta'lim va tarbiya samaradorligini ta'minlovchi individual psixologik xususiyat nima?",
-     "variantlar": ["Gnostik qobiliyat", "Konstruktiv qobiliyat", "Tashkilotchilik qobiliyati", "Kommunikativ qobiliyat"], "javob": 2},
-    {"savol": "L.S. Vigotskiyning \"yaqin rivojlanish zonasi\" tushunchasi nimani anglatadi?",
-     "variantlar": [
-       "Bola mustaqil bajara oladigan vazifalar doirasini",
-       "Bola kattalar yordamida bajara oladigan, lekin hali mustaqil bajara olmaydigan vazifalar doirasini",
-       "Bolaning jismoniy rivojlanish ko'rsatkichlarini",
-       "Bolaning maktabgacha bilim darajasini"
-     ], "javob": 1},
-    {"savol": "Dars jarayonida qo'llaniladigan \"muammoli ta'lim\" metodining asosiy mohiyati nimada?",
-     "variantlar": [
-       "O'quvchilarga tayyor bilimni yetkazish",
-       "O'quvchini muammoli vaziyat orqali mustaqil bilim izlashga undash",
-       "Faqat test topshiriqlarini bajartirish",
-       "Faqat guruh ishlarini tashkil etish"
-     ], "javob": 1},
-    {"savol": "Pedagogik faoliyatda \"differensial yondashuv\" nimani anglatadi?",
-     "variantlar": [
-       "Barcha o'quvchilarga bir xil topshiriq berish",
-       "O'quvchilarning individual xususiyatlariga ko'ra turlicha yondashish",
-       "Faqat kuchli o'quvchilar bilan ishlash",
-       "Baholashni butunlay bekor qilish"
-     ], "javob": 1},
-    {"savol": "Formativ (shakllantiruvchi) baholash qachon qo'llaniladi?",
-     "variantlar": [
-       "Faqat o'quv yili oxirida",
-       "O'quv jarayoni davomida, rivojlanishni kuzatish uchun",
-       "Faqat kirish imtihonlarida",
-       "Faqat malaka attestatsiyasida"
-     ], "javob": 1},
-    {"savol": "J.Piaje nazariyasiga ko'ra, bolaning intellektual rivojlanishi necha bosqichdan iborat?",
-     "variantlar": ["2", "3", "4", "5"], "javob": 2},
-    {"savol": "Pedagogik mahoratning tarkibiy qismlariga kirmaydigan variantni toping.",
-     "variantlar": ["Gnostik qobiliyat", "Konstruktiv qobiliyat", "Moliyaviy savodxonlik", "Kommunikativ qobiliyat"], "javob": 2},
-    {"savol": "\"Inklyuziv ta'lim\" tushunchasi nimani anglatadi?",
-     "variantlar": [
-       "Faqat iqtidorli o'quvchilar uchun maxsus ta'lim",
-       "Barcha bolalar, jumladan maxsus ehtiyojli bolalar uchun teng ta'lim imkoniyatlarini yaratish",
-       "Masofaviy ta'lim shakli",
-       "Faqat xususiy maktablardagi ta'lim"
-     ], "javob": 1},
-    {"savol": "Darsda qo'llaniladigan \"refleksiya\" bosqichining maqsadi nima?",
-     "variantlar": [
-       "Yangi mavzuni tushuntirish",
-       "O'quvchilarning o'z faoliyatini va olingan bilimlarini tahlil qilishi",
-       "Uy vazifasini tekshirish",
-       "Davomatni belgilash"
-     ], "javob": 1},
-    {"savol": "Pedagogik kompetentlik tarkibiga quyidagilardan qaysi biri kirmaydi?",
-     "variantlar": ["Fan bo'yicha chuqur bilim", "Metodik mahorat", "Shaxsiy moliyaviy boylik", "Kommunikativ ko'nikmalar"], "javob": 2},
-    {"savol": "O'qituvchi tomonidan qo'llaniladigan \"interfaol metodlar\"ning asosiy xususiyati nima?",
-     "variantlar": [
-       "O'quvchining passiv tinglovchi bo'lishi",
-       "O'quvchi va o'qituvchi o'rtasidagi faol o'zaro ta'sir va hamkorlik",
-       "Faqat yozma ishlar bilan cheklanish",
-       "Faqat o'qituvchi so'zlab berishi"
-     ], "javob": 1}
+    {
+      "savol": "Kimyo o‘qituvchisi «Kimyoviy reaksiyalarning turlari» mavzusi bo‘yicha guruhli topshiriq tashkil etdi. Mashg‘ulot davomida ayrim o‘quvchilar boshqalarning fikrini yetarlicha tinglamayotganini payqadi. O‘qituvchi guruhda har bir o‘quvchining fikrini inobatga olish, vazifalarni adolatli taqsimlash va hamkorlikda xulosa chiqarishga yo‘naltirdi. O‘qituvchi bu jarayonda qaysi zarur ko‘nikmani qo‘llamoqda?",
+      "variantlar": [
+        "Diagnostik va baholash testlarining har xil turlarini ishlab chiqish",
+        "Faoliyatida chet tilidan foydalanish",
+        "Dars vaqtini oqilona rejalashtirish",
+        "O‘quvchilarni tenglik, adolat va hurmat tamoyillari asosida boshqalar bilan munosabat o‘rnatishga undash"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "O‘qituvchi o‘z faoliyatida «Tarbiyaviy faoliyatni tashkil etish» va «Xavfsiz rivojlantiruvchi ta’lim muhitini yaratish» mehnat vazifalarini amalga oshirmoqda. Quyidagilardan qaysilari shu vazifalar doirasidagi mehnat harakatlariga mos keladi?\n1) O‘quvchilarning maxsus ta’limiy ehtiyojlari asosida individuallashtirilgan ish olib borish\n2) Malaka oshirish kurslarida tizimli qatnashish\n3) O‘quvchilarning ota-onalarini sinf va maktab hayotiga jalb qilish\n4) Taqvim-mavzu rejasini tuzish\n5) Ilmiy jurnallarga obuna bo‘lish",
+      "variantlar": [
+        "1, 3",
+        "2, 4",
+        "1, 5",
+        "3, 4"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "«Ta’lim samaradorligini ta’minlash va o‘quv dasturlarini amalga oshirish» mehnat vazifasi doirasida o‘qituvchidan qanday zarur bilimlar talab etiladi?",
+      "variantlar": [
+        "Mehnat gigiyenasi va texnika xavfsizligi qoidalari",
+        "O‘z fanini o‘qitish metodikasi, asosiy nazariyalari va samarali o‘qitish usullari, standartlari",
+        "Mahalliy hamjamiyatning o‘ziga xos xususiyatlari",
+        "Bola huquqlari to‘g‘risidagi xalqaro konvensiya nizomlari"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kimyo o‘qituvchisi «Kimyoviy moddalar va ularning inson hayotidagi ahamiyati» mavzusida mashg‘ulot tashkil etdi. O‘quvchilarga turli manbalardagi moddalar haqidagi ma’lumotlarni taqqoslash, ishonchliligini tahlil qilish va kundalik hayotda shu ma’lumotlarga tayanib asosli qaror qabul qilish topshiriqlarini berdi. Mazkur jarayonda o‘qituvchi qaysi mehnat vazifasiga tegishli ko‘nikmani namoyon qilmoqda?",
+      "variantlar": [
+        "Hamkasblar va ota-onalar bilan hamkorlik",
+        "O‘zini o‘zi rivojlantirish va kasbiy o‘sish",
+        "Ta’lim samaradorligini ta’minlash va ta’lim dasturlarini amalga oshirish",
+        "O‘quv jarayonini rejalashtirish"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Kimyo o‘qituvchisi laboratoriya mashg‘ulotida o‘quvchilarning tajriba ishlarini bajarish jarayonini kuzatib, ayrimlari jihozlardan foydalanish ketma-ketligini tushunishda, ayrimlari esa mantiqiy ketma-ketlikni qo‘llashda qiynalayotganini aniqladi. U aniq yo‘riqnomalar berib, qo‘shimcha ko‘mak tashkil etdi va barchaning faol qatnashishini ta’minladi. O‘qituvchining bu faoliyati qaysi mehnat vazifasiga tegishli?",
+      "variantlar": [
+        "Ta’lim samaradorligini ta’minlash va ta’lim dasturlarini amalga oshirish",
+        "Baholash va qayta aloqa",
+        "Xavfsiz rivojlantiruvchi ta’lim muhitini yaratish",
+        "O‘zini o‘zi rivojlantirish va kasbiy o‘sish"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Birinchi pedagog o‘quvchilar bilan samimiy munosabat o‘rnatib, sinfda ijobiy ruhiy muhit yaratdi. Ikkinchi pedagog o‘quvchining ruhiyati va ichki dunyosini anglab, uning nimalarga qodirligini payqadi. Mazkur vaziyatlarda ketma-ket namoyon bo‘lgan qobiliyatlarni aniqlang.",
+      "variantlar": [
+        "Tashkilotchilik qobiliyati; konstruktiv qobiliyat",
+        "Didaktik qobiliyat; akademik qobiliyat",
+        "Muloqot qilish qobiliyati; eshitish va his qilish qobiliyati",
+        "Nutq qobiliyati; diqqatni taqsimlash qobiliyati"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "O‘qituvchi ko‘rgazmali tajriba uchun murakkab qurilma emas, sodda laboratoriya jihozlari va uy-ro‘zg‘or buyumlarini tanladi. Tajribadan oldin o‘quvchilarga qurilmaning qaysi xususiyatini va qanday o‘zgarishni kuzatish kerakligini tushuntirdi. Tajribani namoyish etgach, kuzatilgan hodisani izohlamasdan keyingi faoliyatga o‘tdi. O‘qituvchi faoliyatiga oid to‘g‘ri xulosani toping.",
+      "variantlar": [
+        "uy-ro‘zg‘or buyumlaridan foydalanmagan; hodisaning nazariy mohiyatini tushuntirgan",
+        "uy-ro‘zg‘or buyumlaridan foydalangan; hodisaning nazariy mohiyatini tushuntirmagan",
+        "uy-ro‘zg‘or buyumlaridan foydalanmagan; hodisaning nazariy mohiyatini tushuntirmagan",
+        "uy-ro‘zg‘or buyumlaridan foydalangan; hodisaning nazariy mohiyatini tushuntirgan"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Pedagogik faoliyatlarni darsga qo‘yiladigan talablar bilan moslashtiring (bitta tavsif ortiqcha):\n1) O‘qituvchi darsning har bir bosqichida bilimlarning o‘zlashtirilishini hisobga oladi.\n2) O‘qituvchi dars davomida o‘quvchilarning ruhiy holatini hisobga olib, samimiy muloqot muhitini saqlaydi.\n3) O‘qituvchi darsda har bir o‘quvchining faol ishtirok etishiga erishadi.\nTalablar: a) Psixologik talab; b) Didaktik talab; c) Gigiyenik talab; d) Darsni tashkil etish texnikasiga qo‘yilgan talab.",
+      "variantlar": [
+        "1-d, 2-b, 3-a",
+        "1-a, 2-d, 3-c",
+        "1-a, 2-c, 3-d",
+        "1-b, 2-a, 3-d"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "O‘qituvchi «Galogenlarning tabiiy oilasi» mavzusini boshlashda xlorning zaharli ta’siri hamda 1915-yilda Ipr shahri yaqinida yuz bergan fojiali voqea haqida hikoya qildi. Voqeani izchil bayon etgach, mavzuning asosiy tushunchalarini o‘rganishga o‘tdi. O‘qituvchining mashg‘ulotni shu usul bilan boshlashdan ko‘zlagan asosiy didaktik maqsadi nima?",
+      "variantlar": [
+        "O‘quvchilarga xlorning fizik xossalarini to‘liq yodlatish",
+        "Tarixiy hodisani obrazli bayon qilish orqali o‘quvchilarda mavzuga emotsional qiziqish uyg‘otish",
+        "O‘quvchilarning oldingi mavzu bo‘yicha bilimini nazorat qilish",
+        "Kimyo fanini tarix fani bilan almashtirib o‘tish"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O‘quvchilar maktabda bir o‘quvchining shaxsiy buyumiga zarar yetkazilishi bilan bog‘liq nizoni muhokama qildilar. Ular nizoni hal qilishning turli yo‘llarini taklif etib, ishtirokchilarning xatti-harakatlarini amaldagi qonunchilik talablari asosida baholadilar. O‘qituvchi zarar uchun javobgarlik va uni qoplash tartibini aniqlashga ko‘maklashdi. Mazkur vaziyatda tarbiyaning qaysi yo‘nalishi ustuvor?",
+      "variantlar": [
+        "Huquqiy tarbiya",
+        "Iqtisodiy tarbiya",
+        "Estetik tarbiya",
+        "Ekologik tarbiya"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ta’lim paradigmalarini belgilashda qadriyatli (aksiologik) yondashuv madaniyatni qanday talqin etadi?",
+      "variantlar": [
+        "Faqat moddiy boyliklar yig‘indisi sifatida",
+        "Ta’lim muassasasidagi ichki tartib-qoidalar majmui sifatida",
+        "Inson hayotining mazmunini ifodalovchi hodisa sifatida",
+        "Faqat san’at va adabiyot asarlari to‘plami sifatida"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Kimyo darsida pedagog o‘quvchilarga eritmalar konsentratsiyasini hisoblashni o‘rgatdi. So‘ng ularga belgilangan konsentratsiyadagi eritmani tayyorlash uchun zarur modda va suv miqdorini hisoblash, eritmani amalda tayyorlash hamda uning konsentratsiyasini tekshirib, belgilangan qiymat bilan taqqoslash topshirig‘ini berdi. Pedagog qaysi didaktik tamoyilga ustuvor amal qilgan?",
+      "variantlar": [
+        "Ko‘rgazmalilik tamoyili",
+        "Nazariya va amaliyot birligi tamoyili",
+        "Tizimlilik va izchillik tamoyili",
+        "Ilmiylik tamoyili"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Pedagog kompyuter orqali nazorat ishini tashkil etdi. Tizim har bir o‘quvchining javobini tahlil qilib, to‘g‘ri javobdan keyin murakkabroq, noto‘g‘ri javobdan keyin esa osonroq topshiriqni avtomatik ravishda taqdim etdi. Mazkur vaziyatda qaysi test turidan foydalanilgan?",
+      "variantlar": [
+        "Standartlashtirilgan test",
+        "Diagnostik test",
+        "Adaptiv test",
+        "Mezonga yo‘naltirilgan test"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Kimyo o‘qituvchisi mavzuni mustahkamlash maqsadida kimyo korxonasining ishlab chiqarish faoliyatini shartli ravishda aks ettiruvchi mashg‘ulot tashkil etdi. O‘quvchilarga texnolog, sifat nazoratchisi va bo‘lim rahbari kabi kasbiy rollar taqsimlandi. Mashg‘ulotda qaysi ta’lim texnologiyasidan ustuvor foydalanilgan?",
+      "variantlar": [
+        "Modulli ta’lim texnologiyasi",
+        "Dasturlashtirilgan ta’lim texnologiyasi",
+        "Masofaviy ta’lim texnologiyasi",
+        "O‘yinli ta’lim texnologiyasi"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Kimyo o‘qituvchisi «Uglevodorodlar» mavzusini o‘rganishga tayyorgarlik jarayonida dastlab gibridlanish, izomeriya, almashinish kabi tayanch tushunchalarni ajratdi. So‘ng ular asosida mavzuni alkanlar, molekulyar tuzilish, xossalar, olinishi va ishlatilishi kabi mantiqiy qismlarga bo‘ldi. O‘qituvchi bu jarayonda qaysi metoddan foydalangan?",
+      "variantlar": [
+        "Bosh g‘oyani ajratish metodi",
+        "Taqqoslash metodi",
+        "Induksiya metodi",
+        "Analogiya metodi"
+      ],
+      "javob": 0
+    }
   ]
 }

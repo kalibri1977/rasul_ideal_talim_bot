@@ -1,355 +1,705 @@
 {
-  "nomi": "Kimyo",
+  "nomi": "🧪 Kimyo",
   "savollar": [
     {
-      "savol": "Davriy sistemada davrlar qanday joylashgan?",
+      "savol": "Glukozaning 1/4 qismi ishqoriy muhitda yangi tayyorlangan ortiqcha miqdordagi Cu(OH)₂ bilan qizdirildi. Reaksiyada 288 g Cu₂O hosil bo‘ldi. Glukozaning qolgan qismini atsetillash uchun necha mol sirka angidrid sarflanadi?",
       "variantlar": [
-        "Vertikal ustunlar",
-        "Gorizontal qatorlar",
-        "Diagonal",
-        "Aylana shaklida"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Guruh raqami odatda nimani bildiradi?",
-      "variantlar": [
-        "Davrlar sonini",
-        "Tashqi qatlamdagi elektronlar sonini",
-        "Neytronlar sonini",
-        "Izotoplar sonini"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "A+B→AB qaysi reaksiya turi?",
-      "variantlar": [
-        "Ajralish",
-        "Birikish",
-        "O'rin olish",
-        "Almashinish"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Fe+CuSO₄→FeSO₄+Cu qaysi reaksiya turi?",
-      "variantlar": [
-        "Birikish",
-        "Ajralish",
-        "O'rin olish",
-        "Almashinish"
+        "6",
+        "10",
+        "30",
+        "40"
       ],
       "javob": 2
     },
     {
-      "savol": "1 mol moddada necha zarracha bor (Avogadro soni)?",
+      "savol": "Ma’lum miqdordagi o‘simlik moyi (triglitserid) to‘liq yonishi uchun 63,2 g kislorod sarflandi. Bunda 1,25 mol suv va 1,425 mol karbonat angidrid hosil bo‘ldi. O‘simlik moyining nisbiy molekulyar massasini aniqlang.",
       "variantlar": [
-        "6.022×10²²",
-        "6.022×10²³",
-        "6.022×10²⁴",
-        "6.022×10²¹"
+        "860",
+        "880",
+        "884",
+        "890"
       ],
       "javob": 1
     },
     {
-      "savol": "n=m/M formulasida M nima?",
+      "savol": "Qaysi modda FeCl₃ eritmasi bilan rangli (binafsha) kompleks birikma hosil qiladi?",
       "variantlar": [
-        "Mol miqdori",
-        "Massa",
-        "Molyar massa",
-        "Hajm"
+        "etanol",
+        "glitserin",
+        "fenol",
+        "sirka kislota"
       ],
       "javob": 2
     },
     {
-      "savol": "Kislotalar eritmada qaysi ionni hosil qiladi?",
+      "savol": "Pentadiyen-1,4 ni to‘liq gidrogenlash uchun 0,8 mol vodorod sarflandi. Necha mol pentadiyen-1,4 gidrogenlangan?",
       "variantlar": [
-        "OH⁻",
-        "H⁺",
-        "Na⁺",
-        "Cl⁻"
+        "0,2",
+        "0,4",
+        "0,8",
+        "1,6"
       ],
       "javob": 1
     },
     {
-      "savol": "pH=7 bo'lsa, muhit qanday bo'ladi?",
+      "savol": "100 g 8,547 % li suyultirilgan nitrat kislota eritmasida qo‘rg‘oshin eritilganda kislotaning massa ulushi 5 % gacha kamaydi. Olingan eritmaga Na₂SO₄ va K₂SO₄ dan iborat, mol nisbati mos ravishda 1 : 1 bo‘lgan 18,96 g aralashma qo‘shildi. Reaksiya tugagach cho‘kma filtrlab ajratildi. Filtratdagi Na₂SO₄ ning massa ulushini (%) hisoblang.",
       "variantlar": [
-        "Kislotali",
-        "Ishqoriy",
-        "Neytral",
-        "Aniqlab bo'lmaydi"
+        "4,87",
+        "5,79",
+        "6,09",
+        "7,30"
       ],
       "javob": 2
     },
     {
-      "savol": "Alkanlar formulasi qanday?",
+      "savol": "10,2 g murakkab efir natriy gidroksid bilan to‘liq gidrolizlanganda 9,6 g natriy propanoat hosil bo‘ldi. Qaysi efir gidrolizlangan?",
       "variantlar": [
-        "CnH2n",
-        "CnH2n+2",
-        "CnH2n-2",
-        "CnHn"
+        "metil propionat",
+        "etil propionat",
+        "propil propionat",
+        "etil atsetat"
       ],
       "javob": 1
     },
     {
-      "savol": "Metan formulasi?",
+      "savol": "Geologik namunada ²³⁸U (Z=92) va ²³²Th (Z=90) ning radioaktiv yemirilish ketma-ketliklari mos ravishda ²⁰⁶Pb (Z=82) va ²⁰⁸Pb (Z=82) barqaror izotoplari hosil bo‘lishi bilan yakunlanadi. Yadrolar massa va zaryad soni faqat α- va β⁻-yemirilishlar hisobiga o‘zgargan. Hosil bo‘lgan ²⁰⁶Pb va ²⁰⁸Pb ning jami miqdori 0,30 mmol, ⁴He miqdori esa 2,00 mmol. Shu yemirilishlarda ajralgan β⁻-zarrachalarning jami miqdorini (mmol) aniqlang.",
       "variantlar": [
-        "CH4",
-        "C2H4",
-        "C2H6",
-        "CH2"
+        "1,2",
+        "1,4",
+        "1,6",
+        "1,8"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Uchta gaz ballonidagi gazlar parametrlari: 1-ballonda 7 g N₂; 2-ballonda 11,2 l H₂ (0 °C, 101,325 kPa); 3-ballonda 6,02·10²² ta NH₃ molekulasi bor. Modda miqdorlari mos ravishda n₁, n₂, n₃ bo‘lsa, ular orasidagi qaysi munosabat o‘rinli?",
+      "variantlar": [
+        "n₁ > n₂ > n₃",
+        "n₂ > n₁ > n₃",
+        "n₃ > n₁ > n₂",
+        "n₁ = n₂ > n₃"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "A → B reaksiyada 20 sekund ichida A moddaning konsentratsiyasi 1,20 mol/l dan 0,60 mol/l gacha kamaydi. Reaksiyaning o‘rtacha tezligini (mol/(l·s)) aniqlang.",
+      "variantlar": [
+        "0,015",
+        "0,03",
+        "0,06",
+        "0,09"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "2-metilbutan yorug‘likda xlor bilan monoxlorlanganda 1-xlor-2-metilbutan va 2-xlor-2-metilbutan hosil bo‘ldi. Birlamchi, ikkilamchi va uchlamchi uglerod atomlaridagi bitta vodorod atomining almashinish tezliklari nisbati 1 : 4 : 8 ga teng. Ushbu ikki monoxlorli hosilaning hosil bo‘lish tezliklari nisbatini toping.",
+      "variantlar": [
+        "3 : 4",
+        "1 : 8",
+        "9 : 8",
+        "1 : 4"
       ],
       "javob": 0
     },
     {
-      "savol": "Foiz konsentratsiya formulasi qaysi?",
+      "savol": "Massasi 51,6 g bo‘lgan H₂SO₄ · xSO₃ tarkibli oleum namunasi hajmi 120 ml (ρ = 1,25 g/ml), massa ulushi 32 % bo‘lgan natriy gidroksid eritmasi bilan to‘liq neytrallandi. Xuddi shu tarkibdagi 64,5 g oleumga massa ulushi 25 % bo‘lgan oleum hosil qilish uchun zichligi ρ = 1,25 g/ml bo‘lgan 34 % li sulfat kislota eritmasidan necha millilitr qo‘shish kerak?",
       "variantlar": [
-        "(erigan modda/eritma)×100%",
-        "erigan modda/suv",
-        "eritma/erigan modda",
-        "suv/eritma"
+        "4,8",
+        "6",
+        "7,5",
+        "9,375"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Hajmi 1 l bo‘lgan yopiq idishda 1 mol NO va 0,6 mol O₂ aralashtirildi. O‘zgarmas haroratda 2 NO + O₂ ⇄ 2 NO₂ muvozanat qaror topganda idishdagi bosim 25 % ga kamaydi. Muvozanat konstantasini (K_M) aniqlang.",
+      "variantlar": [
+        "160",
+        "120",
+        "80",
+        "40"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Yog‘ natriy gidroksid bilan gidrolizlanganda sovun va organik modda B hosil bo‘ldi. Sovun eritmasiga CaCl₂ eritmasi, B ga esa yangi tayyorlangan Cu(OH)₂ qo‘shildi. Kuzatiladigan hodisalar to‘g‘ri ko‘rsatilgan javobni toping.",
+      "variantlar": [
+        "CaCl₂ qo‘shilsa cho‘kma tushadi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘ladi",
+        "CaCl₂ qo‘shilsa cho‘kma tushadi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘lmaydi",
+        "CaCl₂ qo‘shilsa cho‘kma tushmaydi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘ladi",
+        "CaCl₂ qo‘shilsa cho‘kma tushmaydi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘lmaydi"
       ],
       "javob": 0
     },
     {
-      "savol": "20g tuzni 180g suvda eritganda, eritma konsentratsiyasi necha % bo'ladi?",
+      "savol": "Noma’lum element X atomi 4 ta elektron biriktirib olgandan keyin uning elektron konfiguratsiyasi neon atominikidek bo‘lib qoldi. X element haqidagi to‘g‘ri fikrlarni toping:\n1) X – uglerod (C); 2) X – fosfor (P); 3) XH₄ tarkibli birikma hosil qiladi; 4) XH₃ tarkibli birikma hosil qiladi; 5) allotropiyasi mavjud.",
       "variantlar": [
-        "5%",
-        "10%",
-        "20%",
-        "2%"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Oksidlanish nima?",
-      "variantlar": [
-        "Elektron olish",
-        "Elektron berish",
-        "Proton olish",
-        "Neytron berish"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Qaytarilish jarayonida valentlik qanday o'zgaradi?",
-      "variantlar": [
-        "Ortadi",
-        "Kamayadi",
-        "O'zgarmaydi",
-        "Nolga teng bo'ladi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Metallar qanday xususiyatga ega?",
-      "variantlar": [
-        "Elektr o'tkazmaydi",
-        "Yaxshi elektr o'tkazadi",
-        "Faqat gazsimon",
-        "Faqat suyuq"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Davriy sistemada metallmaslar qayerda joylashgan?",
-      "variantlar": [
-        "Chapda va pastda",
-        "O'ngda va yuqorida",
-        "Markazda",
-        "Faqat pastki qatorda"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Ion bog'lanish qanday atomlar orasida hosil bo'ladi?",
-      "variantlar": [
-        "Faqat metallar orasida",
-        "Metall va metallmas orasida",
-        "Faqat metallmaslar orasida",
-        "Faqat gazlar orasida"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Kovalent bog'lanish nima?",
-      "variantlar": [
-        "Ionlar orasidagi tortishish",
-        "Umumiy elektron juftlik orqali bog'lanish",
-        "Faqat metallarda uchraydigan bog'lanish",
-        "Yadrolar orasidagi bog'lanish"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Katalizator nima qiladi?",
-      "variantlar": [
-        "Reaksiya tezligini o'zgartiradi, o'zi sarflanmaydi",
-        "Reaksiyada butunlay sarflanadi",
-        "Faqat harorat oshiradi",
-        "Mahsulot miqdorini kamaytiradi"
+        "1, 3, 5",
+        "2, 4, 5",
+        "1, 4, 5",
+        "2, 3, 5"
       ],
       "javob": 0
     },
     {
-      "savol": "Oksidlar deb qaysi birikmalar ataladi?",
+      "savol": "4,78 g XO₂ tarkibli oksid qizdirilganda parchalanib, 0,224 l (n.sh.) gaz ajraldi. Hosil bo‘lgan oksid 1,46 g vodorod xlorid bilan to‘liq reaksiyaga kirishdi, bunda xlorid ionlari to‘liq XCl₂ holatiga o‘tdi. Hosil bo‘lgan oksidning formulasini aniqlang.",
       "variantlar": [
-        "Element va vodorod birikmasi",
-        "Element va kislorod birikmasi",
-        "Element va azot birikmasi",
-        "Ikki metall birikmasi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Tuzlar qanday hosil bo'ladi (asosiy usul)?",
-      "variantlar": [
-        "Kislota va asos reaksiyasidan (neytrallanish)",
-        "Faqat suv bilan",
-        "Faqat yonish orqali",
-        "Faqat erish orqali"
+        "XO",
+        "X₃O₄",
+        "X₂O₃",
+        "X₂O"
       ],
       "javob": 0
     },
     {
-      "savol": "Mendeleyev davriy qonuni nimaga asoslangan?",
+      "savol": "Hajmi 2 l bo‘lgan yopiq idishga 2 mol nitrozil xlorid joylashtirildi va 2 NOCl ⇄ 2 NO + Cl₂ muvozanat qaror topdi. Muvozanat holatida Cl₂ muvozanatdagi moddalarning 1/5 qismini tashkil etgan bo‘lsa, muvozanat konstantasini (K_M) aniqlang.",
       "variantlar": [
-        "Elementlarning atom massasi (va atom nomeri) ortishi bilan xossalarning davriy takrorlanishiga",
-        "Elementlarning rangiga",
-        "Elementlarning hidiga",
-        "Elementlarning zichligiga"
+        "4/45",
+        "1/4",
+        "1/2",
+        "4"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Temir(III) oksid namunasi massalari 3 : 2 nisbatda bo‘lgan ikki qismga ajratildi. Katta qismi uglerod(II) oksid bilan to‘liq qaytarilganda 16,8 g temir hosil bo‘ldi. Kichik qismini to‘liq eritish uchun 1,5 M li xlorid kislota eritmasi sarflandi. Sarflangan kislota eritmasining hajmini (ml) aniqlang.",
+      "variantlar": [
+        "200",
+        "400",
+        "600",
+        "1000"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Cr(OH)₃ + ClO⁻ → CrO₄²⁻ + Cl⁻ reaksiyasi ishqoriy muhitda yarim reaksiya (elektron-ion balans) usulida tenglashtirilsa, umumiy tenglamada suv molekulalari qaysi tomonda va nechta hosil bo‘ladi?",
+      "variantlar": [
+        "Chap tomonda 5 ta",
+        "O‘ng tomonda 5 ta",
+        "O‘ng tomonda 8 ta",
+        "O‘ng tomonda 3 ta"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "5f-pog‘onachaning birinchi ikkita katakchasida bittadan (↑) elektron joylashgan. Oxirgi (eng so‘nggi joylashgan) elektronning kvant sonlari n = 5, l = x, m_l = y, m_s = z ko‘rinishida yozilgan. x, y va z ning qiymatlarini aniqlang.",
+      "variantlar": [
+        "x = 3, y = −2, z = +1/2",
+        "x = 2, y = −1, z = +1/2",
+        "x = 3, y = +2, z = +1/2",
+        "x = 3, y = −2, z = −1/2"
       ],
       "javob": 0
     },
     {
-      "savol": "Elektroliz jarayoni nima?",
+      "savol": "Do‘kon eshigi tepasidagi neonli lampochka yonmay qoldi. Tekshiruvda lampochka shishasining butunligi va ichidagi neon gazi joyida ekani aniqlandi. Lampochkani yondirish uchun nima qilish kerak?",
       "variantlar": [
-        "Elektr toki ta'sirida moddaning parchalanishi",
-        "Issiqlik orqali erish",
-        "Yorug'lik ta'sirida reaksiya",
-        "Bosim orqali siqilish"
+        "Lampochkaga elektr toki berish",
+        "Lampochkadagi neonni almashtirish",
+        "Lampochkaga kislorod qo‘shish",
+        "Lampochkani tashqaridan qizdirish"
       ],
       "javob": 0
     },
     {
-      "savol": "Ekzotermik reaksiya nima?",
+      "savol": "Zn, MgO, Ag va SiO₂ dan iborat 103 g aralashma mo‘l miqdordagi konsentrlangan ishqor eritmasida qizdirib eritilganda 4,48 l (n.sh.) gaz ajraldi va 72 g qattiq qoldiq qoldi. Qoldiqqa mo‘l miqdorda xlorid kislota qo‘shilganda 32 g modda erimay qoldi. Aralashmadagi har bir moddaning massasini (g) aniqlang.",
       "variantlar": [
-        "Issiqlik yutuvchi reaksiya",
-        "Issiqlik ajratuvchi reaksiya",
-        "Faqat sovuqda boruvchi reaksiya",
-        "Reaksiya umuman bormaydi"
+        "Zn – 13, MgO – 32, Ag – 40, SiO₂ – 18",
+        "Zn – 13, MgO – 40, Ag – 32, SiO₂ – 18",
+        "Zn – 26, MgO – 40, Ag – 32, SiO₂ – 5",
+        "Zn – 13, MgO – 40, Ag – 18, SiO₂ – 32"
       ],
       "javob": 1
     },
     {
-      "savol": "Endotermik reaksiya nima?",
+      "savol": "400 ml hajmli, pH qiymati 13 ga teng bo‘lgan NaOH eritmasiga x ml 0,45 M li HCl eritmasi qo‘shilganda hosil bo‘lgan eritmaning pH qiymati 2 ga teng bo‘lib qoldi. x ning qiymatini aniqlang (hajmlar additiv deb hisoblansin).",
       "variantlar": [
-        "Issiqlik ajratadi",
-        "Issiqlik yutadi",
-        "Hech narsa o'zgarmaydi",
-        "Faqat qattiq moddalarda bo'ladi"
+        "98",
+        "147",
+        "150",
+        "100"
       ],
-      "javob": 1
+      "javob": 3
     },
     {
-      "savol": "Kimyoviy muvozanat holati nimani bildiradi?",
+      "savol": "Ammoniy xlorid (NH₄Cl) da qanday kimyoviy bog‘lar mavjud?\n1) ion bog‘; 2) kovalent qutbli bog‘; 3) kovalent qutbsiz bog‘; 4) donor-akseptor bog‘.",
       "variantlar": [
-        "Reaksiya to'xtaydi",
-        "To'g'ri va teskari reaksiya tezliklari tenglashadi",
-        "Mahsulot butunlay yo'qoladi",
-        "Reaksiya boshlanmaydi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Polimer nima?",
-      "variantlar": [
-        "Kichik molekula",
-        "Ko'p sonli monomer birliklardan tashkil topgan yirik molekula",
-        "Faqat tabiiy modda",
-        "Faqat gazsimon modda"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Gidroliz nima?",
-      "variantlar": [
-        "Suv ishtirokida moddaning parchalanishi",
-        "Issiqlik bilan erish",
-        "Yorug'lik bilan reaksiya",
-        "Bosim bilan siqilish"
+        "1, 2, 4",
+        "1, 2, 3",
+        "2, 3, 4",
+        "1, 3, 4"
       ],
       "javob": 0
     },
     {
-      "savol": "Galogenlar davriy sistemaning qaysi guruhiga kiradi?",
+      "savol": "Sikloalkanlar qanday uglevodorodlar hisoblanadi?",
       "variantlar": [
-        "I guruh",
-        "VII guruh (17-guruh)",
-        "VIII guruh",
-        "IV guruh"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Ishqoriy metallar qaysi guruhga kiradi?",
-      "variantlar": [
-        "I guruh (1-guruh)",
-        "VII guruh",
-        "VIII guruh (inert gazlar)",
-        "III guruh"
+        "monosiklik, to‘yingan uglevodorodlar",
+        "monosiklik, to‘yinmagan uglevodorodlar",
+        "ochiq zanjirli, to‘yingan uglevodorodlar",
+        "ochiq zanjirli, to‘yinmagan uglevodorodlar"
       ],
       "javob": 0
     },
     {
-      "savol": "Inert (nodir) gazlar nima uchun kimyoviy jihatdan faol emas?",
+      "savol": "Ortofosfat kislota natriy gidroksid bilan quyidagi sxema bo‘yicha reaksiyaga kirishdi: H₃PO₄ + NaOH → Na₂HPO₄ + H₂O. Shu reaksiyada H₃PO₄ ning ekvivalent massasini (g/mol) aniqlang.",
       "variantlar": [
-        "Tashqi elektron qatlami to'liq to'lgan",
-        "Ularda elektron yo'q",
-        "Ular juda og'ir",
-        "Ular suyuq holatda"
+        "32,7",
+        "49",
+        "98",
+        "24,5"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Sirka kislotaning 60 ta molekulasidan 15 tasi ionlarga ajraldi. Sirka kislotaning dissotsilanish darajasini aniqlang.",
+      "variantlar": [
+        "15 %",
+        "25 %",
+        "33,3 %",
+        "75 %"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Natriy gidroksid quyidagi moddalardan qaysi biri bilan reaksiyaga kirishib, tuz hosil qiladi?",
+      "variantlar": [
+        "fenol",
+        "etanol",
+        "benzil spirt",
+        "benzol"
       ],
       "javob": 0
     },
     {
-      "savol": "Molyar hajm (normal sharoitda, 1 mol gaz uchun) qancha?",
+      "savol": "Ikkita idishda bir xil miqdorda nitrobenzol bor. Birinchi idishdagi nitrobenzolni to‘liq yondirish uchun 37,5 mol kislorod sarflandi. Ikkinchi idishdagi nitrobenzolning bir qismi vodorod bilan qaytarildi va nitrobenzol, anilin hamda suvdan iborat aralashma hosil bo‘ldi. Ikkinchi idishdagi organik moddalarni to‘liq yondirish uchun 41,25 mol kislorod sarflandi. Nitrobenzolni qaytarish uchun sarflangan vodorod hajmini (l, n.sh.) aniqlang.",
       "variantlar": [
-        "11.2 l",
-        "22.4 l",
-        "44.8 l",
-        "1 l"
+        "252",
+        "84",
+        "168",
+        "336"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "26,25 g bir asosli to‘yingan karbon kislota tuziga mo‘l miqdorda ishqor qo‘shib qizdirilganda o‘rtacha molyar massasi 30,5 g/mol ga teng 11,2 l (n.sh.) gazlar aralashmasi hosil bo‘ldi. Gazlar aralashmasi xlorid kislota eritmasidan o‘tkazilganda hajm ikki marta, o‘rtacha molyar massa 0,5 g/mol ga kamaydi. Dastlabki tuzni aniqlang.",
+      "variantlar": [
+        "metilammoniy butirat",
+        "metilammoniy pentanoat",
+        "metilammoniy propionat",
+        "metilammoniy atsetat"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "K⁺, NH₄⁺, Cl⁻ va CO₃²⁻ ionlaridan tashkil topgan 36,75 g tuzlar aralashmasi suvda eritilib, 234,6 g eritma tayyorlandi va u uchta teng qismga ajratildi. Birinchi qismga 73 g 10 % li xlorid kislota eritmasi qo‘shilganda V₁ l gaz, ikkinchi qismi mo‘l NaOH bilan qizdirilganda V₂ l gaz ajraldi (V₂ = 2V₁). Uchinchi qismga mo‘l CaCl₂ eritmasi qo‘shilganda 5 g oq cho‘kma tushdi. 1-probirkada hosil bo‘lgan kaliyli tuzning massa ulushini (%) toping.",
+      "variantlar": [
+        "2,9",
+        "5",
+        "5,8",
+        "9,6"
       ],
       "javob": 1
     },
     {
-      "savol": "Gazlarning Avogadro qonuniga ko'ra, bir xil sharoitda teng hajmdagi gazlarda nima teng bo'ladi?",
+      "savol": "Mis(II) nitrat eritmasi o‘zgarmas tok bilan ikki bosqichda elektroliz qilindi: 1-bosqichda t vaqtda elektrodlarda 36,75 g mahsulot, 2-bosqichda 2t vaqtda 27 g mahsulot ajraldi (birinchi bosqich katodda mis ajralib chiqishi tugagandan keyin ham biroz davom etgan). Eritma massasi 42,5 % ga kamaydi. Dastlabki eritmadagi tuzning massa ulushini (%) aniqlang.",
       "variantlar": [
-        "Massasi",
-        "Zarrachalar soni",
-        "Zichligi",
-        "Rangi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Qaytmas reaksiya nima?",
-      "variantlar": [
-        "Faqat bir yo'nalishda boradigan reaksiya",
-        "Ikki yo'nalishda boradigan reaksiya",
-        "Hech qachon bormaydigan reaksiya",
-        "Faqat issiqlikda boradigan"
+        "47",
+        "23,5",
+        "31,3",
+        "94"
       ],
       "javob": 0
     },
     {
-      "savol": "Indikatorlar nima uchun ishlatiladi?",
+      "savol": "Zichligi 1,3 g/ml bo‘lgan 100 ml 80 % li nitrat kislota eritmasida mis eritilganda 33,3 % kislota tutgan eritma hosil bo‘ldi. So‘ng eritma sovitilib, to‘yingan eritma hosil qilinganda 26 g tuz cho‘kmaga tushdi. Tuzning shu haroratdagi eruvchanlik koeffitsientini (g / 100 g suv) aniqlang.",
       "variantlar": [
-        "Haroratni o'lchash uchun",
-        "Muhitni (kislotali/ishqoriy) aniqlash uchun",
-        "Bosimni o'lchash uchun",
-        "Zichlikni aniqlash uchun"
+        "60",
+        "21,6",
+        "134,3",
+        "74,3"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Olmadagi Fe³⁺ ionlarini aniqlash uchun qaysi reaktivdan foydalaniladi va tokoferolga (E vitamini) qaysi modda qo‘shilsa, qizil-qo‘ng‘ir rang hosil bo‘ladi? Moddalar mos ravishda to‘g‘ri ko‘rsatilgan javobni toping.",
+      "variantlar": [
+        "NaOH; HNO₃",
+        "KCl; NaOH",
+        "H₂SO₄; NaCl",
+        "NaCl; KOH"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Normal butan yorug‘lik ta’sirida bromlandi va 0,015 mol 1-brombutan hosil bo‘ldi. Birlamchi va ikkilamchi uglerod atomlaridagi vodorodning almashinish tezlik faktorlari 1 : 80 nisbatda bo‘lsa, sarflangan brom massasini (g) toping.",
+      "variantlar": [
+        "130,4",
+        "128",
+        "194,4",
+        "65,2"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ajratish voronkasi (yuqori qismida tiqini va pastki qismida jo‘mragi bor jihoz) yordamida bir-birida erimaydigan suyuqliklarni ajratish tartibini to‘g‘ri ko‘rsating.",
+      "variantlar": [
+        "Yuqori tiqin ochilib, jo‘mrak ochiladi, pastki qatlam quyib olinadi va jo‘mrak yopiladi",
+        "Tiqin ochilib, jo‘mrak ochiladi, pastki qatlam quyiladi, so‘ng jo‘mrak va tiqin yopiladi",
+        "Avval jo‘mrak, keyin yuqori tiqin ochiladi va yuqori qatlam quyib olinadi",
+        "Tiqin yopiq holda jo‘mrak ochilib, ikkala qatlam ham jo‘mrakdan quyib olinadi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Avtomobil xavfsizlik yostig‘i (airbag) qaysi moddaning parchalanishidan hosil bo‘lgan gaz bilan to‘ladi?",
+      "variantlar": [
+        "NaN₃ (natriy azid)",
+        "NH₄NO₃",
+        "CaC₂",
+        "NaHCO₃"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Kelib chiqishiga ko‘ra hayvon oqsil tolasi bo‘lib, undan shoyi, shifon, krepdeshin va atlas matolar olinadi. Gap qaysi tola haqida?",
+      "variantlar": [
+        "Jun",
+        "Paxta",
+        "Ipak",
+        "Viskoza"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Alkenlar KMnO₄ ning suvli eritmasi bilan oksidlanganda (Vagner reaksiyasi) qanday birikma hosil bo‘ladi?",
+      "variantlar": [
+        "Karbon kislota",
+        "Keton",
+        "Ikki atomli spirt (diol)",
+        "Aldegid"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Tarkibida oltingugurt tutgan aminokislotalarni aniqlang.",
+      "variantlar": [
+        "Serin, treonin, tirozin",
+        "Sistein, sistin, metionin",
+        "Glitsin, alanin, valin",
+        "Lizin, arginin, gistidin"
       ],
       "javob": 1
+    },
+    {
+      "savol": "3-metilpentan monoxlorlanganda birlamchi, ikkilamchi va uchlamchi uglerod atomlaridagi almashinish tezliklari nisbati 1 : 5 : 15. Uchlamchi xlorli hosilaning ulushini (%) toping.",
+      "variantlar": [
+        "34,1 %",
+        "53,6 %",
+        "42,0 %",
+        "60,5 %"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yuzasi 150 sm² bo‘lgan qattiq jismga mis qoplandi. Jism massasi 19,86 g dan 200 g ga oshdi. Jismning har 1 sm² yuzasiga qancha mis qoplangan?",
+      "variantlar": [
+        "0,8 g/sm²",
+        "1,2 g/sm²",
+        "1,5 g/sm²",
+        "2,4 g/sm²"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Silindrda (menzurkada) turgan suvning hajmi qanday o‘lchanadi?",
+      "variantlar": [
+        "Yuqoridan qarab, meniskning yuqori qismi bo‘yicha",
+        "Ko‘z sath balandligida, meniskning pastki qismi bo‘yicha",
+        "Pastdan qarab, meniskning yuqori qismi bo‘yicha",
+        "Ko‘z sath balandligida, meniskning yuqori qismi bo‘yicha"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Marganetsning amfoter oksidlari tarkibidagi atomlarning mol nisbati qanday bo‘ladi?",
+      "variantlar": [
+        "2 : 3",
+        "5 : 3",
+        "7 : 4",
+        "3 : 4"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "H₂SO₄ · nSO₃ tarkibida oltingugurtning massa ulushi kislorodnikidan 0,6 marta katta bo‘lsa, n ni aniqlang.",
+      "variantlar": [
+        "1",
+        "2",
+        "0,5",
+        "3"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "¹⁴C izotopi hosil qilgan uglerod(IV) oksidining molyar massasini (g/mol) aniqlang.",
+      "variantlar": [
+        "47",
+        "44",
+        "45",
+        "46"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Ham kation, ham anion bo‘yicha gidrolizlanadigan tuzni aniqlang.",
+      "variantlar": [
+        "Al₂S₃",
+        "KNO₃",
+        "CuSO₄",
+        "Na₂SO₃"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Al₂S₃ dan tashqari yana qaysi tuzlar qatorida ham kation, ham anion bo‘yicha to‘liq gidroliz ketadi?",
+      "variantlar": [
+        "Na₂S",
+        "Al₂S₃",
+        "Ca(NO₃)₂",
+        "AlCl₃"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Atomli kristall panjaradagi moddalarni aniqlang:\n1. Mis; 2. Olmos; 3. Karborund; 4. Quruq muz; 5. Yod; 6. Galit; 7. Grafit; 8. Korund; 9. Qizil fosfor; 10. Gematit; 11. Oq fosfor; 12. Kvars.",
+      "variantlar": [
+        "2, 7, 9, 12",
+        "1, 2, 5, 8",
+        "4, 5, 10, 11",
+        "6, 7, 8, 9"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Massasi 41 g temir va xrom aralashmasiga xlorid kislota ta’sir ettirilganda 0,75 mol vodorod gazi ajraldi. Dastlabki aralashmadagi xromning massasini (g) toping (reaksiya to‘liq sodir bo‘lgan).",
+      "variantlar": [
+        "13",
+        "26",
+        "20,8",
+        "15,6"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "CH₂=CH–CH=CH₂ + 2 Br₂ → reaksiyasi natijasida hosil bo‘lgan moddani toping.",
+      "variantlar": [
+        "1,4-dibrombutan",
+        "2,3-dibrombutan",
+        "1,2,3,4-tetrabrombutan",
+        "2,2,3,3-tetrabrombutan"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "(MeOH)₂SO₄ tarkibli moddaning ekvivalenti 89 ga teng bo‘lsa, noma’lum metallni toping.",
+      "variantlar": [
+        "Ba",
+        "Ca",
+        "Mg",
+        "Fe"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Uglerod(II) oksid va vodoroddan metan sintez qilish reaksiyasida (CO + 3H₂ → CH₄ + H₂O) muvozanat konsentratsiyalari: [CO] = 0,3 mol/l, [H₂] = 0,8 mol/l, [CH₄] = 0,2 mol/l, [H₂O] = 0,2 mol/l bo‘lsa, CO va H₂ ning dastlabki konsentratsiyalarini (mol/l) aniqlang.",
+      "variantlar": [
+        "0,5; 1,4",
+        "0,5; 1,0",
+        "0,6; 1,8",
+        "0,1; 0,3"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Kimyoviy stakanda karbonat kislota eritmasi bor edi. Stakanga HCl eritmasidan solinsa, karbonat kislota eritmasining dissotsilanish darajasi ortadimi?",
+      "variantlar": [
+        "Ha, ortadi",
+        "Yo‘q, kamayadi",
+        "O‘zgarmaydi",
+        "Avval ortadi, keyin kamayadi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "36,5 g 20 % li HCl eritmasiga 13 g Zn ta’sir ettirildi, ajralib chiqqan gaz qizdirilgan CuO ustidan o‘tkazilganda hosil bo‘lgan qattiq qoldiq (mis) massasini (g) hisoblang.",
+      "variantlar": [
+        "12,8",
+        "6,4",
+        "13",
+        "6,5"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Spirt lampasi alangasining yuqori qismi qanday tuzilgan?",
+      "variantlar": [
+        "Chetlari xira, eng issiq qismi",
+        "Ravshan, issiq qismi",
+        "Juda xira, issiq bo‘lmagan qismi",
+        "Chetlari xira, issiq bo‘lmagan qismi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "X₂Y₃ moddani molyar massasini aniqlang, agar XY tarkibli moddada protonlar soni yig‘indisi 33, X₂Y₃ da esa 74 bo‘lsa.",
+      "variantlar": [
+        "158",
+        "152",
+        "160",
+        "102"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "IV guruh elementining yuqori oksidi tarkibida 13,33 % kislorod bo‘lsa, elementni toping.",
+      "variantlar": [
+        "Sn",
+        "Si",
+        "Ge",
+        "Pb"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "3 M li CuSO₄ eritmasi elektroliz qilinganda eritma massasi 138 g ga kamaydi va 22,4 l (n.sh.) vodorod ajraldi. Dastlabki eritma hajmini (ml) aniqlang.",
+      "variantlar": [
+        "400",
+        "500",
+        "600",
+        "800"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "P₄S₇ + HNO₃ → H₃PO₄ + H₂SO₄ + NO₂ + H₂O oksidlanish-qaytarilish reaksiyasida barcha moddalar oldidagi koeffitsiyentlar yig‘indisini aniqlang.",
+      "variantlar": [
+        "153",
+        "91",
+        "63",
+        "154"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bir idishdagi eritmada K⁺, NO₃⁻, CrO₄²⁻, Ba²⁺ ionlari berilgan va ular reaksiyasi natijasida Ba²⁺ + CrO₄²⁻ → BaCrO₄↓ cho‘kma hosil qilgan. To‘liq ionli tenglamadagi ionlar koeffitsiyentlari yig‘indisini aniqlang.",
+      "variantlar": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sistemada bosim 2 marta oshirilganda qaysi reaksiya tezligi 16 marta ortadi? (Reaksiyalarni oddiy bosqichli deb hisoblang.)",
+      "variantlar": [
+        "H₂ + S = H₂S",
+        "N₂ + 3H₂ = 2NH₃",
+        "2H₂ + O₂ = 2H₂O",
+        "H₂ + Cl₂ = 2HCl"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Massasi 40 g bo‘lgan temir plastinka mis(II) sulfat eritmasiga tushirildi. Plastinka massasi 43 g ga yetganda, eritmaga necha gramm temir o‘tadi?",
+      "variantlar": [
+        "15",
+        "19",
+        "21",
+        "4"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Cr₂(SO₄)₃ + Cl₂ + KOH → K₂CrO₄ + KCl + K₂SO₄ + H₂O tenglamaning o‘ng tomonidagi moddalar koeffitsiyentlari yig‘indisini hisoblang.",
+      "variantlar": [
+        "3",
+        "4",
+        "17",
+        "19"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Qaysi olim sikloalkanlarni digaloid alkanlarga Zn ta’sir ettirib olgan?",
+      "variantlar": [
+        "Gustavson",
+        "Kolbe",
+        "Bertlo",
+        "Markovnikov"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "7,8 g noma’lum metall gidroksidi qizdirilganda 5,1 g metall oksidi hosil bo‘ldi. Noma’lum metallni aniqlang.",
+      "variantlar": [
+        "Co",
+        "Al",
+        "Fe",
+        "Ni"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Qaysi moddaning dissotsiyalanish darajasi eng yuqori?",
+      "variantlar": [
+        "Dixlorsirka kislota",
+        "Trixlorsirka kislota",
+        "Sirka kislota",
+        "Xlorsirka kislota"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Glukozani A.M. Butlerov usuli bo‘yicha olinishida tarkibida 90 mol sp² gibrid orbital saqlagan reagent (formaldegid) sarf bo‘ldi. Hosil bo‘lgan monosaxarid massasini (g) aniqlang.",
+      "variantlar": [
+        "450",
+        "180",
+        "360",
+        "480"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Neonga nisbatan zichligi 3 ga teng bo‘lgan gazning geliyga nisbatan zichligini toping.",
+      "variantlar": [
+        "30",
+        "45",
+        "15",
+        "7,5"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "C₄H₉COOC₆H₁₃ moddasidan gidroliz natijasida qaysi spirtni olish mumkin?",
+      "variantlar": [
+        "etanol",
+        "geptanol",
+        "vinil spirt",
+        "geksanol"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Molekulyar massasi 62500 g/mol bo‘lgan polivinilxloridning polimerlanish darajasini hisoblang.",
+      "variantlar": [
+        "1000",
+        "800",
+        "500",
+        "300"
+      ],
+      "javob": 0
     }
   ]
 }
