@@ -1,355 +1,355 @@
 {
-  "nomi": "Ingliz tili",
+  "nomi": "Geografiya",
   "savollar": [
     {
-      "savol": "She ___ (go) to school every day. To'g'ri shaklni tanlang.",
+      "savol": "Nechta materik mavjud?",
       "variantlar": [
-        "go",
-        "goes",
-        "going",
-        "gone"
+        "5",
+        "6",
+        "7",
+        "4"
       ],
       "javob": 1
     },
     {
-      "savol": "Present Simple qachon ishlatiladi?",
+      "savol": "Eng katta materik qaysi?",
       "variantlar": [
-        "Hozir sodir bo'layotgan harakat",
-        "Doimiy/odatiy harakatlar",
-        "Kelajak reja",
-        "O'tgan harakat"
+        "Afrika",
+        "Yevrosiyo",
+        "Shimoliy Amerika",
+        "Avstraliya"
       ],
       "javob": 1
     },
     {
-      "savol": "Present Perfect qanday shakllanadi?",
+      "savol": "O'zbekiston qaysi iqlim mintaqasida joylashgan?",
       "variantlar": [
-        "will+V1",
-        "have/has+V3",
-        "be+V-ing",
-        "did+V1"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "'I ___ finished my homework.' bo'shliqqa mos so'z?",
-      "variantlar": [
-        "have",
-        "has",
-        "had",
-        "having"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Qobiliyatni ifodalash uchun qaysi modal fe'l ishlatiladi?",
-      "variantlar": [
-        "Must",
-        "Can",
-        "Should",
-        "Will"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Maslahat berish uchun qaysi modal fe'l ishlatiladi?",
-      "variantlar": [
-        "Can",
-        "Must",
-        "Should",
-        "May"
+        "Tropik",
+        "Ekvatorial",
+        "Mo''tadil (keskin kontinental)",
+        "Subarktik"
       ],
       "javob": 2
     },
     {
-      "savol": "'Go' fe'lining Past Simple shakli qaysi?",
+      "savol": "O'zbekistonning asosiy ikkita daryosi qaysilar?",
       "variantlar": [
-        "Goed",
-        "Went",
-        "Gone",
-        "Going"
+        "Nil va Amazonka",
+        "Amudaryo va Sirdaryo",
+        "Volga va Don",
+        "Dunay va Reyn"
       ],
       "javob": 1
     },
     {
-      "savol": "Spontan qarorni ifodalash uchun qaysi shakl ishlatiladi?",
+      "savol": "Demografiya nimani o'rganadi?",
       "variantlar": [
-        "Going to",
-        "Will",
-        "Present Simple",
-        "Past Simple"
+        "Iqlimni",
+        "Aholi sonini va tarkibini",
+        "Tog' jinslarini",
+        "Dengiz oqimlarini"
       ],
       "javob": 1
     },
     {
-      "savol": "First conditional qanday holatlar uchun ishlatiladi?",
+      "savol": "Neft qanday resurs turiga kiradi?",
       "variantlar": [
-        "Xayoliy o'tmish",
-        "Real kelajak",
-        "Umumiy haqiqat",
-        "O'tgan harakat"
+        "Tiklanadigan",
+        "Tiklanmaydigan",
+        "Cheksiz",
+        "Sun'iy"
       ],
       "javob": 1
     },
     {
-      "savol": "Passive Voice qanday shakllanadi?",
+      "savol": "Eng katta okean qaysi?",
       "variantlar": [
-        "be+V3",
-        "have+V3",
-        "will+V1",
-        "be+V-ing"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "'Good' so'zining qiyosiy (comparative) darajasi qaysi?",
-      "variantlar": [
-        "Gooder",
-        "Better",
-        "More good",
-        "Best"
+        "Atlantika",
+        "Tinch okean",
+        "Hind okeani",
+        "Shimoliy Muz okeani"
       ],
       "javob": 1
     },
     {
-      "savol": "'She is ___ (read) a book now.' to'g'ri shakl?",
+      "savol": "To'qimachilik korxonalari odatda qayerga yaqin joylashtiriladi?",
       "variantlar": [
-        "read",
-        "reads",
-        "reading",
-        "readed"
+        "Dengiz portlariga",
+        "Paxta yetishtiriladigan hududlarga",
+        "Tog' hududlariga",
+        "Cho'l hududlariga"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yer yuzasining necha foizini okeanlar egallaydi (taxminan)?",
+      "variantlar": [
+        "51%",
+        "61%",
+        "71%",
+        "81%"
       ],
       "javob": 2
     },
     {
-      "savol": "Present Continuous qachon ishlatiladi?",
+      "savol": "Litosfera nima?",
       "variantlar": [
-        "Hozir sodir bo'layotgan harakat uchun",
-        "Doimiy harakat uchun",
-        "O'tgan harakat uchun",
-        "Umumiy haqiqat uchun"
+        "Yer yuzasidagi suv qobig'i",
+        "Yerning qattiq tosh qobig'i",
+        "Atmosferaning yuqori qatlami",
+        "Yer yadrosi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yer qobig'ining harakatlanuvchi bo'laklari qanday ataladi?",
+      "variantlar": [
+        "Vulqonlar",
+        "Litosfera plitalari",
+        "Daryolar",
+        "Muzliklar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Eng baland tog' tizmasi qaysi?",
+      "variantlar": [
+        "Alp tog'lari",
+        "Gimalay tog'lari",
+        "Ural tog'lari",
+        "Kavkaz tog'lari"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Gidrosfera nima?",
+      "variantlar": [
+        "Yerning suv qobig'i",
+        "Havo qobig'i",
+        "Tosh qobig'i",
+        "Tirik organizmlar qobig'i"
       ],
       "javob": 0
     },
     {
-      "savol": "Past Continuous qanday shakllanadi?",
+      "savol": "Dunyodagi eng chuqur ko'l qaysi?",
       "variantlar": [
-        "was/were + V-ing",
-        "have/has + V3",
-        "will + V1",
-        "did + V1"
+        "Orol dengizi",
+        "Baykal ko'li",
+        "Viktoriya ko'li",
+        "Kaspiy dengizi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Dunyodagi eng katta ko'l (dengiz) qaysi?",
+      "variantlar": [
+        "Orol dengizi",
+        "Kaspiy dengizi",
+        "Baykal ko'li",
+        "O'rta dengiz"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Atmosfera nima?",
+      "variantlar": [
+        "Yerning havo qobig'i",
+        "Yerning suv qobig'i",
+        "Yerning tosh qobig'i",
+        "Kosmik fazo"
       ],
       "javob": 0
     },
     {
-      "savol": "Present Perfect Continuous qanday shakllanadi?",
+      "savol": "Atmosferaning asosiy gazlari qaysilar?",
       "variantlar": [
-        "have/has been + V-ing",
-        "was/were + V-ing",
-        "will have + V3",
-        "did + V-ing"
+        "Kislorod va vodorod",
+        "Azot va kislorod",
+        "Karbonat angidrid va metan",
+        "Geliy va argon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Passatlar nima?",
+      "variantlar": [
+        "Doimiy esuvchi shamollar",
+        "Okean oqimlari",
+        "Tog' jinslari turi",
+        "Iqlim mintaqasi nomi"
       ],
       "javob": 0
     },
     {
-      "savol": "'a' va 'an' artikllari qachon ishlatiladi?",
+      "savol": "O'zbekistonning maydoni taxminan qancha?",
       "variantlar": [
-        "Noaniq, birlik sanaladigan otlar bilan",
-        "Faqat ko'plik otlar bilan",
-        "Faqat aniq otlar bilan",
-        "Hech qachon ishlatilmaydi"
+        "150 ming km²",
+        "448,9 ming km²",
+        "1 million km²",
+        "50 ming km²"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston necha ta viloyat va Qoraqalpog'iston Respublikasidan iborat?",
+      "variantlar": [
+        "10 ta viloyat",
+        "12 ta viloyat + QR + Toshkent shahri",
+        "5 ta viloyat",
+        "20 ta viloyat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekistonda eng baland nuqta (tog' cho'qqisi) qaysi?",
+      "variantlar": [
+        "Xazrati Sulton",
+        "Adelunga cho'qqisi",
+        "Qo'ng'ur tog'",
+        "Chimyon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Orol dengizining qurishiga asosiy sabab nima?",
+      "variantlar": [
+        "Faqat iqlim o'zgarishi",
+        "Sug'orish uchun daryo suvlarining haddan tashqari olinishi",
+        "Zilzilalar",
+        "Vulqon otilishi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Tuproq unumdorligi nimaga bog'liq?",
+      "variantlar": [
+        "Faqat rangiga",
+        "Gumus (chirindi) miqdoriga",
+        "Faqat haroratga",
+        "Faqat balandlikka"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Cho'l zonasida qanday o'simliklar ustun bo'ladi?",
+      "variantlar": [
+        "Namsevar o'simliklar",
+        "Qurg'oqchilikka chidamli o'simliklar (kserofitlar)",
+        "Faqat suv o'simliklari",
+        "Faqat daraxtlar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Geografik kenglik nimani ko'rsatadi?",
+      "variantlar": [
+        "Ekvatordan shimol yoki janubga masofani",
+        "Grinvichdan sharq/g'arbga masofani",
+        "Dengiz sathidan balandlikni",
+        "Vaqt mintaqasini"
       ],
       "javob": 0
     },
     {
-      "savol": "'the' artikli qachon ishlatiladi?",
+      "savol": "Geografik uzunlik nimani ko'rsatadi?",
       "variantlar": [
-        "Aniq, bilingan narsa haqida gapirilganda",
-        "Faqat umumiy narsalar haqida",
-        "Faqat sonlar bilan",
-        "Hech qachon"
+        "Ekvatordan masofani",
+        "Grinvich meridianidan sharq yoki g'arbga masofani",
+        "Balandlikni",
+        "Haroratni"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Vaqt mintaqalari nima asosida belgilangan?",
+      "variantlar": [
+        "Geografik kenglik",
+        "Geografik uzunlik (meridianlar)",
+        "Balandlik",
+        "Iqlim turi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Demografik portlash nima?",
+      "variantlar": [
+        "Aholi sonining keskin ko'payishi",
+        "Urush",
+        "Zilzila",
+        "Iqlim o'zgarishi"
       ],
       "javob": 0
     },
     {
-      "savol": "'in', 'on', 'at' - bular qanday so'z turkumi?",
+      "savol": "Urbanizatsiya nima?",
       "variantlar": [
-        "Bog'lovchi",
-        "Predlog (ko'makchi)",
-        "Fe'l",
-        "Sifat"
+        "Qishloq aholisining ko'payishi",
+        "Shahar aholisi ulushining ortishi va shaharlarning rivojlanishi",
+        "Sanoatning yo'qolishi",
+        "Qishloq xo'jaligining rivojlanishi"
       ],
       "javob": 1
     },
     {
-      "savol": "Savol gapida yordamchi fe'l odatda qayerga qo'yiladi?",
+      "savol": "Yer yuzasidagi eng katta cho'l qaysi?",
       "variantlar": [
-        "Gap oxiriga",
-        "Ega oldidan",
-        "Ega bilan kesim orasiga",
-        "Hech qaerga qo'yilmaydi"
+        "Qoraqum",
+        "Sahroi Kabir (Sahara)",
+        "Qizilqum",
+        "Gobi"
       ],
       "javob": 1
     },
     {
-      "savol": "Reported speech (ko'chirma gap)da 'say' so'zidan keyin to'g'ridan-to'g'ri nutqdagi zamon odatda qanday o'zgaradi?",
+      "savol": "O'zbekistonda qaysi cho'l joylashgan?",
       "variantlar": [
-        "O'zgarmaydi",
-        "Bir zamon orqaga suriladi",
-        "Kelasi zamonga o'tadi",
-        "Doim Present bo'ladi"
+        "Sahara",
+        "Qizilqum",
+        "Gobi",
+        "Atakama"
       ],
       "javob": 1
     },
     {
-      "savol": "Relative clause (aniqlovchi ergash gap)da odamlar uchun qaysi so'z ishlatiladi?",
+      "savol": "Global isish nimaga olib kelishi mumkin?",
       "variantlar": [
-        "which",
-        "who",
-        "what",
-        "whose (faqat)"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Relative clause'da narsalar uchun qaysi so'z ishlatiladi?",
-      "variantlar": [
-        "who",
-        "which",
-        "whom",
-        "-"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Gerund (fe'l+ing, ot vazifasida) qanday hosil bo'ladi?",
-      "variantlar": [
-        "V+ing",
-        "V+ed",
-        "to+V",
-        "V3"
+        "Muzliklarning erishi va okean sathining ko'tarilishi",
+        "Haroratning doimiy pasayishi",
+        "Hech qanday o'zgarish",
+        "Faqat yomg'irning kamayishi"
       ],
       "javob": 0
     },
     {
-      "savol": "'I enjoy ___ (read) books.' to'g'ri shakl?",
+      "savol": "Tabiiy ofatlarga nimalar kiradi?",
       "variantlar": [
-        "read",
-        "to read",
-        "reading",
-        "reads"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "'I want ___ (go) home.' to'g'ri shakl?",
-      "variantlar": [
-        "go",
-        "going",
-        "to go",
-        "went"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "Inglizcha oddiy gapda so'z tartibi odatda qanday?",
-      "variantlar": [
-        "Kesim-Ega-To'ldiruvchi",
-        "Ega-Kesim-To'ldiruvchi (SVO)",
-        "To'ldiruvchi-Ega-Kesim",
-        "Erkin tartib"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "'Happy' so'zining antonimi (zid ma'nolisi)?",
-      "variantlar": [
-        "Joyful",
-        "Sad",
-        "Glad",
-        "Cheerful"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "'Big' so'zining sinonimi?",
-      "variantlar": [
-        "Small",
-        "Large",
-        "Tiny",
-        "Little"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "'Give up' iboraviy fe'li (phrasal verb) nimani anglatadi?",
-      "variantlar": [
-        "Davom ettirmoq",
-        "Voz kechmoq, tashlab qo'ymoq",
-        "Boshlamoq",
-        "Yordam bermoq"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "'Look after' iboraviy fe'li nimani anglatadi?",
-      "variantlar": [
-        "G'amxo'rlik qilmoq, qaramoq",
-        "Qidirmoq",
-        "Nafratlanmoq",
-        "Unutmoq"
+        "Zilzila, sel, qurg'oqchilik",
+        "Faqat iqtisodiy inqiroz",
+        "Faqat urushlar",
+        "Faqat kasalliklar"
       ],
       "javob": 0
     },
     {
-      "savol": "Modal fe'l 'must' qanday ma'noni bildiradi?",
+      "savol": "O'zbekistonda asosiy qishloq xo'jaligi ekini (an'anaviy) qaysi?",
       "variantlar": [
-        "Ruxsat",
-        "Majburiyat (zarurat)",
-        "Shubha",
-        "Imkoniyat"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Zero conditional (0-conditional) qachon ishlatiladi?",
-      "variantlar": [
-        "Umumiy haqiqat va ilmiy faktlar uchun",
-        "Faqat o'tmish uchun",
-        "Faqat kelasi uchun",
-        "Faqat xayoliy vaziyat uchun"
+        "Bug'doy va paxta",
+        "Kofe",
+        "Kakao",
+        "Banan"
       ],
       "javob": 0
     },
     {
-      "savol": "Second conditional qanday vaziyatlar uchun ishlatiladi?",
+      "savol": "Sanoatning qaysi turi xomashyo manbaiga yaqin joylashtiriladi (odatda)?",
       "variantlar": [
-        "Real kelajak",
-        "Xayoliy, hozirgi/kelajakdagi imkonsiz vaziyat",
-        "O'tmishdagi real voqea",
-        "Umumiy haqiqat"
+        "Mashinasozlik",
+        "Og'ir sanoat (metallurgiya)",
+        "Elektronika",
+        "Moda sanoati"
       ],
       "javob": 1
-    },
-    {
-      "savol": "'Much' va 'many' so'zlarining farqi nimada?",
-      "variantlar": [
-        "'Much' sanaladigan, 'many' sanalmaydigan otlar bilan",
-        "'Many' sanaladigan, 'much' sanalmaydigan otlar bilan",
-        "Farqi yo'q",
-        "Ikkalasi ham fe'l bilan ishlatiladi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "'a few' va 'a little' farqi?",
-      "variantlar": [
-        "'a few' sanaladigan, 'a little' sanalmaydigan otlar bilan ishlatiladi",
-        "Farqi yo'q",
-        "Ikkalasi faqat ko'plik otlar bilan",
-        "Ikkalasi faqat fe'l bilan"
-      ],
-      "javob": 0
     }
   ]
 }

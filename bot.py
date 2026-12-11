@@ -18,6 +18,7 @@ Ishga tushirish:
 Batafsil: README.md faylini o'qing.
 """
 
+import html
 import json
 import logging
 import os
@@ -255,7 +256,7 @@ async def render_quiz_question(query, context: ContextTypes.DEFAULT_TYPE) -> Non
     text = (
         f"\U0001F4DD <b>{quiz['title']}</b>\n"
         f"Savol {idx + 1}/{len(qs)}  (javob berilgan: {answered}/{len(qs)})\n\n"
-        f"{q['savol']}"
+        f"{html.escape(q['savol'], quote=False)}"
     )
     await query.edit_message_text(
         text,
@@ -467,3 +468,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

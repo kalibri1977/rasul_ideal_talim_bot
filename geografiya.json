@@ -1,355 +1,1405 @@
 {
-  "nomi": "Davlat va huquq asoslari",
+  "nomi": "🧬 Biologiya",
   "savollar": [
     {
-      "savol": "O'zbekiston Respublikasining birinchi Konstitutsiyasi qachon qabul qilingan?",
+      "savol": "Odam issiq xonada bir muddat turganda yuz terisi qizaradi. Bu holat qaysi fiziologik o‘zgarish bilan izohlanadi?",
       "variantlar": [
-        "1991-yil 31-avgust",
-        "1992-yil 8-dekabr",
-        "1990-yil 20-iyun",
-        "1993-yil 1-yanvar"
+        "teridagi kapillyarlar berkiladi va qon ichki organlarga yo‘naladi.",
+        "teridagi arteriolalar kengayib, kapillyarlarda qon oqimi ortadi.",
+        "teridagi venalar torayib, teri yuzasidan issiqlik ajralishi ortadi.",
+        "teridagi arteriolalar torayib, kapillyarlarga qon oqimi kamayadi."
       ],
       "javob": 1
     },
     {
-      "savol": "Yangi tahrirdagi Konstitutsiya qachon referendum orqali qabul qilindi?",
+      "savol": "Quyon (1) va jayron (2) organizmida glyukozaning parchalanishi jarayonida ajralgan issiqlik energiya miqdori quyidagicha:\n1-quyon organizmida: anaerob bosqichda - 480 kJ, aerob bosqichda - 3480 kJ;\n2-jayron organizmida: anaerob bosqichda - 660 kJ, aerob bosqichda - 5220 kJ.\nOrganizmlar va ularga mos ko‘rsatkichlar to‘g‘ri muvofiqlashtirilgan javobni aniqlang:\na) sitoplazmada to‘plangan ATF energiyasi 320 kJ;\nb) to‘liq parchalangan glyukoza 990 gramm;\nc) oksidlanish natijasida hosil bo‘lgan suv 180 mol;\nd) mitoxondriyada hosil bo‘lgan jami energiya 11700 kJ.",
       "variantlar": [
-        "2021-yil 1-yanvar",
-        "2022-yil 9-may",
-        "2023-yil 30-aprel",
-        "2024-yil 8-dekabr"
+        "1 – c; 2 – d",
+        "1 – b; 2 – c",
+        "1 – a; 2 – d",
+        "1 – a; 2 – b"
       ],
       "javob": 2
     },
     {
-      "savol": "Konstitutsiyaga ko'ra, O'zbekiston qanday davlat?",
+      "savol": "Membranali naycha yordamida o‘tkazilgan tajribada membrana ichiga kraxmal, oqsil, proteaza va oddiy shakarlar joylashtirilgan bo‘lib, membrana faqat kichik molekulalarni o‘tkazadi. Tajriba 35 °C da 45 minut davom ettirilgan. Tajriba natijasiga doir to‘g‘ri xulosani aniqlang.",
       "variantlar": [
-        "Monarxiya",
-        "Suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat",
-        "Federativ davlat",
-        "Diniy davlat"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "O'zbekiston Respublikasida davlat hokimiyatining yagona manbai kim?",
-      "variantlar": [
-        "Prezident",
-        "Xalq",
-        "Oliy Majlis",
-        "Konstitutsiyaviy sud"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Davlat hokimiyati necha tarmoqqa bo'linadi?",
-      "variantlar": [
-        "2 ta",
-        "3 ta: qonun chiqaruvchi, ijro etuvchi, sud hokimiyati",
-        "4 ta",
-        "Bo'linmaydi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "O'zbekiston Respublikasi Oliy Majlisi nechta palatadan iborat?",
-      "variantlar": [
-        "1 ta (bir palatali)",
-        "2 ta: Qonunchilik palatasi va Senat",
-        "3 ta",
-        "Palatalarga bo'linmaydi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "O'zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
-      "variantlar": [
-        "4 yil",
-        "5 yil",
-        "6 yil",
-        "7 yil"
+        "Oqsil proteaza ta’sirida aminokislotalarga parchalanadi, kraxmal va aminokislotalar membranadan o‘tadi.",
+        "Oqsil va kraxmal proteaza ta’sirida kichik molekulalarga parchalanadi, hosil bo‘lgan moddalar membranadan o‘tadi.",
+        "Oqsil proteaza ta’sirida aminokislotalarga parchalanadi, kraxmal, shakar parchalanmagani uchun membranadan o‘ta olmaydi.",
+        "Oqsil proteaza ta’sirida aminokislotalarga parchalanadi, aminokislotalar va oddiy shakarlar membranadan o‘tadi."
       ],
       "javob": 3
     },
     {
-      "savol": "Bir shaxs ketma-ket necha muddat Prezident bo'la oladi?",
+      "savol": "Olimlar boyo‘g‘lilarning tungi ov samaradorligi hamda sichqonlar jun rangining yashab qolishdagi biologik ahamiyatini och rangli (oqish) tuproqli hududda o‘rgandilar. To‘lin oyli kechada 16 ta och va 23 ta to‘q rangli, oysiz kechada esa 11 ta och va 38 ta to‘q rangli sichqon tutilgan. Jun rangi bilan uning moslanishdagi biologik ahamiyati o‘rtasidagi bog‘liqlikni to‘g‘ri izohlagan fikrni aniqlang.",
       "variantlar": [
-        "Faqat 1 marta",
-        "Ketma-ket 2 muddatdan ortiq bo'la olmaydi",
-        "Cheklanmagan",
-        "3 marta"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "O'zbekiston Respublikasi Prezidenti lavozimiga nomzodning eng kam yoshi?",
-      "variantlar": [
-        "30 yosh",
-        "35 yosh",
-        "40 yosh",
-        "25 yosh"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "O'zbekiston Respublikasining poytaxti qaysi shahar?",
-      "variantlar": [
-        "Samarqand",
-        "Buxoro",
-        "Toshkent",
-        "Andijon"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "O'zbekiston Respublikasining davlat tili qaysi?",
-      "variantlar": [
-        "Rus tili",
-        "O'zbek tili",
-        "Qoraqalpoq tili",
-        "Ingliz tili"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Mamlakatda sud tizimining yuqori bosqichi qaysi organ hisoblanadi?",
-      "variantlar": [
-        "Bosh prokuratura",
-        "Oliy sud",
-        "Ichki ishlar vazirligi",
-        "Adliya vazirligi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Fuqarolik-huquqiy layoqat (to'liq) qaysi yoshdan boshlanadi?",
-      "variantlar": [
-        "14 yoshdan",
-        "16 yoshdan",
-        "18 yoshdan",
-        "21 yoshdan"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "Umumiy qoidaga ko'ra, jinoiy javobgarlik necha yoshdan boshlanadi?",
-      "variantlar": [
-        "14 yoshdan",
-        "16 yoshdan",
-        "18 yoshdan",
-        "21 yoshdan"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Og'ir va o'ta og'ir jinoyatlarning ayrim turlari uchun jinoiy javobgarlik necha yoshdan belgilangan?",
-      "variantlar": [
-        "12 yoshdan",
-        "14 yoshdan",
-        "16 yoshdan",
-        "18 yoshdan"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Mahalliy hokimiyat vakili bo'lgan mansabdor shaxs qanday ataladi?",
-      "variantlar": [
-        "Senator",
-        "Hokim",
-        "Vazir",
-        "Prokuror"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "O'zbekiston qachon Birlashgan Millatlar Tashkilotiga (BMT) a'zo bo'lgan?",
-      "variantlar": [
-        "1991-yil 31-avgust",
-        "1992-yil 2-mart",
-        "1995-yil 1-yanvar",
-        "1989-yil 9-may"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Inson huquqlari umumjahon deklaratsiyasi qaysi yilda qabul qilingan?",
-      "variantlar": [
-        "1945-yil",
-        "1948-yil",
-        "1950-yil",
-        "1991-yil"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Davlatning asosiy qonuni, eng yuqori yuridik kuchga ega hujjati qanday ataladi?",
-      "variantlar": [
-        "Farmon",
-        "Konstitutsiya",
-        "Qaror",
-        "Kodeks"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Jinoyat, fuqarolik, ma'muriy huquq buzilishi uchun javobgarlik choralarini belgilaydigan asosiy hujjat qanday ataladi?",
-      "variantlar": [
-        "Nizom",
-        "Kodeks",
-        "Bayonnoma",
-        "Reglament"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Mehnat shartnomasi kim o'rtasida tuziladi?",
-      "variantlar": [
-        "Faqat davlat organlari o'rtasida",
-        "Ish beruvchi va ishchi (xodim) o'rtasida",
-        "Faqat sudlar o'rtasida",
-        "Faqat xorijiy kompaniyalar o'rtasida"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Nikoh tuzish uchun O'zbekistonda belgilangan eng kam yosh (umumiy qoida)?",
-      "variantlar": [
-        "16 yosh",
-        "18 yosh",
-        "21 yosh",
-        "25 yosh"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Ma'muriy huquqbuzarlik uchun qanday javobgarlik nazarda tutiladi?",
-      "variantlar": [
-        "Jinoiy javobgarlik",
-        "Ma'muriy jazo (jarima, ogohlantirish va h.k.)",
-        "Intizomiy javobgarlik faqat",
-        "Moddiy javobgarlik faqat"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Konstitutsiyaviy sud qanday vazifani bajaradi?",
-      "variantlar": [
-        "Oddiy fuqarolik ishlarini ko'radi",
-        "Qonunlarning Konstitutsiyaga muvofiqligini tekshiradi",
-        "Jinoyat ishlarini ko'radi",
-        "Mehnat nizolarini hal qiladi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Prokuratura organlarining asosiy vazifasi nima?",
-      "variantlar": [
-        "Qonunlarning aniq va bir xilda bajarilishi ustidan nazorat olib borish",
-        "Faqat soliq yig'ish",
-        "Faqat ta'lim berish",
-        "Faqat qurilish ishlari"
+        "Och rangli jun och tuproqda niqoblanishga yordam berganligi sababli och rangli sichqonlar har ikkala sharoitda ham to‘q ranglilarga nisbatan kamroq tutilgan.",
+        "Jun rangi faqat to‘lin oyli kechada niqoblanish funksiyasini bajaradi, oysiz kechada esa omon qolishga ta’sir ko‘rsatmaydi.",
+        "To‘q rangli jun oysiz kechada yorug‘likni yutish funksiyasini bajarib, sichqonlarning boyo‘g‘lidan yashirinish samaradorligini oshirgan.",
+        "Och rangli sichqonlarning tana tuzilishi tunda haroratni saqlashga xizmat qiladi, yashab qolish darajasining yuqoriligi esa ov qilish instinktiga bog‘liq."
       ],
       "javob": 0
     },
     {
-      "savol": "Advokat kim?",
+      "savol": "Bir xil genotipli qora junli it juftlarini chatishtirish natijasida 18 ta qora, 6 ta jigarrang va 8 ta sariq kuchuk olindi. Jun rangining irsiylanishi ikki juft noallel gen tomonidan boshqariladi. To‘g‘ri fikr(lar)ni aniqlang:\nI. Qora rang yuzaga chiqishi uchun har ikki genning dominant alleli zarur.\nII. Bir genning retsessiv gomozigotali holati ikkinchi gen ta’sirini ingibirlaydi.\nIII. Sariq rang faqat ikki juft retsessiv gen gomozigotali bo‘lganda yuzaga chiqadi.",
       "variantlar": [
-        "Jinoyatchi",
-        "Huquqiy yordam ko'rsatuvchi malakali mutaxassis",
-        "Sudya",
-        "Prokuror"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Korrupsiya nima?",
-      "variantlar": [
-        "Mansabdor shaxsning o'z vakolatidan shaxsiy manfaat uchun noqonuniy foydalanishi",
-        "Qonunga rioya qilish",
-        "Davlat xizmati",
-        "Ijtimoiy yordam"
+        "I va II fikr to‘g‘ri",
+        "I va III fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri",
+        "Faqat III fikr to‘g‘ri"
       ],
       "javob": 0
     },
     {
-      "savol": "Fuqarolik jamiyati institutlariga nimalar kiradi?",
+      "savol": "Odam yuragining ko‘ndalang kesmasi chizmasida 1-raqam bilan o‘ng qorinchadan chiquvchi o‘pka arteriyasi, 2-raqam bilan chap bo‘lmachaga kiruvchi o‘pka venasi ko‘rsatilgan. Ushbu qon tomirlarida qonning harakat yo‘nalishi va tarkibi to‘g‘ri taqqoslangan javobni aniqlang.",
       "variantlar": [
-        "Faqat davlat organlari",
-        "Nodavlat notijorat tashkilotlar, fuqarolarning o'zini o'zi boshqarish organlari (masalan, mahalla)",
-        "Faqat harbiy tuzilmalar",
-        "Faqat xorijiy tashkilotlar"
+        "1 – CO₂ ga boy qon yurakdan uzoqlashadi; 2 – O₂ ga boy qon yurakdan uzoqlashadi.",
+        "1 – CO₂ ga boy qon yurakka tomon oqadi; 2 – O₂ ga boy qon yurakka tomon oqadi.",
+        "1 – CO₂ ga boy qon yurakdan uzoqlashadi; 2 – O₂ ga boy qon yurakka tomon oqadi.",
+        "1 – CO₂ ga boy qon yurakdan uzoqlashadi; 2 – CO₂ ga boy qon yurakka tomon oqadi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Meyoz ekvatsion bosqichlari (n/c nisbati) va ularga mos keladigan o‘simlik meyoz fazalari to‘g‘ri moslashtirilgan javobni aniqlang:\n1) n – 10; c – 20;  2) n – 32; c – 32;  3) n – 24; c – 24;\na) makkajo‘xori hujayralari metafaza II bosqichi;\nb) olcha hujayralari anafaza II bosqichi;\nc) makkajo‘xori hujayralari profaza I bosqichi;\nd) olxo‘ri hujayralari telofaza II bosqichi;\ne) olcha hujayralari telofaza I bosqichi.",
+      "variantlar": [
+        "1 – b, 2 – c, 3 – e",
+        "1 – a, 2 – b, 3 – d",
+        "1 – c, 2 – b, 3 – d",
+        "1 – a, 2 – e, 3 – d"
       ],
       "javob": 1
     },
     {
-      "savol": "Mahalla fuqarolarning o'zini o'zi boshqarish organi sifatida qaysi darajada faoliyat yuritadi?",
+      "savol": "Bir turga mansub qushlar yilning iliq davrida shimoliy hududlarda uchraydi. Sovuq tushishi bilan ularning aksariyat qismi janubiy hududlarga ko‘chadi. Qushlarning tarqalishidagi ushbu o‘zgarishni to‘g‘ri izohlagan javobni aniqlang.",
       "variantlar": [
-        "Mamlakat darajasida",
-        "Hudud (mahalla) darajasida, fuqarolar yig'inlari orqali",
-        "Xalqaro darajada",
-        "Faqat shaharda, qishloqda yo'q"
+        "Qushlarning janubga ko‘chishi muhit omillariga bog‘liq bo‘lmay, ularning yashash hududini tasodifiy ravishda o‘zgartiradi.",
+        "Mavsumiy sharoitning o‘zgarishi qushlarning tana tuzilishini o‘zgartirib, ularni faqat janubiy hududlarda yashashga moslashtiradi.",
+        "Mavsumiy sharoitning o‘zgarishi qushlarning qulay muhitga ko‘chishiga sabab bo‘ladi va ularning hududlar bo‘yicha tarqalishini o‘zgartiradi.",
+        "Muhit haroratining pasayishi qushlarning ko‘chishi natijasida yuzaga keladi va bu ularning tarqalishini belgilaydi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Bir turga mansub A va B populyatsiyalari yashaydigan hududlarda hudud maydoni, yirtqichlar soni va iqlim sharoiti deyarli bir xil. A populyatsiyasi yashaydigan hududda oziqa resurslari ko‘p, B populyatsiyasi yashaydigan hududda esa oziqa resurslari kamayib bormoqda. B populyatsiyasi yashaydigan hududda oziqa resurslarining kamayishi davom etsa, ekosistemada qanday oqibat yuz berishi ehtimoli yuqori?",
+      "variantlar": [
+        "Oziqa resurslarining kamayishi populyatsiya soniga ta’sir qilmaydi, iqlim sharoiti o‘zgarmagan.",
+        "Individlar soni kamayib, ular bilan oziqlanuvchi yirtqichlar soniga ham ta’sir ko‘rsatishi mumkin.",
+        "B populyatsiyasida individlar soni kamayib, qolgan individlar uchun oziqa resurslari yetarli bo‘lib qoladi.",
+        "B populyatsiyasida individlar soni o‘zgarmaydi, ammo yirtqichlar A populyatsiya sonini kamaytiradi."
       ],
       "javob": 1
     },
     {
-      "savol": "Inson huquqlari bo'yicha O'zbekiston Respublikasi Oliy Majlisi huzuridagi vakolatli vakil qanday ataladi?",
+      "savol": "Delfin, pingvin va akulaning yashash muhiti suv bilan bog‘liq bo‘lsa-da, ular turli sistematik guruhlarga mansub. Ushbu hayvonlarning barchasi uchun xos bo‘lgan umumiy xususiyatni aniqlang.",
       "variantlar": [
-        "Bosh prokuror",
-        "Ombudsman",
-        "Spiker",
-        "Hokim"
+        "Umurtqa pog‘onasiga ega.",
+        "Bitta qon aylanish doirasiga ega.",
+        "Jabra orqali nafas oladi.",
+        "Tuxum qo‘yib ko‘payadi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Bo‘g‘imoyoqlilarning halqali chuvalchanglardan farqli belgilarini aniqlang:\n1) tana qoplami tayanch va himoya vazifasini bajaradi;\n2) tashqi ta’sirlarga qorin nerv zanjiri ishtirokida javob beradi;\n3) harakat organlari sezish, oziq tutish vazifasini bajaradi;\n4) ayirish mahsulotlari metanefridiylar orqali tashqariga chiqariladi;\n5) moddalar gemolimfa orqali tashilib, u tana bo‘shlig‘iga quyiladi.",
+      "variantlar": [
+        "3, 4, 5",
+        "1, 3, 5",
+        "1, 3, 4",
+        "2, 3, 4"
       ],
       "javob": 1
     },
     {
-      "savol": "Xalqaro huquq nimani tartibga soladi?",
+      "savol": "Xlorofillga ega mikroorganizmlar tufayli yashil rangga kirgan hovuz suvi solingan probirka olindi. Probirka qisqa vaqt avval qorong‘i, so‘ngra yorug‘ muhitda saqlandi (yorug‘ muhitda mikroorganizmlar yorug‘lik tomon to‘planib, gaz pufakchalari ajralgan). Tajribada kuzatilgan hayotiy jarayonlarni aniqlang.",
       "variantlar": [
-        "Faqat bitta davlat ichidagi munosabatlarni",
-        "Davlatlar va xalqaro tashkilotlar o'rtasidagi munosabatlarni",
-        "Faqat oilaviy munosabatlarni",
-        "Faqat savdo munosabatlarini"
+        "Yorug‘lik tomon harakatlanish ta’sirlanishni, kislorod ajralishi esa fotosintezni ko‘rsatadi.",
+        "Yorug‘lik tomon to‘planish ko‘payishni, kislorod ajralishi esa fotosintezni ko‘rsatadi.",
+        "Yorug‘lik tomon to‘planish o‘sishni, kislorod ajralishi esa organik moddalar parchalanishini ko‘rsatadi.",
+        "Yorug‘lik tomon harakatlanish oziqlanishni, kislorod ajralishi esa nafas olishni ko‘rsatadi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ilgari nerv naychasi rivojlanish nuqsoni bo‘lgan farzand ko‘rgan ayollar ikki guruhga ajratildi: 1-guruh homiladorlikdan oldin vitamin qo‘shimchasi qabul qildi (141 chaqaloqdan 1 tasida nuqson), 2-guruh qabul qilmadi (204 chaqaloqdan 12 tasida nuqson). Qabul qilmagan guruhda xavf yuqori ekanini to‘g‘ri ifodalagan xulosani aniqlang.",
+      "variantlar": [
+        "Ikki guruhda ham nuqson qayd etilgani vitaminning xavfga ta’siri yo‘qligini ko‘rsatadi.",
+        "Chaqaloqlar soni turlicha bo‘lgani uchun xavfni solishtirish ilmiy jihatdan mumkin emas.",
+        "2-guruhda xavf sezilarli yuqori — vitaminlar nuqsonning oldini olishda ahamiyatli.",
+        "2-guruhda nuqsonli chaqaloqlar 12 marta ko‘p, demak xavf ham 12 marta yuqori."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "DNK sintezini faollashtirishda yordamchi omil (kofaktor) sifatida ishtirok etadigan kimyoviy elementni aniqlang.",
+      "variantlar": [
+        "temir",
+        "kalsiy",
+        "kobalt",
+        "magniy"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Past haroratda saqlangan kartoshkaning ta’mi shirinlashdi. Ushbu o‘zgarishning biologik sababini aniqlang.",
+      "variantlar": [
+        "Kraxmal kichik molekulali uglevodlarga parchalangan.",
+        "Kimyoviy parchalanish jarayonida kraxmal kolloid holatga o‘tgan.",
+        "Past harorat ta’sirida kraxmalning eruvchanligi ortgan.",
+        "Zaxira moddalar suvda erib, shirin ta’m beruvchi xususiyat paydo bo‘lgan."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tajriba davomida xloroplastning tilakoid (grana) tuzilmasi shikastlansa, dastlab qaysi jarayonning amalga oshishi bevosita qiyinlashadi?",
+      "variantlar": [
+        "Yorug‘lik energiyasining yutilishi va ATF hosil bo‘lishi.",
+        "Aminokislotalardan oqsil molekulasining hosil bo‘lishi.",
+        "Karbonat angidriddan organik moddalarning hosil bo‘lishi.",
+        "Organik moddalarning kislorod ishtirokida parchalanishi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Toshbaqa va kiyik organizmida glyukoza parchalanishining anaerob va aerob bosqichlarida ATF tarkibida to‘plangan energiya: Toshbaqa — anaerob 480 kJ, aerob 5760 kJ; Kiyik — anaerob 640 kJ, aerob 4320 kJ. Natijalarni organizmlar bilan moslashtiring:\na) fosforlanishda hosil bo‘lgan jami suv 124 mol;\nb) anaerob sharoitda ajralgan issiqlik 600 kJ;\nc) to‘liq parchalangan glyukozadan 4640 kJ issiqlik ajralgan;\nd) mitoxondriyada ajralgan issiqlik 4640 kJ.",
+      "variantlar": [
+        "1–a; 2–d",
+        "1–d; 2–a",
+        "1–c; 2–d",
+        "1–b; 2–a"
       ],
       "javob": 1
     },
     {
-      "savol": "Qonun loyihasi odatda qaysi organ tomonidan ko'rib chiqiladi va qabul qilinadi?",
+      "savol": "DNK fragmentining matritsa zanjiri: 3′—AGT TCA AGA TCT—5′. t-RNK antikodonlari (3′→5′ yo‘nalishida): 1) UCA; 2) AGU; 3) UCU; 4) AGA. i-RNK kodonlariga mos keluvchi antikodonlarning to‘g‘ri ketma-ketligini aniqlang.",
       "variantlar": [
-        "Oliy sud",
-        "Oliy Majlis (parlament)",
-        "Vazirlar Mahkamasi yolg'iz",
-        "Mahalla qo'mitasi"
+        "1–3–2–4",
+        "2–1–4–3",
+        "1–2–3–4",
+        "2–4–3–1"
       ],
       "javob": 1
     },
     {
-      "savol": "Prezident tomonidan qabul qilingan hujjat qanday ataladi?",
+      "savol": "Shimpanzeda quyidagi holatlarga mos xromosomalar soni qaysi javobda to‘g‘ri berilgan?\nI. Birinchi tartib ovotsitning meyoz I metafazasida.\nII. Ikkinchi tartib ovotsitning meyoz II metafazasida.\nIII. Teri hujayrasida mitoz anafaza bosqichida har bir qutbda.",
       "variantlar": [
-        "Qonun",
-        "Farmon",
-        "Kodeks",
-        "Nizom"
+        "I — 24; II — 24; III — 48",
+        "I — 48; II — 24; III — 48",
+        "I — 96; II — 48; III — 96",
+        "I — 48; II — 48; III — 24"
       ],
       "javob": 1
     },
     {
-      "savol": "Fuqarolik huquqbuzarligi uchun javobgarlik turi qanday ataladi?",
+      "savol": "Tadqiqotchilar qalqonsimon bez gormoni darajasi turlicha bo‘lgan kalamushlarning jigar hujayralarida mitoxondriya faoliyati bilan bog‘liq O₂ sarfini (nmol/(min·mg)) o‘lchadilar: Past — 4,3; O‘rta — 4,8; Yuqori — 8,7. «Qalqonsimon bez gormoni jigar hujayralarida mitoxondrial faollikni oshiradi» degan xulosani qaysi javob eng to‘g‘ri baholaydi?",
       "variantlar": [
-        "Jinoiy javobgarlik",
-        "Fuqarolik-huquqiy javobgarlik (zararni qoplash va h.k.)",
-        "Ma'muriy jazo",
-        "Intizomiy jazo"
+        "Xulosa dalillar bilan tasdiqlanadi, chunki gormon darajasi ortishi bilan O₂ sarfi oshgan.",
+        "Xulosani baholab bo‘lmaydi, chunki O₂ sarfi mitoxondrial faollik ko‘rsatkichi emas.",
+        "Xulosa qo‘llab-quvvatlanmaydi, chunki past va o‘rta darajadagi O₂ sarfi o‘zaro yaqin.",
+        "Xulosa isbotlandi, chunki mitoxondriyalar yarim avtonom va mustaqil ko‘payadi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Poyaning yer ostida shakli o‘zgarishidan ildizpoya hosil qiladigan o‘simliklar to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+      "variantlar": [
+        "kartoshka, topinambur",
+        "ajriq, yalpiz",
+        "piyoz, sarimsoq",
+        "sabzi, lavlagi"
       ],
       "javob": 1
     },
     {
-      "savol": "Inson huquqlarining asosiy toifalariga nimalar kiradi?",
+      "savol": "Jigar qon aylanishi chizmasida I tomir — jigardan qon olib chiquvchi vena; II tomir — yurakdan (aortadan) jigarga keluvchi tomir; III tomir — oshqozon-ichak tizimidan jigarga keluvchi tomir. II va III tomirlarning funksional farqi qaysi javobda to‘g‘ri ko‘rsatilgan?",
       "variantlar": [
-        "Faqat siyosiy huquqlar",
-        "Fuqarolik, siyosiy, iqtisodiy, ijtimoiy va madaniy huquqlar",
-        "Faqat iqtisodiy huquqlar",
-        "Faqat harbiy huquqlar"
+        "II jigarga oziq moddalarga boy venoz qonni olib keladi, III jigarni kislorod bilan ta’minlaydi.",
+        "II venoz qonni filtrlash uchun olib keladi, III jigarga oziq moddalarga boy qonni olib keladi.",
+        "II jigardan venoz qonni umumiy qon aylanishiga olib chiqadi, III jigarni kislorod bilan ta’minlaydi.",
+        "II jigarni kislorod bilan ta’minlaydi, III oziq moddalarga boy qonni jigarga olib keladi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Ikki o‘simlikdan uzilgan barglarning bandi mum bilan berkitilib, bir xil sharoitda 6 soat davomida massasi o‘lchab borildi (1-barg massasi sekin kamaygan, 2-barg massasi esa dastlabki soatlarda keskin kamayib, 3-soatdan keyin deyarli o‘zgarmagan). Barglardagi suv almashinuvi va tuzilishi haqida qaysi xulosa to‘g‘ri?",
+      "variantlar": [
+        "1-barg massasining 2-soatdan keyin kamaymasligi transpiratsiya yakunlanganini ko‘rsatadi.",
+        "2-barg massasining keskin kamayishi unda nafas olish tezligi yuqori ekanini ko‘rsatadi.",
+        "1-barg massasining sekin kamayishi unda suv yo‘qotishni kamaytiruvchi moslanishlar samaraliroq ekanini ko‘rsatadi.",
+        "2-barg massasining 3-soatdan keyin deyarli o‘zgarmasligi unda fotosintez jadallashganini ko‘rsatadi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Odamda nafas olish jarayoni ma’lum ketma-ketlikda amalga oshadi. Jarohat natijasida uzunchoq miyadagi nafas olish markazida nerv impulslari hosil bo‘lmadi. Ushbu holatda nafas olish jarayonining qaysi bosqichi birinchi bo‘lib buziladi?",
+      "variantlar": [
+        "O‘pkalarda bosimning pasayishi.",
+        "O‘pkalarga havoning kirishi.",
+        "Ko‘krak qafasining kengayishi.",
+        "Tashqi qovurg‘alararo va diafragma muskullari qisqarishi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Yassi va halqali chuvalchanglarning ayirish tizimlari o‘rtasidagi farq qaysi javobda to‘g‘ri berilgan?",
+      "variantlar": [
+        "Yassi chuvalchanglar suvni faqat teri yuzasidan chiqaradi, halqalilar suvni maxsus teri bezlari orqali chiqaradi.",
+        "Yassi chuvalchanglarda malpigi naychalari asosiy vazifani bajarsa, halqalilarda voronkasimon naylar metabolizm mahsulotlaridan tozalaydi.",
+        "Yassi chuvalchanglarda metabolizm mahsulotlari qon orqali tashilsa, halqalilarda qon aylanish sistemasi ayirishda ishtirok etmaydi.",
+        "Yassi chuvalchanglarda metabolizm mahsulotlari to‘qima suyuqligidan naychaga, halqalilarda esa tana bo‘shlig‘i suyuqligidan voronkaga o‘tadi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Odam skeletini shakllantirishda suyaklar bir-biri bilan turli usullarda birikadi. Suyaklarning birikishi va funksiyasiga doir to‘g‘ri javobni aniqlang.",
+      "variantlar": [
+        "Bosh miya qutisi suyaklarining harakatsiz birikishi ularning himoya funksiyasini bajarishga moslashganligi bilan bog‘liq.",
+        "Barcha umurtqa suyaklarining chala harakatchan birikishi himoya funksiyasini ta’minlaydi.",
+        "Umurtqa suyaklarining harakatchan birikishi tananing egiluvchanligini kamaytiradi.",
+        "Bosh miya qutisi suyaklarining harakatsiz birikishi boshning erkin harakatini ta’minlaydi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Lichinkalar rivojlanishida ekdisteroid gormoni qobiq almashtirishni boshqaradi. Qobiq almashgandan so‘ng qaysi bosqichga o‘tish yuvenil gormon (YuG) miqdoriga bog‘liq: u yuqori bo‘lsa, lichinkalik belgilari saqlanadi; kamayganda metamorfoz boshlanib, hasharot g‘umbakka o‘tadi. Tadqiqotchi tajribada lichinkalarda YuG miqdorini kamaytirdi. To‘g‘ri fikr(lar)ni aniqlang:\nI. Ekdisteroid gormoni ta’sirida YuG ishlab chiqarilishi kamayib, hasharot erta g‘umbak bosqichiga o‘tadi.\nII. YuG miqdori yuqori saqlanib turganda metamorfoz boshlanib, hasharot g‘umbak bosqichiga o‘tadi.\nIII. Qobiq almashtirishda YuG miqdori yuqori bo‘lsa, tullashdan keyin lichinkalik belgilar saqlanib qoladi.",
+      "variantlar": [
+        "Faqat III",
+        "Faqat I",
+        "II va III",
+        "I va III"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Urg‘ochi drozofilalarda meyozning profaza I bosqichida gomologik xromosomalar o‘rtasida krossingover sun’iy ravishda to‘sib qo‘yildi. Hosil bo‘lgan gameta normal gameta bilan urug‘lantirilganda, organizmda qanday o‘zgarish yuz beradi?",
+      "variantlar": [
+        "Ikkinchi meyoz bo‘linishi amalga oshmagani sababli zigotada faqat ona genlari saqlanib qoladi.",
+        "Genetik rekombinatsiya kamayishi natijasida avlodlarda yangi genlar kombinatsiyasining xilma-xilligi pasayadi.",
+        "DNK replikatsiyasi buzilishi sababli gametalarda xromosomalar soni ikki barobar ortadi.",
+        "Krossingover to‘silishi natijasida sentromera faoliyati buzilib, barcha xromosomalar yo‘qoladi."
       ],
       "javob": 1
+    },
+    {
+      "savol": "Ko‘k kitning (uzunligi 25–30 m, teri osti yog‘ qavati 15–30 sm) yashash muhitiga moslanish xususiyati va uning asosiy vazifasini ko‘rsatuvchi to‘g‘ri ma’lumot(lar)ni aniqlang:\nI. Muskullarida mioglobin ko‘pligi suv ostida uzoq vaqt kislorod zaxirasidan samarali foydalanishiga imkon beradi.\nII. Orqa oyoqlarning reduksiyalanishi kitning suvda suzish samaradorligining kamayishiga xizmat qiladi.\nIII. Qalin yog‘ qatlami issiqlik yo‘qotilishini kamaytirib, sovuq sharoitlarda yashashga imkon beradi.",
+      "variantlar": [
+        "II va III",
+        "I va III",
+        "I va II",
+        "Faqat II"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Fotosintezning yorug‘lik bosqichida qaysi modda fotolizga uchrashi natijasida erkin kislorod (O₂) ajralib chiqadi?",
+      "variantlar": [
+        "Karbonat angidrid",
+        "Suv",
+        "Glyukoza",
+        "ATF"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Odamda qaysi qon guruhi egalarining eritrotsitlari membranasida A hamda B agglyutinogenlari mavjud bo‘lib, plazmasida agglyutininlar bo‘lmaydi?",
+      "variantlar": [
+        "I (0)",
+        "II (A)",
+        "III (B)",
+        "IV (AB)"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Hujayrada oqsil sintezi (translyatsiya) jarayoni bevosita qaysi organoidda amalga oshadi?",
+      "variantlar": [
+        "Golji apparati",
+        "Lizosoma",
+        "Ribosoma",
+        "Sentriola"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "O‘simliklarda suv va mineral tuzlarni ildizdan yer ustki qismlarga (barglarga) ko‘taruvchi o‘tkazuvchi to‘qima qaysi?",
+      "variantlar": [
+        "Floema (lub)",
+        "Ksilema (yog‘ochlik)",
+        "Mexanik to‘qima",
+        "Qoplovchi to‘qima"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Odam buyragining asosiy tuzilish va funksional birligi nima deb ataladi?",
+      "variantlar": [
+        "Alveola",
+        "Neyron",
+        "Nefron",
+        "Osteon"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Mendelning birinchi qonuni (bir xillilik qonuni) qanday organizmlarni chatishtirganda namoyon bo‘ladi?",
+      "variantlar": [
+        "Ikkita geterozigota organizmni",
+        "Bir-biridan bir juft belgisi bilan farq qiluvchi gomozigota organizmlarni",
+        "Gomozigota retsessiv organizmlarni",
+        "Poliploid organizmlarni"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Oqsil sintezida qatnashgan sistein aminokislotasining kodoni UGU ekanligi ma’lum. Gen (DNKning kodlovchi zanjiri) → matritsa → i-RNK → t-RNK ketma-ketligiga mos keluvchi tripletlarni aniqlang.",
+      "variantlar": [
+        "ACA – UGU – UGU – ACA",
+        "ACA – TGT – UGU – ACA",
+        "TGT – ACA – ACA – UGU",
+        "TGT – ACA – UGU – ACA"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Yozning issiq kunida asalari uyasi qizib ketdi. Ishchi asalarilar uya kirishida qanotlarini tez-tez qoqib, ichkaridagi havoning aylanishini kuchaytirdi. Natijada uya harorati pasaydi. Asalarilarda kuzatilgan ushbu moslanish qaysi turga kiradi?",
+      "variantlar": [
+        "Etologik",
+        "Morfologik",
+        "Ekologik",
+        "Fiziologik"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Hayvon hujayrasi gipotonik eritmada qisqa vaqt saqlangandan so‘ng, sitoplazmaga nisbatan gipertonik bo‘lgan eritmaga ko‘chirildi (gipertonik muhitda hujayrada Na⁺, K⁺ va Cl⁻ ionlarining kirishi bilan kechuvchi kompensatsion javob kuzatiladi). Hujayra ko‘chirilgandan keyin uning hajmi hamda ionlar harakatida kuzatilishi kutiladigan o‘zgarishlar ketma-ketligi to‘g‘ri berilgan javobni aniqlang.",
+      "variantlar": [
+        "Suv hujayradan chiqib, hujayra kichraygandan so‘ng Na⁺, K⁺ va Cl⁻ ionlari hujayraga kiradi, suv qayta kirib, hujayra hajmi me’yorlashadi.",
+        "Suv hujayraga kirishda davom etadi, hujayra yanada shishadi va membrananing yorilishi natijasida lizis sodir bo‘ladi.",
+        "Gipotonik va gipertonik eritmalarning ta’siri bir-birini neytrallaydi, shuning uchun hujayra hajmi va ionlar harakatida sezilarli o‘zgarish kuzatilmaydi.",
+        "Hujayra shishgan holatini saqlaydi; K⁺, Cl⁻ va taurinning hujayradan chiqishi davom etadi, suv esa hujayraga kiradi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Laboratoriya mashg‘ulotida o‘quvchi ikkita bo‘g‘imoyoqli hayvon namunasini kuzatdi.\nBirinchi namuna: tana boshko‘krak va qorin qismlaridan iborat, boshko‘krak va qorin bo‘g‘imlari o‘zaro qo‘shilib ketgan, to‘rt juft yurish oyog‘i bor.\nIkkinchi namuna: tana bosh, ko‘krak va qorin qismlaridan iborat, uch juft yurish oyog‘i hamda bir juft mo‘ylovi bor.\nUshbu belgilar asosida namunalar qaysi hayvonlarga tegishli bo‘lishi mumkinligi to‘g‘ri berilgan javobni aniqlang.",
+      "variantlar": [
+        "Birinchi namuna – maxaon kapalagi, ikkinchi namuna – sariq falanga",
+        "Birinchi namuna – butli o‘rgimchak, ikkinchi namuna – cho‘l chigirtka",
+        "Birinchi namuna – sariq falanga, ikkinchi namuna – moviy ninachi",
+        "Birinchi namuna – butli o‘rgimchak, ikkinchi namuna – daryo qisqichbaqasi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Leykodistrofiya autosoma-retsessiv holda nasldan naslga o‘tadi. Ushbu belgi bo‘yicha geterozigotali ota-onadan qanday farzandlar tug‘ilishi mumkin?",
+      "variantlar": [
+        "Faqat gomozigotali sog‘lom va kasal farzandlar tug‘iladi.",
+        "Faqat sog‘lom, lekin kasallik genini tashuvchi farzandlar tug‘iladi.",
+        "Barcha farzandlar kasallik genini tashuvchi bo‘lib tug‘iladi.",
+        "Sog‘lom, kasallik genini tashuvchi va kasal farzandlar tug‘iladi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Muskullarda kislorodni zaxiralash funksiyasini bajaradigan oqsilni aniqlang.",
+      "variantlar": [
+        "Gemoglobin",
+        "Fibrinogen",
+        "Kollagen",
+        "Mioglobin"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Grafikda bir hududda yashovchi C va D turlari populyatsiyalari sonining vaqt davomida o‘zgarishi ko‘rsatilgan: D turi soni ortgandan keyin C turi soni ortadi, so‘ngra D kamayib, ortidan C ham kamayadi va bu jarayon davriy takrorlanadi. Turlar o‘rtasidagi ekologik munosabat to‘g‘ri izohlangan javobni aniqlang.",
+      "variantlar": [
+        "Turlararo raqobat, chunki bir tur sonining ortishi ikkinchi tur sonining kamayishi bilan kechgan.",
+        "Amensalizm, chunki bir tur sonining o‘zgarishi ikkinchi turga bir tomonlama salbiy ta’sir ko‘rsatadi.",
+        "Yirtqich-o‘lja, chunki har ikki tur populyatsiyasining soni vaqt o‘tishi bilan navbatma-navbat davriy o‘zgargan.",
+        "Mutualizm, chunki turlar sonidagi o‘zgarishlar bir-biriga bog‘liq holda bir yo‘nalishda kechgan."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Past konsentratsiyali tuz saqlovchi suv bilan ekinlarni muntazam sug‘orish tuproqda tuz konsentratsiyasining ortishiga olib keladi. Tuproqdagi tuz konsentratsiyasining ortishi ekinning nobud bo‘lishiga sabab bo‘lishini to‘g‘ri izohlagan fikrni aniqlang.",
+      "variantlar": [
+        "Tuproq eritmasining osmotik bosimi ortib, suv ildiz hujayralariga ko‘proq kiradi, natijada hujayralarning turgor bosimi ortadi.",
+        "Tuproq eritmasining suv potensiali kamayib, suv osmos orqali ildiz hujayralariga ko‘proq kiradi, natijada hujayralarning turgori ortadi.",
+        "Tuproq eritmasining suv potensiali kamayib, ildiz hujayralarinikidan past bo‘ladi, natijada suv ildiz hujayralariga ko‘proq kiradi.",
+        "Tuproq eritmasining suv potensiali kamayib, ildiz hujayralarining suv potensialidan past bo‘ladi, natijada suv ildiz hujayralaridan tashqariga chiqadi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Azotning davriy aylanishi sxemasida 1-raqam NO₃⁻ dan atmosferaga erkin azot (N₂) ajralishini, 2-raqam o‘simliklar tomonidan nitratlar o‘zlashtirilishini, 4-raqam organik qoldiqlarning ammiakkacha parchalanishini, 5-raqam ammiakning nitrit va nitratlargacha oksidlanishini bildiradi. Qaysi raqamli organizmlar faolligining ortishi natijasida azot atmosferaga chiqib ketadi va tuproq unumdorligi pasayadi?",
+      "variantlar": [
+        "5-raqam; chunki nitrifikatorlar ammiakni nitrit va nitratlargacha oksidlaydi.",
+        "1-raqam; chunki denitrifikatorlar nitratlarni erkin azotgacha qaytaradi.",
+        "4-raqam; chunki ammonifikatorlar organik qoldiqlarni ammiakkacha parchalaydi.",
+        "2-raqam; chunki o‘simliklar nitratni o‘zlashtirib azotli organik birikma hosil qiladi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Uzoq Sharq dengizlarida losossimonlarga mansub Oncorhynchus keta, Oncorhynchus gorbuscha va Oncorhynchus nerka baliqlari uchraydi. Ushbu ilmiy nomlardagi birinchi va ikkinchi so‘z mos ravishda qaysi sistematik birliklarni bildiradi?",
+      "variantlar": [
+        "oila va turkum",
+        "urug‘ va tur",
+        "turkum va tur",
+        "tur va urug‘"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Sog‘lom yigit va albinos qiz turmush qurganda sog‘lom fenotipga ega bolalar 1/2 qismni tashkil etdi. Ma’lumot asosida kasallikning irsiylanishiga oid to‘g‘ri fikrlarni aniqlang:\n1) kasallik qizlar va o‘g‘illarda teng miqdorda uchraydi;\n2) kasallikning irsiylanishi faqat onaga bog‘liq;\n3) belgi autosomaga birikkan holda irsiylanadi;\n4) kasallikni dominant gen yuzaga chiqaradi.",
+      "variantlar": [
+        "1, 2",
+        "1, 4",
+        "1, 3",
+        "2, 4"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Tuz konsentratsiyasi yuqori bo‘lgan tuproqqa mezofit o‘simlik ko‘chati ekildi. Sug‘orilgandan so‘ng o‘simlik so‘lib qoldi. Berilgan suv potensiali darajalari -1 atm, -5 atm, -8 atm ga tengligi ma’lum bo‘lsa, nima sababdan bu jarayon yuzaga kelganini aniqlang.",
+      "variantlar": [
+        "Tuproqdagi suv potensiali -1 atm ga teng, bu ildiz orqali suvning so‘rilishiga sabab bo‘ladi",
+        "Barglardagi suv potensiali -8 atm ga teng, bu hujayradagi suvning tuproq eritmasiga chiqarilishiga sabab bo‘ladi",
+        "Ildiz hujayralari suv potensiali -5 atm ga teng, bu esa o‘simlik hujayralarida turgor bosimining ortishiga sabab bo‘ladi",
+        "Tuproqdagi suv potensiali -8 atm ga teng, bu o‘simlik hujayralaridan suvni tortib olishiga sabab bo‘ladi"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Geologik davriy aylanishning biologik davriy aylanishdan farq qiluvchi jihatlarini aniqlang:\n1) kimyoviy jarayonlarda funksional guruhlar asosiy rol o‘ynaydi;\n2) vulqonlar moddalarning almashinuvida rol o‘ynaydi;\n3) kimyoviy jarayonlar va tabiiy kuchlar asosiy rol o‘ynaydi;\n4) moddalar va energiyaning harakati qisqa vaqt ichida sodir bo‘ladi.",
+      "variantlar": [
+        "2, 4",
+        "3, 4",
+        "1, 4",
+        "2, 3"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Qishda havo harorati pasayib, suv havzalarida mavsumiy muz qoplamlarining paydo bo‘lishiga olib keladi. Bu jarayonning suv havzalarida yashovchi baliqlarga ijobiy ta’siri berilgan javobni aniqlang.",
+      "variantlar": [
+        "Suv zichligining ortishi issiqlikning kengroq tarqalishiga yordam beradi",
+        "Muz qatlami suvning tub qismida issiqlik saqlanishini ta’minlaydi",
+        "Muz qoplamasi atmosfera kislorodining eruvchanligini oshiradi",
+        "Oksidlanish jarayonlarining tezlashuvi metabolizmni tezlashtiradi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Askaridaning qoramol tasmasimon chuvalchangidan farq qiluvchi xususiyatlari berilgan javobni aniqlang:\na) ayrim jinsli; b) nafas olishi anaerob; d) o‘rta ichak mavjud; e) so‘rg‘ichlarga ega.",
+      "variantlar": [
+        "a, d",
+        "b, d",
+        "a, e",
+        "b, e"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tajriba hujayra devori olib tashlangan loviya o‘simligining loviyasimon (og‘izcha) hujayra protoplastlari ishtirokida o‘tkazildi. Ular dastlab 30 daqiqa davomida qizil yorug‘lik (pH o‘zgarmagan), so‘ngra 30 daqiqa davomida ko‘k yorug‘lik (muhit pH qiymati kislotali tomonga pasaygan) ta’sirida bo‘ldi. Berilgan fikrlarning qaysi biri to‘g‘ri ekanligini aniqlang:\nI. Qizil yorug‘lik H⁺ protonlari oqimiga ta’sir qilmagani uchun pH barqaror qoladi.\nII. Ko‘k yorug‘likda protoplastdagi H⁺ ionlari tashqariga chiqadi, pH pasayadi.\nIII. Muhitdagi vodorod ionlari protoplastga o‘tishi natijasida muhit kislotaliligi kamayadi.",
+      "variantlar": [
+        "Faqat II fikr to‘g‘ri",
+        "I va II fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri",
+        "I va III fikr to‘g‘ri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Tuproqda qaysi element yetishmasa, o‘simlikning O₂ yutish tezligi pasayib, nafas fermentlari faoliyati buziladi?",
+      "variantlar": [
+        "kalsiy",
+        "magniy",
+        "kaliy",
+        "fosfor"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bez nomi va ularning giperfunksiyasida yuzaga keladigan holatlar to‘g‘ri muvofiqlashtirilgan javobni aniqlang:\n1) qalqonsimon; 2) ayrisimon;\na) qonda kalsiy ortib, suyaklar yumshashi;\nb) qondagi leykotsitlar miqdorining ortib borishi;\nd) nerv qo‘zg‘aluvchanligi ortib, ozib ketishi;\ne) bez yiriklashib, bo‘yinda shish hosil bo‘lishi.",
+      "variantlar": [
+        "1 – a, 2 – d",
+        "1 – e, 2 – a",
+        "1 – d, 2 – b",
+        "1 – e, 2 – b"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Bosh miya qismlari — o‘rta miya (1) va miya ko‘prigi (2) ning asosiy funksiyalari bilan to‘g‘ri moslashtirilgan javob variantini tanlang:\na) eshitish reflekslarini boshqaradi;\nb) ongli faoliyat va xotirani boshqaradi;\nd) ko‘z soqqasi harakatlanishida ishtirok etadi;\ne) gormonal tizimni boshqaradi.",
+      "variantlar": [
+        "1 – a, 2 – d",
+        "1 – b, 2 – d",
+        "1 – e, 2 – b",
+        "1 – d, 2 – b"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Kapillyar qon tomirining venoz qismida (Y hududda) qonning gidrostatik bosimi (15–25 mm Hg) qon plazmasining osmotik bosimidan (25 mm Hg) past bo‘ladi. Y hududda sodir bo‘ladigan jarayonga doir to‘g‘ri fikrni aniqlang:\nI. Suyuqlik kapillyarlarga qayta so‘riladi\nII. CO₂ va metabolik chiqindi moddalar kapillyarga o‘tadi\nIII. Suyuqlik va kislorod kapillyardan to‘qimaga chiqariladi",
+      "variantlar": [
+        "I va II fikr to‘g‘ri",
+        "Faqat III fikr to‘g‘ri",
+        "Faqat I fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Uglevodlarning boshqa biomolekulalardan farq qiluvchi xususiyatlarini aniqlang.",
+      "variantlar": [
+        "moddalar almashinuvi jarayonini to'g'ridan-to'g'ri boshqaradi.",
+        "energiya zaxirasi sifatida kraxmal va kletchatka shaklida saqlanadi",
+        "hayvon hujayrasi uchun asosiy plastik material hisoblanadi",
+        "glikokaliks hosil qilib, hujayralararo signal va retseptorlikni ta'minlaydi"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Mog'or zamburug'ining ko'payishiga oid quyidagi fikrlardan qaysilari jinsiy (a), qaysilari jinssiz (b) usulga xos?\n1) tinim davridan keyin zigota gaploid spora hosil qiladi\n2) sporangiy yorilib, sporalarni tashqariga sochadi\n3) yangi mitseliylardan mevatana rivojlanadi\n4) qulay sharoitda vegetativ tanadan meva tana o'sib chiqadi\n5) gifalarning uchlari qo'shilib, yadrolar birikadi",
+      "variantlar": [
+        "a – 1, 3; b – 2, 5",
+        "a – 1, 4; b – 3, 5",
+        "a – 1, 5; b – 2, 4",
+        "a – 2, 3; b – 4, 5"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Yosh olim tajriba o'tkazish maqsadida yangi tug'ilgan sichqonlarga har kuni teng miqdorda oziq-ovqat berdi. Har kuni sichqonlarga somatotrop gormoni qo'shilgan fiziologik eritma in'yeksiya qilindi. Tajriba 240 kun davom etdi va shu davr mobaynida sichqonlarning vazni har kuni o'lchandi (grafikda 0-kundan 170-kungacha vazn 15 g dan ~44 g gacha oshib, keyin barqarorlashgan). Grafikdagi ma'lumotlarni tahlil qiling va somatotrop gormonining sichqonlar o'sishiga ta'sirini izohlang.",
+      "variantlar": [
+        "Erksiz o'zgaruvchi – sichqonlar vazni; sichqonlarning vazni muttasil ortib borgan",
+        "Erkli o'zgaruvchi – somatotrop gormoni, gormon vazn miqdoriga ta'sir ko'rsatmaydi",
+        "Nazorat o'zgaruvchi – oziq-ovqat miqdori; sichqonlarning vazni doimiy ortib borgan",
+        "Erkli o'zgaruvchi – oziq-ovqat miqdori; sichqonlarning vazni 50 kundan keyin tez ortgan"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Quyidagi hayvonlardan qaysilarida markaziy nerv tizimi umurtqa suyaklari bilan to'liq himoyalangan?\na) kit  b) akula  d) lansetnik  e) sichqon  f) kolyushka",
+      "variantlar": [
+        "a, b",
+        "d, f",
+        "b, f",
+        "a, e"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Kichik turna (Anthropoides virgo) o'z uyalarini botqoqliklar, ko'l va daryo bo'ylarida quradi. O'simlik ildizlari, kemiruvchilar, reptiliyalar bilan oziqlanadi. Yoz oylari oxirida donli ekinlarga zarar yetkazishi qayd etilgan. Buning sababini tushuntiruvchi to'g'ri javoblarni tanlang.\na) yoz oxirida hasharotlar, mayda sudralib yuruvchilar kamayadi\nb) ko'chishga tayyorgarlikda yuqori energiya talab qilinadi\nd) oson hazm bo'lgani uchun jo'jalarini don bilan oziqlantiradi\ne) donli ekinlar maydonida to'planib, donlarni zararlaydi",
+      "variantlar": [
+        "a, d",
+        "b, d",
+        "d, e",
+        "a, b"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "U-simon naycha o'rtasida yarim o'tkazuvchan membrana bo'lib, ikkala tomonda teng hajmda suv (H2O) bor. Chap tomonga shakar (C6H12O6) solindi. Rasmda tasvirlangan jarayonni tushuntirib beruvchi javob variantini aniqlang.\nI. kolbani shakar eritmasi solingan tomonida osmos tufayli suv hajmini oshiradi\nII. kolbani shakar eritmasi solingan tomonida suv hajmi ortib, konsentratsiya kamayadi\nIII. shakar molekulalari membrana orqali narigi tomonga o'tishni boshlaydi",
+      "variantlar": [
+        "Faqat III fikr to'g'ri",
+        "Faqat II fikr to'g'ri",
+        "I, II, III fikr to'g'ri",
+        "I, II fikr to'g'ri"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Rasmda muhit omillarining (sho'rlanish darajasi 0–40% ga nisbatan faollik) tirik organizmlarga ta'siri ifodalangan: X keng diapazonli, Y esa yuqori sho'rlanish zonasidagi tor diapazonli egri chiziq. Rasm asosida ma'lumotlar to'g'ri berilgan javob variantini aniqlang:\nI. X evribiont tur bo'lib, forel balig'i misol bo'ladi\nII. X evribiont tur bo'lib, kolyushka balig'i misol bo'ladi\nIII. Y tur stenobiont tur bo'lib, kambala balig'i misol bo'ladi",
+      "variantlar": [
+        "Faqat II fikr to'g'ri",
+        "I va II fikr to'g'ri",
+        "I va III fikr to'g'ri",
+        "II va III fikr to'g'ri"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Evolyutsion progressning 2-yo'nalishiga (idioadaptatsiyaga) mos keluvchi javobni aniqlang:\na) sut emizuvchilarda yo'ldoshning rivojlanishi\nb) suv qushlarida dumg'aza bezlarining paydo bo'lishi\nd) qushlarda ko'krak toj suyagining hosil bo'lishi\ne) ko'rshapalaklarda exolokatsiyadan foydalanish qobiliyati\nf) qalqondorlarda jag'ning paydo bo'lishi",
+      "variantlar": [
+        "b, e",
+        "b, d",
+        "a, e",
+        "b, f"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Kislotali yomg'irlar ta'sirida organizmlar zarar ko'rayotgani taxmin qilingan ko'lda suv pH darajasi va baliqlar ko'rsatkichlari o'rganildi (kislota yomg'iri pH ≈ 5,5):\npH 7,5: uzunligi 30 sm, og'irligi 454 g | pH 7,0: 28 sm, 450 g | pH 6,5: 29 sm, 453 g | pH 6,0: 25 sm, 401 g | pH 5,5: 20 sm, 288 g | pH 5,0: 17 sm, 127 g | pH 4,5: baliqlar o'limi.\nJadvaldagi ma'lumotlarga asoslanib, ko'l suvidagi kislotalik darajasi (pH) kamaygani sari baliqlarning og'irligi kamayib, o'limiga sabab bo'lganini tasdiqlaydigan yoki inkor etadigan to'g'ri javob variantini tanlang.",
+      "variantlar": [
+        "Yo'q, baliqlar o'limiga boshqa omillar ham sabab bo'lishi mumkin, chunki pH 6,5 da baliqlarning og'irligi neytral muhitdagidan ko'ra yuqori bo'lgan.",
+        "To'g'ri, kislotali yomg'irlar ta'sirida ko'l suvidagi muhit pH ortishi baliqlar og'irligining kamayishiga va o'limiga sabab bo'lgan.",
+        "Yo'q, baliqlar o'limi suvdagi yirtqich baliqlar sonining ko'payishi bilan bog'liq, chunki pH 5,5 da ham suvda baliqlar mavjud bo'lgan.",
+        "To'g'ri, ko'l suvidagi kislotalik oshgani sari baliqlarning og'irligi kamayishi va o'limiga olib kelgan"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bir arealda yashovchi P va R turlari populyatsiya sonining birga yashay boshlagan vaqtdan keyingi o'zgarishi grafikda ko'rsatilgan (P turi soni ortib, R turi soni kamayib borgan). R populyatsiyasi sonining kamayishini tushuntiruvchi to'g'ri fikrni aniqlang:\nI. R turning kamayishi abiotik omillar bilan bog'liq.\nII. P tur R turning yashash sharoitini cheklagan.\nIII. R va P tur o'rtasida oziq uchun raqobat mavjud.",
+      "variantlar": [
+        "Faqat II fikr to'g'ri",
+        "I va II fikr to'g'ri",
+        "I va III fikr to'g'ri",
+        "Faqat III fikr to'g'ri"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Hazm qilish tizimining belgilangan qismiga (ingichka ichakka) tegishli xususiyatlarni aniqlang:\n1) minerallarning qonga so'rilishi\n2) ozuqaning hazm shirasi bilan aralashuvi\n3) hazm bo'lmagan moddalarning chiqarilishi\n4) hazm qilish fermentlarini ajralishi",
+      "variantlar": [
+        "2, 4",
+        "2, 3",
+        "1, 2",
+        "1, 4"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Oyoq muskullari o'rtacha tezlikda yugurganda 1 daqiqada 24 kJ energiya sarflaydi. Agar odam kislorod mushaklarga yetarli sharoitda 25 daqiqa yugurgan bo'lsa, jarayon uchun sarflangan moddalarni aniqlang.\na) 0,4 mol glyukoza\nb) 3 mol kislorod\nd) 15 mol ATF\ne) 90 gramm uglevod",
+      "variantlar": [
+        "a, b",
+        "b, d",
+        "a, d",
+        "d, e"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "O'simliklarning rivojlanishi uchun yetarli sharoit paydo bo'lgan orollarning biriga faqat o'z-o'zidan changlanadigan, noma'lum o'simlikning urug'i kelib tushdi. Geterozigotali 3 ta o'simlik o'z-o'zidan ko'paysa, belgining F3 avlodlarda namoyon bo'lishiga doir to'g'ri ma'lumotni aniqlang:\nI. dominant gomozigotali organizmlar o'rtacha 44 foizni tashkil qiladi\nII. geterozigotali organizmlar 50 foizni tashkil qiladi\nIII. retsessiv genga ega organizmlar o'rtacha 56 foizni tashkil qiladi",
+      "variantlar": [
+        "Faqat III fikr to'g'ri",
+        "I va II fikrlar to'g'ri",
+        "I va III fikrlar to'g'ri",
+        "II va III fikrlar to'g'ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Shajara daraxtida I avlodda kasal ota-onadan II avlodda 3 nafar kasal va 1 nafar sog'lom o'g'il tug'ilgan. II avloddagi kasal qiz (II-1) sog'lom erkakka turmushga chiqib, III avlodda sog'lom (1, 3) va kasal (2-qiz, 4-o'g'il) farzandlar ko'rgan. Sog'lom ota-onadan (II-4 va II-5) III avlodda sog'lom farzandlar (5, 6, 7, 8) tug'ilgan. Agar III avloddagi 2- va 6-sonli shaxslar turmush qursa, ularning farzandlarining sog'lom tug'ilish ehtimolligini hisoblang.",
+      "variantlar": [
+        "sog'lom tug'ilish ehtimolligi 50%",
+        "sog'lom tug'ilish ehtimolligi 12,5%",
+        "sog'lom tug'ilish ehtimolligi 100%",
+        "sog'lom tug'ilish ehtimolligi 33,3%"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qizil mevali pomidor o'simliklari urug'lari ekilganda unib chiqqan o'simliklarning 510 ta qizil mevali va 140 ta sariq mevali bo'lgan. (Ozodlik darajasi 1: 3.841; 2: 5.991; 3: 7.815; 4: 9.488). Berilgan ma'lumot asosida to'g'ri javobni aniqlang.",
+      "variantlar": [
+        "olingan natija 3:1 nisbatga mos keladi",
+        "qizil pomidorlar X²=3,11 ga teng",
+        "olingan va nazariy kutilgan qizil pomidorlar orasidagi farq 347,5 ga teng",
+        "sariq pomidorlar X²=3,11 ga teng"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Ko'z tuzilmasi rasmida 1 – eng tashqi tiniq qobiq, 2 – uning orqasidagi bo'shliq, 3 – rangdor qism, 4 – yorug'likni sindiruvchi linza, 5 – ichki yorug'lik sezuvchi qavat ko'rsatilgan.\na) gavhar  b) shox parda  d) to'r parda  e) ko'z oldi bo'shlig'i  f) kamalak parda\nRaqamlarga muvofiq ko'z tuzilmalari ketma-ketligi to'g'ri keltirilgan javob variantini aniqlang.",
+      "variantlar": [
+        "b – e – f – a – d",
+        "b – d – f – a – e",
+        "d – b – a – e – f",
+        "b – f – d – a – e"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Turkiston ismalog'iga tegishli ma'lumotlarni aniqlang:\n1) bir uyli, ayrim jinsli o'simlik\n2) oddiy gulqo'rg'onga ega\n3) sho'radoshlar oilasi vakili\n4) mevasi yong'oqcha\n5) sho'ra turkumiga kiradi",
+      "variantlar": [
+        "2, 5",
+        "2, 3",
+        "1, 4",
+        "4, 5"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yuksak o'simlik organining raqamlar bilan ko'rsatilgan anatomik tuzilishlari (1 – ksilema naylari, 2 – yo'ldosh hujayralar, 3 – floema elaksimon naylari, 4 – tashqi qoplovchi qavat) vazifasi noto'g'ri ko'rsatilgan javob variantini aniqlang.",
+      "variantlar": [
+        "2- qism elaksimon naylarni oziq moddalar bilan ta'minlaydi",
+        "3- qism organik moddalarni o'simlikni barcha organlariga yetkazadi",
+        "1- qism ildiz orqali suv va mineral moddalarni barglarga yetkazadi",
+        "4- qism tez bo'linadigan hujayralardan tuzilgan bo'lib, himoya vazifasini bajaradi"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Kambala haqidagi bildirilgan fikrlarning qaysi biri to'g'ri?",
+      "variantlar": [
+        "gidrobiont poykiloterm organizm",
+        "edafabiont organizm",
+        "gidrobiont nekton organizm",
+        "fitobiomassani hosil qiladi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Gekkon va tritonning embrional rivojlanish davri uchun umumiy belgilarni aniqlang:\n1) o'zak organlarning neyrula bosqichida sodir bo'lishi\n2) endodermadan jabraning rivojlanishi\n3) embrionning tashqi muhitda rivojlanishi\n4) gastrulatsiyada blastulaning botib kirishi\n5) ektodermadan teri qoplami paydo bo'lishi",
+      "variantlar": [
+        "1, 2",
+        "1, 4",
+        "3, 5",
+        "2, 5"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Ovqat hazm qilish jarayonini tezlashtiruvchi nerv qaysi nerv tizimi bo'limlariga tegishli hisoblanadi?\nI. Avtonom nerv tizimi\nII. Periferik nerv tizimi\nIII. Simpatik nerv tizimi",
+      "variantlar": [
+        "Faqat III nerv tizimi",
+        "I, II, III nerv tizimi",
+        "I va II nerv tizimi",
+        "I va III nerv tizimi"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Rasmda fotoperiodizm hodisasining o'simliklarga ko'rsatadigan ta'siri ifodalangan (X – uzun kun, Y – qisqa kun). X va Y bilan belgilangan kun uzunligida o'simliklarda sodir bo'ladigan o'zgarishlar to'g'ri muvofiqlashtirilgan javob variantini aniqlang:\na) piyoz mevalari yaxshi rivojlanadi\nb) sabzi generativ organlari yaxshi rivojlanadi\nc) rediska yaxshi o'sadi, lekin gullamaydi\nd) kartoshka yaxshi o'sadi va gullaydi",
+      "variantlar": [
+        "X – c; Y – d;",
+        "X – a; Y – d;",
+        "X – b; Y – d;",
+        "X – b; Y – c"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bir xil turdagi uchta o'simlikda turli xil yorug'lik intensivligida CO2 ning yutilishi bo'yicha o'lchov ishlari olib borildi (1-o'simlik uchun 1x, 2-o'simlik uchun 2x, 3-o'simlik uchun 3x yorug'lik; 20°C dan 30°C gacha haroratda egri chiziqlar gorizontal holatda, lekin yorug'lik intensivligiga qarab farqlanadi). 20°C dan 30°C gacha bo'lgan harorat oralig'idagi ta'sir ko'rsatuvchi omilni aniqlang:\nI. Harorat cheklovchi omil\nII. Yorug'lik intensivligi cheklovchi omil\nIII. CO2 cheklovchi omil",
+      "variantlar": [
+        "I va II fikr to'g'ri",
+        "Faqat III fikr to'g'ri",
+        "II va III fikr to'g'ri",
+        "Faqat I fikr to'g'ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Jadvalda ichki sekretsiya bezlari faoliyati pasayganda yuzaga keladigan kasalliklar ko'rsatilgan: I – kreatinizm (1-gormon), II – miksidema (2-gormon). Raqamlar o'rniga mos keluvchi bez va gormon nomlarini aniqlang.",
+      "variantlar": [
+        "I – qalqonoldi, 1 – paratgormon; II – qalqonoldi, 2 – paratgormon",
+        "I – qalqonsimon, 1 – tiroksin; II – qalqonsimon, 2 – tiroksin",
+        "I – qalqonsimon, 1 – tiroksin; II – qalqonoldi, 2 – paratgormon",
+        "I – qalqonoldi, 1 – tiroksin; II – qalqonsimon, 2 – paratgormon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "DNK zanjirining ma'lum fragmentidagi nukleotidlar ketma-ketligi quyidagicha: 3'–C T G G C T T A G C C G–5'. Shu ma'lumot asosida berilgan fikrlarni To'g'ri (T) yoki Noto'g'ri (N) ekanligini aniqlang:\n1) i-RNK molekulalari: 5'–GAC CGA AUC GGC–3'\n2) t-RNK antikodonlari: 3'–CUG GCU UAG CCG–5'\n3) Kodlovchi zanjir molekulalari: 3'–GACCGAATCGGC–5'",
+      "variantlar": [
+        "NTT",
+        "TTT",
+        "NTN",
+        "TTN"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Polidaktiliya va katarakta kasalliklari bir-biri bilan birikkan holda irsiylanadi. Kasallik belgisiga ega ayol va erkak nikohidan qanday farzandlar tug'ilishi ehtimolligini aniqlang (ularning onasi har ikki belgi bo'yicha sog'lom bo'lgan):\n1) kasallik genini tashuvchi farzandlar 50 %\n2) sog'lom farzand tug'ilishi 1/4 qism\n3) 25 foiz farzandlar kasallik genini avlodga o'tkazadi\n4) gomozigotali kasal farzandlar 1/4 qism",
+      "variantlar": [
+        "2, 4",
+        "2, 3",
+        "1, 3",
+        "1, 4"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Rasmda o'simlik hujayrasining ayrim tuzilmalari 1–3 raqamlar bilan ko'rsatilgan (1 – sitoplazma, 2 – xloroplast, 3 – vakuola). Quyidagi ma'lumotlarni tahlil qilib, to'g'ri fikr(lar)ni aniqlang:\nI. 2-raqamli organoidda hosil bo'lgan kislorod 1-raqamli muhit orqali hujayra tashqarisiga diffuziyalanadi.\nII. Gipotonik muhitda suv osmos orqali 3-raqamli tuzilmaga kirib, uning hajmini kattalashtiradi.\nIII. 2-raqamli organoidda hosil bo'lgan ortiqcha glyukoza to'g'ridan-to'g'ri 3-raqamli tuzilmaga o'tib, u yerda kraxmal donachalari shaklida saqlanadi.",
+      "variantlar": [
+        "II va III fikr to'g'ri",
+        "Faqat I fikr to'g'ri",
+        "Faqat III fikr to'g'ri",
+        "I va II fikr to'g'ri"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Ildizdan poya va barglarga suv hamda mineral ionlarni o'tkazishda ishtirok etuvchi tuzilmani aniqlang.",
+      "variantlar": [
+        "Yo'ldosh hujayralar",
+        "Traxeid",
+        "Elaksimon hujayralar",
+        "Floema"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Bir xil navdagi bug'doy turli tuproq sharoitlarida bo'yi va hosildorligi bilan farq qildi. Bu qaysi xususiyatni ifodalaydi?",
+      "variantlar": [
+        "irsiy o'zgaruvchanlik",
+        "modifikatsion o'zgaruvchanlik",
+        "tabiiy tanlanish",
+        "mutatsion o'zgaruvchanlik"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Kanareykalarda yashil pat rangi (B) jigarrang pat rangi (b) ustidan dominant bo'lib, pat rangi Z xromosomaga birikkan holda irsiylanadi. Kokilli bo'lishi (C) kokilsiz bo'lishi (c) ustidan dominant bo'lib, autosomaga birikkan holda irsiylanadi. Yashil patli, kokilli erkak kanareyka yashil patli, kokilli urg'ochi kanareyka bilan chatishtirilganda, avlodda jigarrang patli urg'ochilar va kokilsiz jo'jalar ham hosil bo'ldi.\nBirinchi tadqiqotchi jigarrang urg'ochilarning hosil bo'lishi erkak kanareykaning Zb allelini tashishini ko'rsatishini aytdi.\nIkkinchi tadqiqotchi kokilsiz jo'jalarning hosil bo'lishi ikkala ota-onada ham c alleli mavjudligini ko'rsatishini aytdi.\nTadqiqotchilar xulosalari va ularning biologik asoslari to'g'ri izohlangan javobni aniqlang.",
+      "variantlar": [
+        "Xulosalar to'g'ri emas: jigarrang rang ham, kokilsizlik ham faqat urg'ochi kanareykaning retsessiv allellari orqali yuzaga chiqadi.",
+        "Birinchi xulosa to'g'ri: jigarrang urg'ochilar Zb allelini otasidan oladi, kokilsiz jo'jalar uchun c allelining onada bo'lishi yetarli.",
+        "Har ikki xulosa to'g'ri: jigarrang urg'ochilar Zb allelini otasidan oladi, kokilsiz jo'jalarning hosil bo'lishi esa ota-onada c alleli mavjudligini ko'rsatadi.",
+        "Ikkinchi xulosa to'g'ri: kokilsiz jo'jalar har ikki ota-onada c alleli mavjudligini ko'rsatadi, jigarrang urg'ochilar esa Zb allelini onasidan oladi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "O'rmon shillig'i (Cepaea nemoralis) chig'anoq rangi irsiy belgi bo'lib, turda rang polimorfizmi kuzatiladi. Sayroqi qorayaloq qushi o'rmon shillig'ini ovlaydi. Qoramtir tuproqda ovlanganlardan sariq (och yo'lli) 42%, pushti-jigarrang (to'q yo'lli) 11%; och rangli tuproqda esa sariq 9%, pushti-jigarrang 38% bo'lgan. Jadval ma'lumotlari va tabiiy tanlanish qonuniyatiga asoslanib, turli muhitlarda o'rmon shillig'i fenotiplarining saqlanib qolishi va vaqt o'tishi bilan ularning ulushi qanday o'zgarishini to'g'ri ifodalagan javobni aniqlang.",
+      "variantlar": [
+        "Har ikki muhitda sariq rangli o'rmon shilliqlari kamroq ovlangan, chunki chig'anoq rangi yashash muhitiga bog'liq emas.",
+        "Har ikki muhitda to'q yo'lli o'rmon shilliqlari ortadi, chunki to'q rang doimo himoya vazifasini bajaradi.",
+        "Qoramtir tuproqda sariq rangli, och tuproqda to'q yo'lli o'rmon shilliqlari kamroq ovlanadi va ularning ulushi muhitlarda ortadi.",
+        "Qoramtir tuproqda to'q yo'lli, och tuproqda sariq rangli o'rmon shilliqlari kamroq ovlanadi va vaqt o'tishi bilan shu muhitlarda ularning ulushi ortishi mumkin."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Olimlar boyo'g'lilarning tungi ov samaradorligi hamda sichqonlar jun rangining yashab qolishdagi biologik ahamiyatini o'rgandilar. Tajriba och rangli (oqish) tuproqli hududda o'tkazildi. To'lin oyli kechada 16 ta och va 23 ta to'q rangli sichqon; oysiz kechada 11 ta och va 38 ta to'q rangli sichqon tutilgan. Jadval ma'lumotlariga asoslanib, jun rangi bilan uning moslanishdagi biologik ahamiyati o'rtasidagi bog'liqlikni to'g'ri izohlagan fikrni aniqlang.",
+      "variantlar": [
+        "Och rangli jun och tuproqda niqoblanishga yordam berganligi sababli och rangli sichqonlar har ikkala sharoitda ham to'q ranglilarga nisbatan kamroq tutilgan.",
+        "Jun rangi faqat to'lin oyli kechada niqoblanish funksiyasini bajaradi, oysiz kechada esa omon qolishga ta'sir ko'rsatmaydi.",
+        "To'q rangli jun oysiz kechada yorug'likni yutish funksiyasini bajarib, sichqonlarning boyo'g'lidan yashirinish samaradorligini oshirgan.",
+        "Och rangli sichqonlarning tana tuzilishi tunda haroratni saqlashga xizmat qiladi, yashab qolish darajasining yuqoriligi esa ov qilish instinktiga bog'liq."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tog' tizmalari hosil bo'lishi natijasida bir turga mansub kemiruvchilar populyatsiyasi ikki hududga ajralib qolgan. Uzoq vaqt davomida bir guruhida yung rangi och kulrang, ikkinchisida to'q jigarrang kemiruvchilar shakllangan. Keyinchalik ular o'zaro chatishtirilganda nasl bermagan.\nUshbu vaziyatning evolyutsion jarayonlarni tushuntirishdagi ilmiy ahamiyatini to'g'ri izohlagan fikr(lar)ni aniqlang:\nI. Tog' tizmasi genlar almashinuvini cheklab, allopatrik turlanish uchun sharoit yaratgan.\nII. Yung rangidagi farqlar modifikatsion o'zgaruvchanlik natijasi ekanini ko'rsatadi.\nIII. O'zaro chatishtirilganda nasl bermasligi sababi reproduktiv alohidalanish shakllangan.",
+      "variantlar": [
+        "Faqat II fikr to'g'ri",
+        "I va III fikr to'g'ri",
+        "I, II va III fikr to'g'ri",
+        "I va II fikr to'g'ri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Bir xil genotipli qora junli it juftlarini chatishtirish natijasida 18 ta qora, 6 ta jigarrang va 8 ta sariq kuchuk olindi. Jun rangining irsiylanishi ikki juft noallel gen tomonidan boshqariladi. O'rganilayotgan belgining irsiylanish qonuniyatiga doir to'g'ri fikr(lar)ni aniqlang:\nI. Qora rang yuzaga chiqishi uchun har ikki genning dominant alleli zarur.\nII. Bir genning retsessiv gomozigotali holati ikkinchi gen ta'sirini ingibirlaydi.\nIII. Sariq rang faqat ikki juft retsessiv gen gomozigotali bo'lganda yuzaga chiqadi.",
+      "variantlar": [
+        "I va II fikr to'g'ri",
+        "I va III fikr to'g'ri",
+        "II va III fikr to'g'ri",
+        "Faqat III fikr to'g'ri"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Odam yuragining ko'ndalang kesmasida 1-raqam bilan o'pka arteriyasi, 2-raqam bilan o'pka venasi ko'rsatilgan. 1 va 2 raqamlari bilan ko'rsatilgan qon tomirlarida qonning harakat yo'nalishi va tarkibi to'g'ri taqqoslangan javobni aniqlang.",
+      "variantlar": [
+        "1 – CO2 ga boy qon yurakdan uzoqlashadi; 2 – O2 ga boy qon yurakdan uzoqlashadi.",
+        "1 – CO2 ga boy qon yurakka tomon oqadi; 2 – O2 ga boy qon yurakka tomon oqadi.",
+        "1 – CO2 ga boy qon yurakdan uzoqlashadi; 2 – O2 ga boy qon yurakka tomon oqadi.",
+        "1 – CO2 ga boy qon yurakdan uzoqlashadi; 2 – CO2 ga boy qon yurakka tomon oqadi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Meyoz ekvatsion bosqichlari n/c nisbati va mos keladigan o'simlik meyoz fazalarini to'g'ri moslashtiring:\n1) n – 10; c – 20;   2) n – 32; c – 32;   3) n – 24; c – 24;\na) makkajo'xori hujayralari metafaza II bosqichi\nb) olcha hujayralari anafaza II bosqichi\nc) makkajo'xori hujayralari profaza I bosqichi\nd) olxo'ri hujayralari telofaza II bosqichi\ne) olcha hujayralari telofaza I bosqichi",
+      "variantlar": [
+        "1 – b, 2 – c, 3 – e",
+        "1 – a, 2 – b, 3 – d",
+        "1 – c, 2 – b, 3 – d",
+        "1 – a, 2 – e, 3 – d"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Bir turga mansub qushlar yilning iliq davrida shimoliy hududlarda uchraydi. Sovuq tushishi bilan ularning aksariyat qismi janubiy hududlarga ko'chadi. Qushlarning tarqalishidagi ushbu o'zgarishni to'g'ri izohlagan javobni aniqlang.",
+      "variantlar": [
+        "Qushlarning janubga ko'chishi muhit omillariga bog'liq bo'lmay, ularning yashash hududini tasodifiy ravishda o'zgartiradi.",
+        "Mavsumiy sharoitning o'zgarishi qushlarning tana tuzilishini o'zgartirib, ularni faqat janubiy hududlarda yashashga moslashtiradi.",
+        "Mavsumiy sharoitning o'zgarishi qushlarning qulay muhitga ko'chishiga sabab bo'ladi va ularning hududlar bo'yicha tarqalishini o'zgartiradi.",
+        "Muhit haroratining pasayishi qushlarning ko'chishi natijasida yuzaga keladi va bu ularning tarqalishini belgilaydi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Bir turga mansub A va B populyatsiyalari yashaydigan hududlarda hudud maydoni, yirtqichlar soni va iqlim sharoiti deyarli bir xil. A populyatsiyasi yashaydigan hududda oziqa resurslari ko'p, B populyatsiyasi yashaydigan hududda esa oziqa resurslari kamayib bormoqda. B populyatsiyasi yashaydigan hududda oziqa resurslarining kamayishi davom etsa, ekosistemada qanday oqibat yuz berishi ehtimoli yuqori?",
+      "variantlar": [
+        "Oziqa resurslarining kamayishi populyatsiya soniga ta'sir qilmaydi, iqlim sharoiti o'zgarmagan.",
+        "Individlar soni kamayib, ular bilan oziqlanuvchi yirtqichlar soniga ham ta'sir ko'rsatishi mumkin.",
+        "B populyatsiyasida individlar soni kamayib, qolgan individlar uchun oziqa resurslari yetarli bo'lib qoladi.",
+        "B populyatsiyasida individlar soni o'zgarmaydi, ammo yirtqichlar A populyatsiya sonini kamayiradi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Uzoq Sharq dengizlarida losossimonlarga mansub Oncorhynchus keta, Oncorhynchus gorbuscha va Oncorhynchus nerka baliqlari uchraydi. Ushbu ilmiy nomlardagi birinchi va ikkinchi so'z mos ravishda qaysi sistematik birliklarni bildiradi?",
+      "variantlar": [
+        "oila va turkum",
+        "urug' va tur",
+        "turkum va tur",
+        "tur va urug'"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Laboratoriyada suvli eritma tayyorlash kerak. Qaysi moddalardan foydalanish maqsadga muvofiq?",
+      "variantlar": [
+        "glikogen, kletchatka",
+        "glyukoza, kletchatka",
+        "laktoza, glyukoza",
+        "laktoza, glikogen"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Jadvalda sog'lom odam buyragining ayrim qismlarida X, Y, Z moddalarning mavjudligi ko'rsatilgan: X (Malpigi chigali +, kapsula +, yig'uvchi naycha +); Y (Malpigi chigali +, kapsula -, yig'uvchi naycha -); Z (Malpigi chigali +, kapsula +, yig'uvchi naycha -). Jadval ma'lumotlariga asoslanib, moddalarning nomi va buyrakdagi harakatini to'g'ri izohlagan javobni aniqlang.",
+      "variantlar": [
+        "Y moddaning kapsulaga o'tmasligi uning tuz ekanligini, Z moddaning filtrlanib, keyin qonga to'liq qayta so'rilishi glyukoza ekanligini ko'rsatadi.",
+        "Y moddaning kapsulaga o'tmasligi uning glyukoza ekanligini, Z moddaning filtrlanib, keyin qonga to'liq qayta so'rilishi oqsil ekanligini ko'rsatadi.",
+        "Y moddaning kapsulaga o'tmasligi uning oqsil ekanligini, Z moddaning filtrlanib, keyin qonga to'liq qayta so'rilishi tuz ekanligini ko'rsatadi.",
+        "Y moddaning kapsulaga o'tmasligi uning oqsil ekanligini, Z moddaning filtrlanib, keyin qonga to'liq qayta so'rilishi glyukoza ekanligini ko'rsatadi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Kartoshka tuganagi poyaning, batat tuganagi esa ildizning shakl o'zgarishidir. Biroq ularning ikkalasi ham oziq modda to'plash vazifasini bajaradi. Ushbu organlarning evolyutsion munosabati to'g'ri izohlangan javobni aniqlang.",
+      "variantlar": [
+        "Kelib chiqishi har xil, bajaradigan vazifasi o'xshash bo'lgani uchun analog organlar.",
+        "Kelib chiqishi har xil, bajaradigan vazifasi o'xshash bo'lgani uchun gomolog organlar.",
+        "Kelib chiqishi bir xil, bajaradigan vazifasi turlicha bo'lgani uchun analog organlar.",
+        "Kelib chiqishi bir xil, bajaradigan vazifasi turlicha bo'lgani uchun gomolog organlar."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Shifoxonada uchraydigan Staphylococcus bakteriyasiga yangi antibiotikning ta'siri o'rganildi. I guruhga antibiotik qo'llanildi (miqdor 24 soatda 0 ga tushdi), II guruh esa antibiotiksiz nazorat guruhi sifatida saqlandi (miqdor ortib bordi). Tajribaning tashkil etilishi va natijasiga doir to'g'ri xulosani aniqlang.",
+      "variantlar": [
+        "Nazorat guruhi bakteriyalarni antibiotikdan himoya qilish uchun tashkil etilgan; grafik ikkala guruhda bakteriyalar miqdori kamayganini ko'rsatadi.",
+        "Nazorat guruhi antibiotik ta'sirini taqqoslash imkonini beradi; grafik antibiotik qo'llangan guruhda bakteriyalar miqdori keskin kamayganini ko'rsatadi.",
+        "Tajriba guruhi bakteriyalarning tabiiy ko'payishini aniqlash uchun ishlatilgan; grafik antibiotiksiz guruhda bakteriyalar kamayganini ko'rsatadi.",
+        "Nazorat va tajriba guruhlari antibiotikning turli dozalarini solishtirish uchun tashkil etilgan; yuqori dozali antibiotik bakteriyalarni tezroq kamaytiradi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Grafikda X (16 kalta g'ovak, 2 uzun g'ovak, 2 yassi suyak) va Y (34 kalta g'ovak, 25 uzun g'ovak suyak) bilan ifodalangan skelet qismlarining funksiyalari to'g'ri ko'rsatilgan javobni aniqlang.",
+      "variantlar": [
+        "X - tanaga tayanch bo'lib, ichki organlarni himoya qiladi; Y - qo'l harakatlarini ta'minlashda qatnashadi.",
+        "X - qo'l harakatlarini ta'minlashda qatnashadi; Y - tanaga tayanch bo'lib, ichki organlarni himoya qiladi.",
+        "X - orqa miyani himoya qilish va tanaga tayanch bo'lishda qatnashadi; Y - qo'l harakatlarini ta'minlaydi.",
+        "X - oyoq harakatlarini ta'minlashda qatnashadi; Y - bosh miyani himoya qilish va tanaga tayanch bo'lishda qatnashadi."
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Rasmda o'simlik barglarining bir qismi yopiq shisha idishda qoladigan ikkita tajriba qurilmasi tasvirlangan. 2-qurilmaga NaOH solingan kichik idish joylashtirilgan. Tajriba sharoitlarini taqqoslab, quyidagi fikr(lar)dan to'g'risini aniqlang:\nI. 1-qurilmada barg atrofidagi CO2 miqdori 2-qurilmaga nisbatan yuqoriroq bo'ladi.\nII. 2-qurilmada barglardan O2 ajralishi 1-qurilmaga nisbatan ko'proq bo'ladi.\nIII. 2-qurilmada CO2 kamayishi tufayli fotosintez tezligi 1-qurilmaga nisbatan pasayadi.",
+      "variantlar": [
+        "I va III fikr to'g'ri",
+        "Faqat II fikr to'g'ri",
+        "I va II fikr to'g'ri",
+        "II va III fikr to'g'ri"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Biotexnologik usulda olingan insektitsid toksinning termitlarga ta'siri o'rganildi (har bir idishga 20 tadan termit). 24 soatdan keyin omon qolgan termitlar soni: 15% — 14 ta; 20% — 12 ta; 25% — 10 ta; 30% — 8 ta; 35% — 6 ta. Jadval ma'lumotlari asosida toksinning termitlarga qarshi amaliy samaradorligiga oid noto'g'ri fikrni aniqlang.",
+      "variantlar": [
+        "30 % li eritma termitlar sonini kamaytirishda 20 % li eritmaga nisbatan samaraliroq bo'lgan.",
+        "35 % li eritmada termitlarning ko'p qismi nobud bo'lgani toksinning amaliy samaradorligini ko'rsatadi.",
+        "15 % li eritmada 6 ta termit nobud bo'lgani toksinning past konsentratsiyada ham ta'sir ko'rsatishini ko'rsatadi.",
+        "35 % li eritmani samarali deb bo'lmaydi, chunki bu konsentratsiyada ham termitlarning bir qismi omon qolgan."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Davlat qo'riqxonasidagi bug'ular soni bir necha yil davomida o'rganib borildi. Bug'ular populyatsiyasi soni muhit sig'imidan oshib ketganidan so'ng, muhit sig'imi nima sababdan sezilarli darajada pasayib, dastlabki darajasiga qaytmaganini to'g'ri izohlagan javobni aniqlang.",
+      "variantlar": [
+        "Muhit sig'imi populyatsiya zichligining o'zgarishiga mos ravishda doimiy pasayib boruvchi dinamik ko'rsatkichdir.",
+        "Bug'ular populyatsiyasi zichligi kamayishi natijasida muhitning o'z-o'zini tiklash xususiyati to'liq to'xtagan.",
+        "Bug'ular sonining muhit sig'imidan keskin ortishi natijasida oziq resurslari qattiq zararlangan.",
+        "Bug'ular va ularning yirtqichlari orasidagi munosabatlar muvozanatlashib, muhit sig'imining sun'iy pasayishiga olib kelgan."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Ekotizmda produsentlarning umumiy biomassasi 6000 kg ni tashkil etadi. Produsentlar biomassasining bir qismini sichqon va qo'ng'iz teng miqdorda iste'mol qiladi. Oziq zanjirida biomassa bir trofik darajadan keyingisiga o'tganda, uning taxminan 10 % i saqlanib qoladi. Agar sichqon va qo'ng'iz qatnashgan oziq zanjirlari (o'simlik–sichqon–ilon–burgut va o'simlik–qo'ng'iz–qush–burgut) hisobiga burgut biomassasining qo'shimcha ortishi 5 kg bo'lsa, produsent biomassasining necha kilogrammi sichqon va qo'ng'iz tomonidan iste'mol qilingan?",
+      "variantlar": [
+        "1000 kg",
+        "2500 kg",
+        "500 kg",
+        "3000 kg"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Quyidagi Eyler-Venn diagrammasida qarag'ay va qirqquloqning ko'payish hamda rivojlanish jarayonlari taqqoslangan. Diagrammaning III qismiga (umumiy qismga) mos keladigan jarayonlar ketma-ketligini aniqlang.",
+      "variantlar": [
+        "Zigota hosil bo'ladi — gametalar shakllanadi — urug'lanish sodir bo'ladi.",
+        "Gametalar qo'shiladi — urug' hosil bo'ladi — murtak urug'dan tashqarida rivojlanadi.",
+        "Gametalar qo'shiladi — zigota hosil bo'ladi — zigotadan murtak rivojlanadi.",
+        "Sporalar qo'shiladi — zigota hosil bo'ladi — undan urug' rivojlanadi."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Laboratoriya mashg'ulotida o'quvchi ikkita bo'g'imoyoqli hayvon namunasini kuzatdi.\nBirinchi namuna: tana boshko'krak va qorin qismlaridan iborat, boshko'krak va qorin bo'g'imlari o'zaro qo'shilib ketgan, to'rt juft yurish oyog'i bor.\nIkkinchi namuna: tana bosh, ko'krak va qorin qismlaridan iborat, uch juft yurish oyog'i hamda bir juft mo'ylovi bor.\nUshbu belgilar asosida namunalar qaysi hayvonlarga tegishli bo'lishi mumkinligi to'g'ri berilgan javobni aniqlang.",
+      "variantlar": [
+        "Birinchi namuna – maxaon kapalagi, ikkinchi namuna – sariq falanga",
+        "Birinchi namuna – butli o'rgimchak, ikkinchi namuna – cho'l chigirtka",
+        "Birinchi namuna – sariq falanga, ikkinchi namuna – moviy ninachi",
+        "Birinchi namuna – butli o'rgimchak, ikkinchi namuna – daryo qisqichbaqasi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Leykodistrofiya autosoma-retsessiv holda nasldan naslga o'tadi. Ushbu belgi bo'yicha geterozigotali ota-onadan qanday farzandlar tug'ilishi mumkin?",
+      "variantlar": [
+        "Faqat gomozigotali sog'lom va kasal farzandlar tug'iladi.",
+        "Faqat sog'lom, lekin kasallik genini tashuvchi farzandlar tug'iladi.",
+        "Barcha farzandlar kasallik genini tashuvchi bo'lib tug'iladi.",
+        "Sog'lom, kasallik genini tashuvchi va kasal farzandlar tug'iladi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Grafikda bir hududda yashovchi C va D turlari populyatsiyalari sonining vaqt davomida o'zgarishi ko'rsatilgan (har ikki tur populyatsiyasining soni navbatma-navbat davriy o'zgarib turadi). Grafik asosida turlar o'rtasidagi ekologik munosabat to'g'ri izohlangan javobni aniqlang.",
+      "variantlar": [
+        "Turlararo raqobat, chunki bir tur sonining ortishi ikkinchi tur sonining kamayishi bilan kechgan.",
+        "Amensalizm, chunki bir tur sonining o'zgarishi ikkinchi turga bir tomonlama salbiy ta'sir ko'rsatadi.",
+        "Yirtqich-o'lja, chunki har ikki tur populyatsiyasining soni vaqt o'tishi bilan navbatma-navbat davriy o'zgargan.",
+        "Mutualizm, chunki turlar sonidagi o'zgarishlar bir-biriga bog'liq holda bir yo'nalishda kechgan."
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Past konsentratsiyali tuz saqlovchi suv bilan ekinlarni muntazam sug'orish tuproqda tuz konsentratsiyasining ortishiga olib keladi. Tuproqdagi tuz konsentratsiyasining ortishi ekinning nobud bo'lishiga sabab bo'lishini to'g'ri izohlagan fikrni aniqlang.",
+      "variantlar": [
+        "Tuproq eritmasining osmotik bosimi ortib, suv ildiz hujayralariga ko'proq kiradi, natijada hujayralarning turgor bosimi ortadi.",
+        "Tuproq eritmasining suv potensiali kamayib, suv osmos orqali ildiz hujayralariga ko'proq kiradi, natijada hujayralarning turgori ortadi.",
+        "Tuproq eritmasining suv potensiali kamayib, ildiz hujayralarinikidan past bo'ladi, natijada suv ildiz hujayralariga ko'proq kiradi.",
+        "Tuproq eritmasining suv potensiali kamayib, ildiz hujayralarining suv potensialidan past bo'ladi, natijada suv ildiz hujayralaridan tashqariga chiqadi."
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Azotning davriy aylanishi sxemasida 1-raqam bilan NO3 ni N2 ga aylantiruvchi, 2-raqam bilan o'simliklar o'zlashtiruvchi, 4-raqam bilan NH3 hosil qiluvchi, 5-raqam bilan NH3 ni NO2 ga aylantiruvchi organizmlar ko'rsatilgan. Qaysi raqamli organizmlar faolligining ortishi natijasida azot atmosferaga chiqib ketadi va tuproq unumdorligi pasayadi?",
+      "variantlar": [
+        "5-raqam; chunki nitrifikatorlar ammiakni nitrit va nitratlargacha oksidlaydi.",
+        "1-raqam; chunki denitrifikatorlar nitratlarni erkin azotgacha qaytaradi.",
+        "4-raqam; chunki ammonifikatorlar organik qoldiqlarni ammiakkacha parchalaydi.",
+        "2-raqam; chunki o'simliklar nitratni o'zlashtirib azotli organik birikma hosil qiladi."
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O‘simliklarda moddalar almashinuvidagi eng muhim jarayonlar – fotosintez va nafas olishdir. Quyidagi fikrlardan qaysi biri to‘g‘ri?",
+      "variantlar": [
+        "Fotosintez natijasida hosil bo‘lgan kislorod nafas olish jarayonida ishlatiladi",
+        "Fotosintez jarayonida hosil bo‘lgan barcha moddalar nafas olish jarayonida ham hosil bo‘ladi",
+        "Fotosintez zarur moddalar suv va karbonat angidrid nafas olish uchun ham asosiy modda hisoblanadi",
+        "Fotosintez natijasida hosil bo‘lgan moddalar miqdori ortishi nafas olish tezligini pasaytiradi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Umurtqalilar neyronlari boshqa hujayralardan qanday farq qiladi?",
+      "variantlar": [
+        "hujayra devoriga ega",
+        "mitoxondriyaga ega",
+        "dentritga ega",
+        "yadroga ega"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Makkajo‘xori xromatidalari sonini ekvatsion bo‘linish jarayonidagi to‘plamlari to‘g‘ri ketma-ketlikda berilgan javob variantini aniqlang.",
+      "variantlar": [
+        "10 → 10 → 10 → 20 → 10",
+        "20 → 20 → 20 → 10",
+        "20 → 20 → 40 → 20",
+        "20 → 40 → 40 → 40 → 20"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Bir hududda quyonlar va bo‘rilar soni hisoblanib, vaqt o‘tishi bilan qanday o‘zgarishi bashorat qilinmoqda. Bu hodisa ekologiyaning qaysi bo‘limida o‘rganiladi?",
+      "variantlar": [
+        "matematik ekologiya",
+        "ijtimoiy ekologiya",
+        "meteorologik ekologiya",
+        "landshaftlar ekologiyasi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tropik hududning ma’lum bir arealining turli qismlarida olib borilgan tadqiqot davomida bitta turga mansub entomofil o‘simliklarning uchta populyatsiyasi (A, B, D) o‘rganildi. Ma’lumotlar diagrammada ifodalangan (A da gullayotgan o‘simliklar ~25%, gullar soni ~18, meva hosil bo‘lish foizi ~31%; B da gullayotgan ~33%, gullar ~22, meva ~18%; D da gullayotgan ~46%, gullar ~22, meva ~14%). Berilgan ma’lumotlarni tahlil qiling, ularning to‘g‘ri yoki noto‘g‘ri ekanligini aniqlang.\n1) A populyatsiyada mevalar foizining yuqori bo‘lishi iqlim sharoitlari optimal bo‘lishi bilan bog‘liq\n2) B populyatsiyadagi mevalar foizining kam bo‘lishi changlatuvchilar soni kamayishi bilan bog‘liq\n3) D populyatsiyadagi gullar soni meva hosil bo‘lish foiziga proporsional ravishda kamaygan",
+      "variantlar": [
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Grafikda turli vaqtlarda odamga berilgan antigenlarga bog‘liq ravishda uning qonidagi antitanachalar miqdorining vaqt o‘tishi bilan o‘zgarishi ko‘rsatilgan (0-kuni A antigen berilganda antitelolar ~10¹·⁴ gacha ko‘tariladi; 28-kuni A+B antigen berilganda A ga qarshi antitelolar 10⁴ gacha, B ga qarshi antitelolar ~10¹·³ gacha ko‘tariladi). Mulohazalarning to‘g‘ri yoki noto‘g‘ri ekanini aniqlang.\n1) Antitelolar faolligi yuqori bo‘lishi uchun antigenlarni qayta yuborish kerak;\n2) Antitelolar reaksiyasi kuchsizlanishi antigen birga kiritilishi bilan bog‘liq;\n3) B antigen birinchi marta kiritilganligi tufayli antitelolar faolligi past bo‘ladi.",
+      "variantlar": [
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Asosan suv muhitida oziqlanishga moslashgan hayvonning oyoqlari tanasini dast ko‘tarib turmasligi, orqa oyoqlari orasida parda tortilganligi va ikki yon tomondan siqilgan dum umurtqalari yordamida harakat qilishi ma’lum bo‘lsa, bu hayvonning tayanch-harakat organlariga berilgan to‘g‘ri ma’lumotni aniqlang.\na) qilichsimon qovurg‘alari muskullari uchun tayanch vazifasini bajaradi;\nb) qovurg‘alari to‘sh suyagiga birikib ko‘krak qafasini hosil qiladi;\nd) 8 ta harakatchan bo‘yin umurtqalari boshning harakatini ta’minlaydi;\ne) orqa oyoqlari kamarini uch juft chanoq suyaklar tashkil qiladi.",
+      "variantlar": [
+        "b, d",
+        "b, e",
+        "a, b",
+        "d, e"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Karam o‘simligida bir qator o‘zaro mos kelmaydigan allellar mavjud. Diploid o‘simlikning urug‘chidagi allellar bilan gulchangi naychasining allellari bir xil bo‘lsa, u holda spermiylar murtak xaltasigacha yetib bormaydi. Ushbu o‘simlikda o‘z-o‘ziga mos kelmaydigan 4 ta allellar mavjud, bular: S₁, S₂, S₃, S₄. Urug‘chi genotipi S₁S₄, changchi genotipi S₃S₄ o‘simliklar chatishtirilsa, urug‘lardagi murtak va endospermlarning genotiplari to‘g‘ri berilgan javobni aniqlang.",
+      "variantlar": [
+        "murtak S₁S₃, endosperm S₁S₁S₃",
+        "murtak S₁S₃, endosperm S₃S₃S₄",
+        "murtak S₃S₄, endosperm S₁S₄S₄",
+        "murtak S₁S₄, endosperm S₃S₃S₄"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O‘rganilayotgan hujayrada umumiy membrana bilan o‘ralgan, ichida parchalanayotgan mitoxondriyalar va kanalchalar joylashgan yirik pufakcha aniqlandi. Ushbu tuzilma hujayraning qaysi tarkibiy qismiga tegishli va u qaysi mikroskop yordamida kuzatilgan?",
+      "variantlar": [
+        "lizosoma; yorug‘lik mikroskop",
+        "lizosoma; elektron mikroskop",
+        "endoplazmatik to‘r; yorug‘lik mikroskop",
+        "golji majmuasi; elektron mikroskop"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Xitoy primulasi gulining ustunchasi va og‘izchasi rangini belgilovchi genlar bitta xromosomada joylashgan. Gul ustunchasining qisqaligi uzunligi ustidan, yashil rangi qizil rangi ustidan dominantlik qiladi. Tajribada digeterozigotali (dominant allellar bir xromosomada, retsessiv allellar boshqa xromosomada) ustunchasi qisqa, yashil rangli va ustunchasi uzun, qizil o‘simlik chatishtirilganda 600 ta o‘simlik olinsa, krossoverlar ulushi 16 foizni tashkil etishi ma’lum bo‘lsa, F₁ da bu belgining irsiylanishiga oid to‘g‘ri ma’lumotlarni aniqlang.\n1) yashil ustunchali o‘simliklar 300 ta\n2) dominant belgiga ega nokrossoverlar 504 ta\n3) retsessiv belgiga ega o‘simliklar 300 ta\n4) retsessiv belgiga ega nokrossoverlar 252 ta",
+      "variantlar": [
+        "3, 4",
+        "2, 3",
+        "1, 4",
+        "1, 3"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Rasmda ko‘rsatilgan bosh miya qismlarini (1 – o‘rta miya, 2 – varoliy ko‘prigi) ularning asosiy funksiyalari bilan to‘g‘ri moslashtirilgan javob variantini tanlang.\na) eshitish reflekslarini boshqaradi;\nb) ongli faoliyat va xotirani boshqaradi;\nd) ko‘z soqqasi harakatlanishida ishtirok etadi;\ne) gormonal tizimni boshqaradi.",
+      "variantlar": [
+        "1 – a, 2 – d",
+        "1 – b; 2 – d",
+        "1 – e, 2 – b",
+        "1 – d, 2 – b"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ovlanadigan baliqlarning ikki model populyatsiyasi tahlil qilinmoqda. Qishki hisob-kitoblar natijasida birinchi populyatsiya 820 ta, ikkinchi populyatsiya esa 460 ta ekanligi aniqlangan. Baliqchilik instituti tahlil asosida kelgusi yil uchun birinchi populyatsiyadan 260 ta baliqni ovlash uchun ruxsatnoma berishni, ikkinchi populyatsiya bo‘yicha esa ovni umuman o‘tkazmaslikni rejalashtirgan.\nDemografik ko‘rsatkichlar:\n1-populyatsiya: Tug‘ilish 380, O‘lim 410, Immigratsiya 20, Emigratsiya 58\n2-populyatsiya: Tug‘ilish 262, O‘lim 210, Immigratsiya 60, Emigratsiya 20\nChiqarilgan qarorning ijrosi tahlil qilingach, populyatsiya sonidagi yuz beradigan o‘zgarishlar oqibati to‘g‘ri yoki noto‘g‘ri ekanligini aniqlang.\n1) 1- populyatsiyada ov vaqtincha to‘xtatilishi kerak, chunki 40 foizga kamaygan\n2) 1- populyatsiyada baliqlar 8 foizga kamayadi, ov sonini kamaytirish kerak\n3) 2- populyatsiya uchun qaror to‘g‘ri chiqarilgan, baliqlar 20 %ga ortgan",
+      "variantlar": [
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Layma kasalligi Borrelia bakteriyasi sababli yuzaga keladigan, kanalar orqali yuqadigan infeksion kasallikdir. Boshoqli ekinlar ko‘p o‘sadigan hududlarda ushbu kasallikning tarqalish ehtimoli yuqori. Berilgan ma’lumotlar asosida bu holatni ekologik zanjir asosida izohlashga doir ma’lumotlar to‘g‘ri yoki noto‘g‘ri ekanligini aniqlang.\n1. Boshoqli ekinlar kemiruvchilar uchun oziqa manbai bo‘lib, ular sonining ortishiga olib keladi.\n2. Boshoqli ekinlar odamlar uchun asosiy ozuqa bo‘lgani sababli, oziqa zanjiri orqali yuqadi.\n3. Kanalar sonining ortishi odamlar orasida Layma kasalligi tarqalish ehtimolini oshiradi.",
+      "variantlar": [
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Quyidagilardan qaysi biri makroevolyutsiya jarayoniga mos?",
+      "variantlar": [
+        "Sudralib yuruvchilardan sutemizuvchilarning kelib chiqishi",
+        "Antibiotikka chidamli bakteriyalarning paydo bo‘lishi",
+        "Sho‘r suvda yashovchi baliqlarning turli rangda bo‘lishi",
+        "Odam ko‘z ranglarining turlicha bo‘lishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sigir zotlarida shoxsizlik belgisi dominant gen bilan boshqariladi (A), shoxli bo‘lish esa retsessiv (a). Shajarada qoraytirilgan shakllar shoxsiz individlarni bildiradi: I-1 va I-2 shoxsiz, ularning farzandi II-2 shoxli, II-3 shoxsiz; II-1 (shoxsiz) × II-2 (shoxli) → III-1 (shoxsiz); II-3 (shoxsiz) × II-4 (shoxsiz) → III-2 (shoxsiz). Shajarada II-1 va II-4 retsessiv genga ega emasligi ma’lum. Agar mutatsiyalar yuz berishi hisobga olinmasa, naslchilik samaradorligini oshirish uchun qaysi qoramol zotlaridan nasl olishda foydalanish ehtimoli yuqori bo‘ladi?",
+      "variantlar": [
+        "II 1 va III 1 qoramollar",
+        "III 1 va III 2 qoramollar",
+        "I 1 va I 2 qoramollar",
+        "II 1 va II 4 qoramollar"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "O‘simliklarni qalamchalardan ko‘paytirish keng qo‘llaniladi. Yosh gulchi qalamchalarni bir necha soat auksinli eritmaga solib qo‘ydi, keyin toza suvda chayib, nam tuproqqa ekdi. Qalamchalarni auksinli eritmaga solish qanday ahamiyatga ega ekanligi berilgan to‘g‘ri ma’lumotlarni aniqlang.\n1) qo‘shimcha ildizlar hosil bo‘lishi tezlashadi;\n2) asosiy ildizlar rivojlanishi tezlashadi;\n3) hosil qiluvchi to‘qimalar bo‘linishi tezlashadi;\n4) gul va mevalar pishishi tezlashadi.",
+      "variantlar": [
+        "1, 4",
+        "2, 4",
+        "1, 3",
+        "1, 2"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Olimlar Orolbo‘yi hududida ekologik muhit buzilishi natijasida hayvonot dunyosi va aholining hayot tarzida yuz bergan o‘zgarishlarni o‘rgandilar. Bu jarayon ekologiyaning qaysi bo‘limida o‘rganiladi?",
+      "variantlar": [
+        "eksperimental ekologiya",
+        "sanoat ekologiyasi",
+        "landshaftlar ekologiyasi",
+        "ijtimoiy ekologiya"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Himoya vositasi sifatida kaktuslarda bargning tikanga aylanishi qanday moslanish xiliga kiradi?",
+      "variantlar": [
+        "morfologik",
+        "etologik",
+        "biokimyoviy",
+        "fiziologik"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Jadvalda oqsil biosintezi va unda ishtirok etgan tuzilmalar tarkibi berilgan. Matrisa vazifasini DNKning ikkinchi zanjiri bajarganligi ma’lum bo‘lsa, raqamlar o‘rnida tuzilmalar tarkibi ketma-ketligi to‘g‘ri berilgan javob variantini aniqlang.\n2-zanjir: [1] | A T A | [ ]\nantikodon: [ ] | [2] | A G G\naminokislota: gistidin | [ ] | [3]\nKodonlar: CAC – gistidin, UCC – serin, GUG – valin, AGG – arginin.",
+      "variantlar": [
+        "1-CAC, 2-AUA, 3-serin",
+        "1-GTG, 2-AUA, 3-serin",
+        "1-GUG, 2-AUA, 3-arginin",
+        "1-GUG, 2-UAU, 3-serin"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Matnda keltirilgan ekologik tur hosil bo‘lishining tavsifi berilgan misollarni aniqlang.\n1) agar organizmlar turli ekologik joylashuv o‘rinlarida yashasalar, tur hosil bo‘lishi bir uzluksiz arealda sodir bo‘lishi mumkin;\n2) tur hosil bo‘lishining sabablari organizmlarning yashash joyini o‘zgartirmasdan yangi ozuqaga o‘tishidir;\n3) ilonbaliqlarning Shimoliy Afrika va Yevropa daryolarida yashovchi turlari paydo bo‘lishi;\n4) organizmlar guruhlarining fazoviy ajralishi areal kengayishi va populyatsiyaning yangi sharoitga tushishi natijasida yuz berishi mumkin.",
+      "variantlar": [
+        "2, 3",
+        "1, 3",
+        "1, 2",
+        "3, 4"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Quyida sezgi analizatori (teri) qismlarining funksiyasi haqida ma’lumotlar keltirilgan (1 – epidermis, 2 – derma, 3 – gipoderma). Ushbu funksiyalarni rasmda raqamlar bilan ko‘rsatilgan qismlarga mos ravishda to‘g‘ri ketma-ketlikda joylashtirilgan javobni aniqlang.\na) yog‘ va ter bezlari ishlab chiqish;\nb) suv muvozanatini saqlash;\nd) mikroblardan saqlash va boshqarish;\ne) energiyani va haroratni saqlash",
+      "variantlar": [
+        "1-d, 2-a, 3-e",
+        "1-d, 2-b, 3-a",
+        "1-b, 2-a, 3-e",
+        "1-e, 2-d, 3-a"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sportchining nafas hajmi 600 ml, qo‘shimcha nafas hajmi 2200 ml, zaxira nafas hajmi 2000 ml va qoldiq havo hajmi 700 ml ekanligi ma’lum. Mashqlardan keyin o‘pkaning qo‘shimcha nafas hajmi 2700 ml ga oshdi. Mashqdan keyin o‘pkaning tiriklik sig‘imi nechaga teng bo‘ladi?",
+      "variantlar": [
+        "5400 ml",
+        "5300 ml",
+        "5800 ml",
+        "4600 ml"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Jadvalda maxsus ajratib olingan normal va mutant gen Sistofibroz (SF)ning nukleotidlar ketma-ketligidagi o‘zgarish ifodalangan.\nNormal: AAT ATC ATC TTT GGT\nSistofibroz: AAT ATC ATT GTT GTT\nKodonlar: AUC – izoleysin, AUU – izoleysin, UUU – fenilalanin, GGU – glitsin, GUU – valin, AAA – lizin.\nShu ma’lumot asosida berilgan fikrlarning To‘g‘ri yoki Noto‘g‘ri ekanligini aniqlang.\n1. Mutatsiya boshlangan joydan izo – fen – gli o‘rniga izo – val – val sintezlanadi.\n2. Mutant genning 4-triplet kodonida lizin o‘rniga valin sintezlanadi.\n3. Transversiya sabab mutant gen 3-triplet kodonida boshqa aminokislota sintezlanadi.",
+      "variantlar": [
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Oq rangli erkak akvarium baliqlari qizil urg‘ochi baliqlar bilan chatishtirilganda F₁ da olingan barcha baliqchalar qizil rangli bo‘lgan. Olingan baliqchalar o‘zaro chatishtirilganda erkak baliqchalarning yarmi oq rangli bo‘lgan. F₂ belgining irsiylanishiga oid to‘g‘ri fikrni aniqlang.\nI. Oq rang X xromosomaga birikkan holda dominant tipda irsiylanadi.\nII. Qizil rangli baliqchalarning 1/3 qismida retsessiv gen mavjud.\nIII. Qizil rangli urg‘ochi baliqchalarda dominant gen mavjud.",
+      "variantlar": [
+        "faqat III fikr to‘g‘ri",
+        "faqat II fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri",
+        "I va II fikr to‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Qaysi hodisa nafas olish vaqtida sodir bo‘ladi?",
+      "variantlar": [
+        "Diafragma qisqaradi, ko‘krak qafasi hajmi ortadi",
+        "Diafragma yuqoriga chiqib, o‘pka hajmi ortishi",
+        "Diafragma muskuli bo‘shashadi, qovurg‘alar ko‘tarilishi",
+        "Qovurg‘alar pastga tushib, o‘pkada bosim kamayishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Zilzila o‘chog‘i yaqinidagi hovuzda yashaydigan qurbaqalarning bir turi zilzila sababli ikkita alohida populyatsiyalarga ajralib qoldi. Uzoq yillardan keyin ushbu populyatsiyalar o‘zaro juftlasha olishmadi. Qurbaqalar juftlasha olmaganligi sababini tushuntiruvchi javobni aniqlang.",
+      "variantlar": [
+        "Ular yangi jamoa hisoblanadi",
+        "Ular yangi tur hisoblanadi",
+        "Ular yangi populyatsiya",
+        "Ular yangi urug‘ hisoblanadi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yangi belgi hosil bo‘lishida ishtirok etadigan har ikki noallel gen mustaqil u yoki bu belgiga ta’sir etadi. Gulsimon tojga ega tovuqlar genotipini aniqlang.",
+      "variantlar": [
+        "AaBB",
+        "AaBb",
+        "aabb",
+        "Aabb"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Spora orqali shizogoniya usulida ko‘payadi. Zoosporalari va gametalari ikki xivchinli. Zigotadan to‘rtta organizm hosil bo‘ladi. Bu ta’rif qaysi organizmga tegishli?",
+      "variantlar": [
+        "ulotriks",
+        "mog‘or zamburug‘i",
+        "xlorella",
+        "xlamidomonada"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Jigar va skelet muskullaridagi glikogen miqdorini o‘rganish uchun nazorat sichqonlar va transgen sichqonlar (apoA-II geni qo‘shimcha kiritilgan, insulin qarshiligini ko‘rsatadi) ustida tajriba o‘tkazildi. Grafikda jigarda to‘plangan glikogen miqdori transgenlarda 20, nazoratda 8; muskulda esa transgenlarda 0,4, nazoratda 1,1 ga teng. Har bir bayonot to‘g‘ri (T) yoki noto‘g‘ri (N) ekanligini aniqlang.\n1) transgen sichqonlarda skelet mushaklari insulin signaliga qarshilik ko‘rsatganligi sababli glyukoza to‘liq glikogenga aylanmagan\n2) transgen sichqonlarda plazmadagi insulin ko‘p bo‘lsa ham jigar normal ishlaydi va glikogen yig‘iladi\n3) nazorat sichqonlarda jigar va skelet muskullari insulin signaliga sezgir, shuning uchun glikogen miqdori o‘zgarmaydi",
+      "variantlar": [
+        "TTT",
+        "NTN",
+        "NTT",
+        "TTN"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bakteriya hujayrasining raqamlar bilan belgilangan tarkibiy qismlari va ularning vazifasi mos keltirilgan javob variantini aniqlang (1 – sitoplazma, 2 – nukleoid, 3 – plazmatik membrana, 6 – kapsula, 7 – xivchin).\na) 1 – hujayra ichidagi moddalar harakati uchun muhit yaratadigan qism\nb) 2 – genetik ma’lumot saqlaydigan va uzatadigan qism\nd) 3 – moddalar almashinuvini va harakatni nazorat qiladigan qism\ne) 6 – zararli moddalar ta’siridan himoya qiladigan, doimiy bo‘lmagan qism\nf) 7 – suyuqlikda harakatlanishini ta’minlaydigan hujayra qismi",
+      "variantlar": [
+        "d, e",
+        "b, e",
+        "a, b",
+        "a, f"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bir xil turdagi uchta o‘simlikda turli xil yorug‘lik intensivligida CO₂ ning yutilishi bo‘yicha o‘lchov ishlari olib borildi (1-o‘simlikka 1x, 2-o‘simlikka 2x, 3-o‘simlikka 3x yorug‘lik intensivligi). Grafikda 20°C dan 30°C gacha bo‘lgan harorat oralig‘ida uchala egri chiziq gorizontal holatga kelgan va 3-o‘simlik eng yuqori, 1-o‘simlik eng past darajada turadi. Ushbu harorat oralig‘idagi ta’sir ko‘rsatuvchi (cheklovchi) omilni aniqlang.\nI. Harorat cheklovchi omil\nII. Yorug‘lik intensivligi cheklovchi omil\nIII. CO₂ cheklovchi omil",
+      "variantlar": [
+        "I va II fikr to‘g‘ri",
+        "Faqat III fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri",
+        "Faqat I fikr to‘g‘ri"
+      ],
+      "javob": 2
     }
   ]
 }

@@ -1,705 +1,3452 @@
 {
-  "nomi": "🧪 Kimyo",
+  "nomi": "Ingliz tili",
   "savollar": [
     {
-      "savol": "Glukozaning 1/4 qismi ishqoriy muhitda yangi tayyorlangan ortiqcha miqdordagi Cu(OH)₂ bilan qizdirildi. Reaksiyada 288 g Cu₂O hosil bo‘ldi. Glukozaning qolgan qismini atsetillash uchun necha mol sirka angidrid sarflanadi?",
+      "savol": "She ___ (go) to school every day. To'g'ri shaklni tanlang.",
       "variantlar": [
-        "6",
-        "10",
-        "30",
-        "40"
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Present Simple qachon ishlatiladi?",
+      "variantlar": [
+        "Hozir sodir bo'layotgan harakat",
+        "Doimiy/odatiy harakatlar",
+        "Kelajak reja",
+        "O'tgan harakat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Present Perfect qanday shakllanadi?",
+      "variantlar": [
+        "will+V1",
+        "have/has+V3",
+        "be+V-ing",
+        "did+V1"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'I ___ finished my homework.' bo'shliqqa mos so'z?",
+      "variantlar": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Qobiliyatni ifodalash uchun qaysi modal fe'l ishlatiladi?",
+      "variantlar": [
+        "Must",
+        "Can",
+        "Should",
+        "Will"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Maslahat berish uchun qaysi modal fe'l ishlatiladi?",
+      "variantlar": [
+        "Can",
+        "Must",
+        "Should",
+        "May"
       ],
       "javob": 2
     },
     {
-      "savol": "Ma’lum miqdordagi o‘simlik moyi (triglitserid) to‘liq yonishi uchun 63,2 g kislorod sarflandi. Bunda 1,25 mol suv va 1,425 mol karbonat angidrid hosil bo‘ldi. O‘simlik moyining nisbiy molekulyar massasini aniqlang.",
+      "savol": "'Go' fe'lining Past Simple shakli qaysi?",
       "variantlar": [
-        "860",
-        "880",
-        "884",
-        "890"
+        "Goed",
+        "Went",
+        "Gone",
+        "Going"
       ],
       "javob": 1
     },
     {
-      "savol": "Qaysi modda FeCl₃ eritmasi bilan rangli (binafsha) kompleks birikma hosil qiladi?",
+      "savol": "Spontan qarorni ifodalash uchun qaysi shakl ishlatiladi?",
       "variantlar": [
-        "etanol",
-        "glitserin",
-        "fenol",
-        "sirka kislota"
+        "Going to",
+        "Will",
+        "Present Simple",
+        "Past Simple"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "First conditional qanday holatlar uchun ishlatiladi?",
+      "variantlar": [
+        "Xayoliy o'tmish",
+        "Real kelajak",
+        "Umumiy haqiqat",
+        "O'tgan harakat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Passive Voice qanday shakllanadi?",
+      "variantlar": [
+        "be+V3",
+        "have+V3",
+        "will+V1",
+        "be+V-ing"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'Good' so'zining qiyosiy (comparative) darajasi qaysi?",
+      "variantlar": [
+        "Gooder",
+        "Better",
+        "More good",
+        "Best"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "'She is ___ (read) a book now.' to'g'ri shakl?",
+      "variantlar": [
+        "read",
+        "reads",
+        "reading",
+        "readed"
       ],
       "javob": 2
     },
     {
-      "savol": "Pentadiyen-1,4 ni to‘liq gidrogenlash uchun 0,8 mol vodorod sarflandi. Necha mol pentadiyen-1,4 gidrogenlangan?",
+      "savol": "Present Continuous qachon ishlatiladi?",
       "variantlar": [
-        "0,2",
-        "0,4",
-        "0,8",
-        "1,6"
+        "Hozir sodir bo'layotgan harakat uchun",
+        "Doimiy harakat uchun",
+        "O'tgan harakat uchun",
+        "Umumiy haqiqat uchun"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Past Continuous qanday shakllanadi?",
+      "variantlar": [
+        "was/were + V-ing",
+        "have/has + V3",
+        "will + V1",
+        "did + V1"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Present Perfect Continuous qanday shakllanadi?",
+      "variantlar": [
+        "have/has been + V-ing",
+        "was/were + V-ing",
+        "will have + V3",
+        "did + V-ing"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'a' va 'an' artikllari qachon ishlatiladi?",
+      "variantlar": [
+        "Noaniq, birlik sanaladigan otlar bilan",
+        "Faqat ko'plik otlar bilan",
+        "Faqat aniq otlar bilan",
+        "Hech qachon ishlatilmaydi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'the' artikli qachon ishlatiladi?",
+      "variantlar": [
+        "Aniq, bilingan narsa haqida gapirilganda",
+        "Faqat umumiy narsalar haqida",
+        "Faqat sonlar bilan",
+        "Hech qachon"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'in', 'on', 'at' - bular qanday so'z turkumi?",
+      "variantlar": [
+        "Bog'lovchi",
+        "Predlog (ko'makchi)",
+        "Fe'l",
+        "Sifat"
       ],
       "javob": 1
     },
     {
-      "savol": "100 g 8,547 % li suyultirilgan nitrat kislota eritmasida qo‘rg‘oshin eritilganda kislotaning massa ulushi 5 % gacha kamaydi. Olingan eritmaga Na₂SO₄ va K₂SO₄ dan iborat, mol nisbati mos ravishda 1 : 1 bo‘lgan 18,96 g aralashma qo‘shildi. Reaksiya tugagach cho‘kma filtrlab ajratildi. Filtratdagi Na₂SO₄ ning massa ulushini (%) hisoblang.",
+      "savol": "Savol gapida yordamchi fe'l odatda qayerga qo'yiladi?",
       "variantlar": [
-        "4,87",
-        "5,79",
-        "6,09",
-        "7,30"
+        "Gap oxiriga",
+        "Ega oldidan",
+        "Ega bilan kesim orasiga",
+        "Hech qaerga qo'yilmaydi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Reported speech (ko'chirma gap)da 'say' so'zidan keyin to'g'ridan-to'g'ri nutqdagi zamon odatda qanday o'zgaradi?",
+      "variantlar": [
+        "O'zgarmaydi",
+        "Bir zamon orqaga suriladi",
+        "Kelasi zamonga o'tadi",
+        "Doim Present bo'ladi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Relative clause (aniqlovchi ergash gap)da odamlar uchun qaysi so'z ishlatiladi?",
+      "variantlar": [
+        "which",
+        "who",
+        "what",
+        "whose (faqat)"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Relative clause'da narsalar uchun qaysi so'z ishlatiladi?",
+      "variantlar": [
+        "who",
+        "which",
+        "whom",
+        "-"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Gerund (fe'l+ing, ot vazifasida) qanday hosil bo'ladi?",
+      "variantlar": [
+        "V+ing",
+        "V+ed",
+        "to+V",
+        "V3"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "'I enjoy ___ (read) books.' to'g'ri shakl?",
+      "variantlar": [
+        "read",
+        "to read",
+        "reading",
+        "reads"
       ],
       "javob": 2
     },
     {
-      "savol": "10,2 g murakkab efir natriy gidroksid bilan to‘liq gidrolizlanganda 9,6 g natriy propanoat hosil bo‘ldi. Qaysi efir gidrolizlangan?",
+      "savol": "'I want ___ (go) home.' to'g'ri shakl?",
       "variantlar": [
-        "metil propionat",
-        "etil propionat",
-        "propil propionat",
-        "etil atsetat"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Geologik namunada ²³⁸U (Z=92) va ²³²Th (Z=90) ning radioaktiv yemirilish ketma-ketliklari mos ravishda ²⁰⁶Pb (Z=82) va ²⁰⁸Pb (Z=82) barqaror izotoplari hosil bo‘lishi bilan yakunlanadi. Yadrolar massa va zaryad soni faqat α- va β⁻-yemirilishlar hisobiga o‘zgargan. Hosil bo‘lgan ²⁰⁶Pb va ²⁰⁸Pb ning jami miqdori 0,30 mmol, ⁴He miqdori esa 2,00 mmol. Shu yemirilishlarda ajralgan β⁻-zarrachalarning jami miqdorini (mmol) aniqlang.",
-      "variantlar": [
-        "1,2",
-        "1,4",
-        "1,6",
-        "1,8"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Uchta gaz ballonidagi gazlar parametrlari: 1-ballonda 7 g N₂; 2-ballonda 11,2 l H₂ (0 °C, 101,325 kPa); 3-ballonda 6,02·10²² ta NH₃ molekulasi bor. Modda miqdorlari mos ravishda n₁, n₂, n₃ bo‘lsa, ular orasidagi qaysi munosabat o‘rinli?",
-      "variantlar": [
-        "n₁ > n₂ > n₃",
-        "n₂ > n₁ > n₃",
-        "n₃ > n₁ > n₂",
-        "n₁ = n₂ > n₃"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "A → B reaksiyada 20 sekund ichida A moddaning konsentratsiyasi 1,20 mol/l dan 0,60 mol/l gacha kamaydi. Reaksiyaning o‘rtacha tezligini (mol/(l·s)) aniqlang.",
-      "variantlar": [
-        "0,015",
-        "0,03",
-        "0,06",
-        "0,09"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "2-metilbutan yorug‘likda xlor bilan monoxlorlanganda 1-xlor-2-metilbutan va 2-xlor-2-metilbutan hosil bo‘ldi. Birlamchi, ikkilamchi va uchlamchi uglerod atomlaridagi bitta vodorod atomining almashinish tezliklari nisbati 1 : 4 : 8 ga teng. Ushbu ikki monoxlorli hosilaning hosil bo‘lish tezliklari nisbatini toping.",
-      "variantlar": [
-        "3 : 4",
-        "1 : 8",
-        "9 : 8",
-        "1 : 4"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Massasi 51,6 g bo‘lgan H₂SO₄ · xSO₃ tarkibli oleum namunasi hajmi 120 ml (ρ = 1,25 g/ml), massa ulushi 32 % bo‘lgan natriy gidroksid eritmasi bilan to‘liq neytrallandi. Xuddi shu tarkibdagi 64,5 g oleumga massa ulushi 25 % bo‘lgan oleum hosil qilish uchun zichligi ρ = 1,25 g/ml bo‘lgan 34 % li sulfat kislota eritmasidan necha millilitr qo‘shish kerak?",
-      "variantlar": [
-        "4,8",
-        "6",
-        "7,5",
-        "9,375"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Hajmi 1 l bo‘lgan yopiq idishda 1 mol NO va 0,6 mol O₂ aralashtirildi. O‘zgarmas haroratda 2 NO + O₂ ⇄ 2 NO₂ muvozanat qaror topganda idishdagi bosim 25 % ga kamaydi. Muvozanat konstantasini (K_M) aniqlang.",
-      "variantlar": [
-        "160",
-        "120",
-        "80",
-        "40"
+        "go",
+        "going",
+        "to go",
+        "went"
       ],
       "javob": 2
     },
     {
-      "savol": "Yog‘ natriy gidroksid bilan gidrolizlanganda sovun va organik modda B hosil bo‘ldi. Sovun eritmasiga CaCl₂ eritmasi, B ga esa yangi tayyorlangan Cu(OH)₂ qo‘shildi. Kuzatiladigan hodisalar to‘g‘ri ko‘rsatilgan javobni toping.",
+      "savol": "Inglizcha oddiy gapda so'z tartibi odatda qanday?",
       "variantlar": [
-        "CaCl₂ qo‘shilsa cho‘kma tushadi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘ladi",
-        "CaCl₂ qo‘shilsa cho‘kma tushadi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘lmaydi",
-        "CaCl₂ qo‘shilsa cho‘kma tushmaydi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘ladi",
-        "CaCl₂ qo‘shilsa cho‘kma tushmaydi; Cu(OH)₂ qo‘shilsa ko‘k rangli eritma hosil bo‘lmaydi"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Noma’lum element X atomi 4 ta elektron biriktirib olgandan keyin uning elektron konfiguratsiyasi neon atominikidek bo‘lib qoldi. X element haqidagi to‘g‘ri fikrlarni toping:\n1) X – uglerod (C); 2) X – fosfor (P); 3) XH₄ tarkibli birikma hosil qiladi; 4) XH₃ tarkibli birikma hosil qiladi; 5) allotropiyasi mavjud.",
-      "variantlar": [
-        "1, 3, 5",
-        "2, 4, 5",
-        "1, 4, 5",
-        "2, 3, 5"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "4,78 g XO₂ tarkibli oksid qizdirilganda parchalanib, 0,224 l (n.sh.) gaz ajraldi. Hosil bo‘lgan oksid 1,46 g vodorod xlorid bilan to‘liq reaksiyaga kirishdi, bunda xlorid ionlari to‘liq XCl₂ holatiga o‘tdi. Hosil bo‘lgan oksidning formulasini aniqlang.",
-      "variantlar": [
-        "XO",
-        "X₃O₄",
-        "X₂O₃",
-        "X₂O"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Hajmi 2 l bo‘lgan yopiq idishga 2 mol nitrozil xlorid joylashtirildi va 2 NOCl ⇄ 2 NO + Cl₂ muvozanat qaror topdi. Muvozanat holatida Cl₂ muvozanatdagi moddalarning 1/5 qismini tashkil etgan bo‘lsa, muvozanat konstantasini (K_M) aniqlang.",
-      "variantlar": [
-        "4/45",
-        "1/4",
-        "1/2",
-        "4"
+        "Kesim-Ega-To'ldiruvchi",
+        "Ega-Kesim-To'ldiruvchi (SVO)",
+        "To'ldiruvchi-Ega-Kesim",
+        "Erkin tartib"
       ],
       "javob": 1
     },
     {
-      "savol": "Temir(III) oksid namunasi massalari 3 : 2 nisbatda bo‘lgan ikki qismga ajratildi. Katta qismi uglerod(II) oksid bilan to‘liq qaytarilganda 16,8 g temir hosil bo‘ldi. Kichik qismini to‘liq eritish uchun 1,5 M li xlorid kislota eritmasi sarflandi. Sarflangan kislota eritmasining hajmini (ml) aniqlang.",
+      "savol": "'Happy' so'zining antonimi (zid ma'nolisi)?",
       "variantlar": [
-        "200",
-        "400",
-        "600",
-        "1000"
+        "Joyful",
+        "Sad",
+        "Glad",
+        "Cheerful"
       ],
       "javob": 1
     },
     {
-      "savol": "Cr(OH)₃ + ClO⁻ → CrO₄²⁻ + Cl⁻ reaksiyasi ishqoriy muhitda yarim reaksiya (elektron-ion balans) usulida tenglashtirilsa, umumiy tenglamada suv molekulalari qaysi tomonda va nechta hosil bo‘ladi?",
+      "savol": "'Big' so'zining sinonimi?",
       "variantlar": [
-        "Chap tomonda 5 ta",
-        "O‘ng tomonda 5 ta",
-        "O‘ng tomonda 8 ta",
-        "O‘ng tomonda 3 ta"
+        "Small",
+        "Large",
+        "Tiny",
+        "Little"
       ],
       "javob": 1
     },
     {
-      "savol": "5f-pog‘onachaning birinchi ikkita katakchasida bittadan (↑) elektron joylashgan. Oxirgi (eng so‘nggi joylashgan) elektronning kvant sonlari n = 5, l = x, m_l = y, m_s = z ko‘rinishida yozilgan. x, y va z ning qiymatlarini aniqlang.",
+      "savol": "'Give up' iboraviy fe'li (phrasal verb) nimani anglatadi?",
       "variantlar": [
-        "x = 3, y = −2, z = +1/2",
-        "x = 2, y = −1, z = +1/2",
-        "x = 3, y = +2, z = +1/2",
-        "x = 3, y = −2, z = −1/2"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Do‘kon eshigi tepasidagi neonli lampochka yonmay qoldi. Tekshiruvda lampochka shishasining butunligi va ichidagi neon gazi joyida ekani aniqlandi. Lampochkani yondirish uchun nima qilish kerak?",
-      "variantlar": [
-        "Lampochkaga elektr toki berish",
-        "Lampochkadagi neonni almashtirish",
-        "Lampochkaga kislorod qo‘shish",
-        "Lampochkani tashqaridan qizdirish"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Zn, MgO, Ag va SiO₂ dan iborat 103 g aralashma mo‘l miqdordagi konsentrlangan ishqor eritmasida qizdirib eritilganda 4,48 l (n.sh.) gaz ajraldi va 72 g qattiq qoldiq qoldi. Qoldiqqa mo‘l miqdorda xlorid kislota qo‘shilganda 32 g modda erimay qoldi. Aralashmadagi har bir moddaning massasini (g) aniqlang.",
-      "variantlar": [
-        "Zn – 13, MgO – 32, Ag – 40, SiO₂ – 18",
-        "Zn – 13, MgO – 40, Ag – 32, SiO₂ – 18",
-        "Zn – 26, MgO – 40, Ag – 32, SiO₂ – 5",
-        "Zn – 13, MgO – 40, Ag – 18, SiO₂ – 32"
+        "Davom ettirmoq",
+        "Voz kechmoq, tashlab qo'ymoq",
+        "Boshlamoq",
+        "Yordam bermoq"
       ],
       "javob": 1
     },
     {
-      "savol": "400 ml hajmli, pH qiymati 13 ga teng bo‘lgan NaOH eritmasiga x ml 0,45 M li HCl eritmasi qo‘shilganda hosil bo‘lgan eritmaning pH qiymati 2 ga teng bo‘lib qoldi. x ning qiymatini aniqlang (hajmlar additiv deb hisoblansin).",
+      "savol": "'Look after' iboraviy fe'li nimani anglatadi?",
       "variantlar": [
-        "98",
-        "147",
-        "150",
-        "100"
-      ],
-      "javob": 3
-    },
-    {
-      "savol": "Ammoniy xlorid (NH₄Cl) da qanday kimyoviy bog‘lar mavjud?\n1) ion bog‘; 2) kovalent qutbli bog‘; 3) kovalent qutbsiz bog‘; 4) donor-akseptor bog‘.",
-      "variantlar": [
-        "1, 2, 4",
-        "1, 2, 3",
-        "2, 3, 4",
-        "1, 3, 4"
+        "G'amxo'rlik qilmoq, qaramoq",
+        "Qidirmoq",
+        "Nafratlanmoq",
+        "Unutmoq"
       ],
       "javob": 0
     },
     {
-      "savol": "Sikloalkanlar qanday uglevodorodlar hisoblanadi?",
+      "savol": "Modal fe'l 'must' qanday ma'noni bildiradi?",
       "variantlar": [
-        "monosiklik, to‘yingan uglevodorodlar",
-        "monosiklik, to‘yinmagan uglevodorodlar",
-        "ochiq zanjirli, to‘yingan uglevodorodlar",
-        "ochiq zanjirli, to‘yinmagan uglevodorodlar"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Ortofosfat kislota natriy gidroksid bilan quyidagi sxema bo‘yicha reaksiyaga kirishdi: H₃PO₄ + NaOH → Na₂HPO₄ + H₂O. Shu reaksiyada H₃PO₄ ning ekvivalent massasini (g/mol) aniqlang.",
-      "variantlar": [
-        "32,7",
-        "49",
-        "98",
-        "24,5"
+        "Ruxsat",
+        "Majburiyat (zarurat)",
+        "Shubha",
+        "Imkoniyat"
       ],
       "javob": 1
     },
     {
-      "savol": "Sirka kislotaning 60 ta molekulasidan 15 tasi ionlarga ajraldi. Sirka kislotaning dissotsilanish darajasini aniqlang.",
+      "savol": "Zero conditional (0-conditional) qachon ishlatiladi?",
       "variantlar": [
-        "15 %",
-        "25 %",
-        "33,3 %",
-        "75 %"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Natriy gidroksid quyidagi moddalardan qaysi biri bilan reaksiyaga kirishib, tuz hosil qiladi?",
-      "variantlar": [
-        "fenol",
-        "etanol",
-        "benzil spirt",
-        "benzol"
+        "Umumiy haqiqat va ilmiy faktlar uchun",
+        "Faqat o'tmish uchun",
+        "Faqat kelasi uchun",
+        "Faqat xayoliy vaziyat uchun"
       ],
       "javob": 0
     },
     {
-      "savol": "Ikkita idishda bir xil miqdorda nitrobenzol bor. Birinchi idishdagi nitrobenzolni to‘liq yondirish uchun 37,5 mol kislorod sarflandi. Ikkinchi idishdagi nitrobenzolning bir qismi vodorod bilan qaytarildi va nitrobenzol, anilin hamda suvdan iborat aralashma hosil bo‘ldi. Ikkinchi idishdagi organik moddalarni to‘liq yondirish uchun 41,25 mol kislorod sarflandi. Nitrobenzolni qaytarish uchun sarflangan vodorod hajmini (l, n.sh.) aniqlang.",
+      "savol": "Second conditional qanday vaziyatlar uchun ishlatiladi?",
       "variantlar": [
-        "252",
-        "84",
-        "168",
-        "336"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "26,25 g bir asosli to‘yingan karbon kislota tuziga mo‘l miqdorda ishqor qo‘shib qizdirilganda o‘rtacha molyar massasi 30,5 g/mol ga teng 11,2 l (n.sh.) gazlar aralashmasi hosil bo‘ldi. Gazlar aralashmasi xlorid kislota eritmasidan o‘tkazilganda hajm ikki marta, o‘rtacha molyar massa 0,5 g/mol ga kamaydi. Dastlabki tuzni aniqlang.",
-      "variantlar": [
-        "metilammoniy butirat",
-        "metilammoniy pentanoat",
-        "metilammoniy propionat",
-        "metilammoniy atsetat"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "K⁺, NH₄⁺, Cl⁻ va CO₃²⁻ ionlaridan tashkil topgan 36,75 g tuzlar aralashmasi suvda eritilib, 234,6 g eritma tayyorlandi va u uchta teng qismga ajratildi. Birinchi qismga 73 g 10 % li xlorid kislota eritmasi qo‘shilganda V₁ l gaz, ikkinchi qismi mo‘l NaOH bilan qizdirilganda V₂ l gaz ajraldi (V₂ = 2V₁). Uchinchi qismga mo‘l CaCl₂ eritmasi qo‘shilganda 5 g oq cho‘kma tushdi. 1-probirkada hosil bo‘lgan kaliyli tuzning massa ulushini (%) toping.",
-      "variantlar": [
-        "2,9",
-        "5",
-        "5,8",
-        "9,6"
+        "Real kelajak",
+        "Xayoliy, hozirgi/kelajakdagi imkonsiz vaziyat",
+        "O'tmishdagi real voqea",
+        "Umumiy haqiqat"
       ],
       "javob": 1
     },
     {
-      "savol": "Mis(II) nitrat eritmasi o‘zgarmas tok bilan ikki bosqichda elektroliz qilindi: 1-bosqichda t vaqtda elektrodlarda 36,75 g mahsulot, 2-bosqichda 2t vaqtda 27 g mahsulot ajraldi (birinchi bosqich katodda mis ajralib chiqishi tugagandan keyin ham biroz davom etgan). Eritma massasi 42,5 % ga kamaydi. Dastlabki eritmadagi tuzning massa ulushini (%) aniqlang.",
+      "savol": "'Much' va 'many' so'zlarining farqi nimada?",
       "variantlar": [
-        "47",
-        "23,5",
-        "31,3",
-        "94"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Zichligi 1,3 g/ml bo‘lgan 100 ml 80 % li nitrat kislota eritmasida mis eritilganda 33,3 % kislota tutgan eritma hosil bo‘ldi. So‘ng eritma sovitilib, to‘yingan eritma hosil qilinganda 26 g tuz cho‘kmaga tushdi. Tuzning shu haroratdagi eruvchanlik koeffitsientini (g / 100 g suv) aniqlang.",
-      "variantlar": [
-        "60",
-        "21,6",
-        "134,3",
-        "74,3"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Olmadagi Fe³⁺ ionlarini aniqlash uchun qaysi reaktivdan foydalaniladi va tokoferolga (E vitamini) qaysi modda qo‘shilsa, qizil-qo‘ng‘ir rang hosil bo‘ladi? Moddalar mos ravishda to‘g‘ri ko‘rsatilgan javobni toping.",
-      "variantlar": [
-        "NaOH; HNO₃",
-        "KCl; NaOH",
-        "H₂SO₄; NaCl",
-        "NaCl; KOH"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Normal butan yorug‘lik ta’sirida bromlandi va 0,015 mol 1-brombutan hosil bo‘ldi. Birlamchi va ikkilamchi uglerod atomlaridagi vodorodning almashinish tezlik faktorlari 1 : 80 nisbatda bo‘lsa, sarflangan brom massasini (g) toping.",
-      "variantlar": [
-        "130,4",
-        "128",
-        "194,4",
-        "65,2"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Ajratish voronkasi (yuqori qismida tiqini va pastki qismida jo‘mragi bor jihoz) yordamida bir-birida erimaydigan suyuqliklarni ajratish tartibini to‘g‘ri ko‘rsating.",
-      "variantlar": [
-        "Yuqori tiqin ochilib, jo‘mrak ochiladi, pastki qatlam quyib olinadi va jo‘mrak yopiladi",
-        "Tiqin ochilib, jo‘mrak ochiladi, pastki qatlam quyiladi, so‘ng jo‘mrak va tiqin yopiladi",
-        "Avval jo‘mrak, keyin yuqori tiqin ochiladi va yuqori qatlam quyib olinadi",
-        "Tiqin yopiq holda jo‘mrak ochilib, ikkala qatlam ham jo‘mrakdan quyib olinadi"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Avtomobil xavfsizlik yostig‘i (airbag) qaysi moddaning parchalanishidan hosil bo‘lgan gaz bilan to‘ladi?",
-      "variantlar": [
-        "NaN₃ (natriy azid)",
-        "NH₄NO₃",
-        "CaC₂",
-        "NaHCO₃"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Kelib chiqishiga ko‘ra hayvon oqsil tolasi bo‘lib, undan shoyi, shifon, krepdeshin va atlas matolar olinadi. Gap qaysi tola haqida?",
-      "variantlar": [
-        "Jun",
-        "Paxta",
-        "Ipak",
-        "Viskoza"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "Alkenlar KMnO₄ ning suvli eritmasi bilan oksidlanganda (Vagner reaksiyasi) qanday birikma hosil bo‘ladi?",
-      "variantlar": [
-        "Karbon kislota",
-        "Keton",
-        "Ikki atomli spirt (diol)",
-        "Aldegid"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "Tarkibida oltingugurt tutgan aminokislotalarni aniqlang.",
-      "variantlar": [
-        "Serin, treonin, tirozin",
-        "Sistein, sistin, metionin",
-        "Glitsin, alanin, valin",
-        "Lizin, arginin, gistidin"
+        "'Much' sanaladigan, 'many' sanalmaydigan otlar bilan",
+        "'Many' sanaladigan, 'much' sanalmaydigan otlar bilan",
+        "Farqi yo'q",
+        "Ikkalasi ham fe'l bilan ishlatiladi"
       ],
       "javob": 1
     },
     {
-      "savol": "3-metilpentan monoxlorlanganda birlamchi, ikkilamchi va uchlamchi uglerod atomlaridagi almashinish tezliklari nisbati 1 : 5 : 15. Uchlamchi xlorli hosilaning ulushini (%) toping.",
+      "savol": "'a few' va 'a little' farqi?",
       "variantlar": [
-        "34,1 %",
-        "53,6 %",
-        "42,0 %",
-        "60,5 %"
+        "'a few' sanaladigan, 'a little' sanalmaydigan otlar bilan ishlatiladi",
+        "Farqi yo'q",
+        "Ikkalasi faqat ko'plik otlar bilan",
+        "Ikkalasi faqat fe'l bilan"
       ],
-      "javob": 1
+      "javob": 0
     },
     {
-      "savol": "Yuzasi 150 sm² bo‘lgan qattiq jismga mis qoplandi. Jism massasi 19,86 g dan 200 g ga oshdi. Jismning har 1 sm² yuzasiga qancha mis qoplangan?",
+      "savol": "The hotter it is, . . . Jane feels.",
       "variantlar": [
-        "0,8 g/sm²",
-        "1,2 g/sm²",
-        "1,5 g/sm²",
-        "2,4 g/sm²"
+        "most miserable",
+        "more miserable",
+        "the more miserable",
+        "the miserable"
       ],
-      "javob": 1
+      "javob": 2,
+      "manba": "2034419.pdf"
     },
     {
-      "savol": "Silindrda (menzurkada) turgan suvning hajmi qanday o‘lchanadi?",
+      "savol": "Aziza . . . a dictionary if she learned the new words.",
       "variantlar": [
-        "Yuqoridan qarab, meniskning yuqori qismi bo‘yicha",
-        "Ko‘z sath balandligida, meniskning pastki qismi bo‘yicha",
-        "Pastdan qarab, meniskning yuqori qismi bo‘yicha",
-        "Ko‘z sath balandligida, meniskning yuqori qismi bo‘yicha"
+        "wouldn’t need",
+        "won’t need",
+        "doesn’t need",
+        "didn’t need"
       ],
-      "javob": 1
+      "javob": 0,
+      "manba": "2034419.pdf"
     },
     {
-      "savol": "Marganetsning amfoter oksidlari tarkibidagi atomlarning mol nisbati qanday bo‘ladi?",
+      "savol": "Those animals are very . . . . Be careful!",
       "variantlar": [
-        "2 : 3",
-        "5 : 3",
-        "7 : 4",
-        "3 : 4"
+        "more dangerous",
+        "the most dangerous",
+        "dangerous",
+        "dangerously"
       ],
-      "javob": 1
+      "javob": 2,
+      "manba": "2034419.pdf"
     },
     {
-      "savol": "H₂SO₄ · nSO₃ tarkibida oltingugurtning massa ulushi kislorodnikidan 0,6 marta katta bo‘lsa, n ni aniqlang.",
+      "savol": "Bob’s keeping his car in our garage . . . the time being.",
+      "variantlar": [
+        "in",
+        "on",
+        "for",
+        "at"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "This is . . . sentence.",
+      "variantlar": [
+        "−",
+        "an",
+        "a",
+        "the"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "The rainfall was . . . over a month period. It was less than 10 centimeters.",
+      "variantlar": [
+        "informed",
+        "measured",
+        "influenced",
+        "produced"
+      ],
+      "javob": 1,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "You . . . join the meeting on Friday, but you . . . if you like.",
+      "variantlar": [
+        "mustn’t/needn’t",
+        "shouldn’t/were able to",
+        "can’t/shouldn’t",
+        "needn’t/can"
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "− Dalida doesn’t go to school on Sunday. − . . . .",
+      "variantlar": [
+        "So does Jim",
+        "Nor Vasila did",
+        "So was Nelly",
+        "Neither do we"
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "You haven’t been to Japan, . . . ?",
+      "variantlar": [
+        "do you",
+        "don’t you",
+        "have you",
+        "haven’t you"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "I don’t like opera. This is the reason . . . I turned down their invitation.",
+      "variantlar": [
+        "where",
+        "when",
+        "which",
+        "why"
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "The car . . . with soapy water at the moment.",
+      "variantlar": [
+        "is being washed",
+        "was being washed",
+        "was washed",
+        "is washing"
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "She said to him, “Why don’t you go today?”",
+      "variantlar": [
+        "She asked him why he did not go that day.",
+        "She asked him why he went that day.",
+        "She asked him if she was going today.",
+        "She said to him that why he don’t go today."
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "One day I went into a . . . to have a look at some new . . . .",
+      "variantlar": [
+        "bookshops/books",
+        "bookshops/book",
+        "bookshop/books",
+        "bookshop/book’s"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": ". . . some lions in the zoo.",
+      "variantlar": [
+        "There are",
+        "There is",
+        "It isn’t",
+        "Those is"
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Why did you come to the party? . . . called you.",
+      "variantlar": [
+        "Nobody",
+        "Something",
+        "Any",
+        "Nothing"
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Can I come and sit . . . you ?",
+      "variantlar": [
+        "next",
+        "around",
+        "beside",
+        "besides"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "If I don’t succeed . . . my exams, my mother won’t let me . . . to a disco.",
+      "variantlar": [
+        "to take/go",
+        "in taking/go",
+        "taking/go",
+        "to taking/to go . other Americans. When he died in 1931, Americans One suggestion was that the whole country should wer would be shut off in schools, streets and factories. tand fully what Edison and his inventions meant to ry. Shutting off electricity even for a short time would possible. So people decided to lower their lights. In than anyone else to put the great force of electricity"
+      ],
+      "javob": 1,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Thomas Edison had more inventions than any other Americans. When he died in 1931, Americans thought how they could show their respect for him. One suggestion was that the whole country should turn off all lights for a minute or two. All electric power would be shut off in schools, streets and factories. Perhaps this suggested plan made Americans understand fully what Edison and his inventions meant to them. Electric power was too important to the country. Shutting off electricity even for a short time would have led to a complete confusion. That idea was impossible. So people decided to lower their lights. In this way they respected the man who had done more than anyone else to put the great force of electricity in his countrymen’s hands.\n\nAccording to the passage, who was Thomas Edison?",
+      "variantlar": [
+        "an inventor",
+        "an electrician",
+        "a worker",
+        "a sailor"
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Thomas Edison had more inventions than any other Americans. When he died in 1931, Americans thought how they could show their respect for him. One suggestion was that the whole country should turn off all lights for a minute or two. All electric power would be shut off in schools, streets and factories. Perhaps this suggested plan made Americans understand fully what Edison and his inventions meant to them. Electric power was too important to the country. Shutting off electricity even for a short time would have led to a complete confusion. That idea was impossible. So people decided to lower their lights. In this way they respected the man who had done more than anyone else to put the great force of electricity in his countrymen’s hands.\n\nAccording to the passage, how did people show their respect for Edison?",
+      "variantlar": [
+        "by turning on all lights",
+        "by shutting off lights in schools",
+        "by turning down the lights",
+        "by keeping a minute of silence"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Thomas Edison had more inventions than any other Americans. When he died in 1931, Americans thought how they could show their respect for him. One suggestion was that the whole country should turn off all lights for a minute or two. All electric power would be shut off in schools, streets and factories. Perhaps this suggested plan made Americans understand fully what Edison and his inventions meant to them. Electric power was too important to the country. Shutting off electricity even for a short time would have led to a complete confusion. That idea was impossible. So people decided to lower their lights. In this way they respected the man who had done more than anyone else to put the great force of electricity in his countrymen’s hands.\n\nAccording to the passage, why was the suggestion about turning off all lights not accepted?",
+      "variantlar": [
+        "Electric power wasn’t his invention at all.",
+        "Everybody wanted to respect Edison on their own.",
+        "The suggestion would have caused a confusion.",
+        "Not everyone wanted to respect Thomas Edison."
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Thomas Edison had more inventions than any other Americans. When he died in 1931, Americans thought how they could show their respect for him. One suggestion was that the whole country should turn off all lights for a minute or two. All electric power would be shut off in schools, streets and factories. Perhaps this suggested plan made Americans understand fully what Edison and his inventions meant to them. Electric power was too important to the country. Shutting off electricity even for a short time would have led to a complete confusion. That idea was impossible. So people decided to lower their lights. In this way they respected the man who had done more than anyone else to put the great force of electricity in his countrymen’s hands.\n\nAll of the following statements are TRUE, EXCEPT . . . .",
+      "variantlar": [
+        "Electric power was very vital for the country.",
+        "The country turned off all lights for a minute.",
+        "Thomas Edison had more inventions than other Americans.",
+        "Turning off all lights for a time was suggested."
+      ],
+      "javob": 1,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Dr.Norton was a scientist in biology. One day he met a sailor from an island. The sailor told Dr.Norton about a talking bird. Dr.Norton told his colleagues about it. No one believed the bird could talk. He tried to persuade them, but they laughed at him. Dr.Norton wanted to prove it. The next day he left for the island. The sailor he had met told him to look for a man named Jai. Dr.Norton finally reached the island where he met Jai. \"I can take you where it lives. It lives by the volcano,\" Jai said. A week later, they arrived at the volcano. Every day they looked for the bird, but they couldn’t find it which depressed them. He decided to go home. On the route back, he walked past some old houses. He heard someone say, \"Hello\". Dr.Norton looked up and saw a bird. He found a new type of bird in the end. Dr.Norton put the bird into a cage. Then he returned home. He proved his story.\n\nAccording to the passage, what is this story mainly about?",
+      "variantlar": [
+        "A guide who found a new island.",
+        "A sailor who learned biology.",
+        "A man who lived by the volcano.",
+        "A scholar who discovered a talking bird."
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Dr.Norton was a scientist in biology. One day he met a sailor from an island. The sailor told Dr.Norton about a talking bird. Dr.Norton told his colleagues about it. No one believed the bird could talk. He tried to persuade them, but they laughed at him. Dr.Norton wanted to prove it. The next day he left for the island. The sailor he had met told him to look for a man named Jai. Dr.Norton finally reached the island where he met Jai. \"I can take you where it lives. It lives by the volcano,\" Jai said. A week later, they arrived at the volcano. Every day they looked for the bird, but they couldn’t find it which depressed them. He decided to go home. On the route back, he walked past some old houses. He heard someone say, \"Hello\". Dr.Norton looked up and saw a bird. He found a new type of bird in the end. Dr.Norton put the bird into a cage. Then he returned home. He proved his story.\n\nAccording to the passage, why did Dr.Norton go to the island?",
+      "variantlar": [
+        "He wanted to see the volcano.",
+        "He wanted to discover some old houses.",
+        "He wanted to start a new life there.",
+        "He wanted to find a talking bird."
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Dr.Norton was a scientist in biology. One day he met a sailor from an island. The sailor told Dr.Norton about a talking bird. Dr.Norton told his colleagues about it. No one believed the bird could talk. He tried to persuade them, but they laughed at him. Dr.Norton wanted to prove it. The next day he left for the island. The sailor he had met told him to look for a man named Jai. Dr.Norton finally reached the island where he met Jai. \"I can take you where it lives. It lives by the volcano,\" Jai said. A week later, they arrived at the volcano. Every day they looked for the bird, but they couldn’t find it which depressed them. He decided to go home. On the route back, he walked past some old houses. He heard someone say, \"Hello\". Dr.Norton looked up and saw a bird. He found a new type of bird in the end. Dr.Norton put the bird into a cage. Then he returned home. He proved his story.\n\nAt the end of the story, we can conclude that . . . .",
+      "variantlar": [
+        "Jai didn’t like Dr.Norton and asked not to sell the bird",
+        "the bird was a proof to persuade Dr.Norton’s colleagues",
+        "the bird had never been caught even by Dr.Norton",
+        "finding the volcano was also a significant discovery"
+      ],
+      "javob": 1,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Dr.Norton was a scientist in biology. One day he met a sailor from an island. The sailor told Dr.Norton about a talking bird. Dr.Norton told his colleagues about it. No one believed the bird could talk. He tried to persuade them, but they laughed at him. Dr.Norton wanted to prove it. The next day he left for the island. The sailor he had met told him to look for a man named Jai. Dr.Norton finally reached the island where he met Jai. \"I can take you where it lives. It lives by the volcano,\" Jai said. A week later, they arrived at the volcano. Every day they looked for the bird, but they couldn’t find it which depressed them. He decided to go home. On the route back, he walked past some old houses. He heard someone say, \"Hello\". Dr.Norton looked up and saw a bird. He found a new type of bird in the end. Dr.Norton put the bird into a cage. Then he returned home. He proved his story.\n\nAccording to the passage, all of the following are TRUE, EXCEPT . . . .",
+      "variantlar": [
+        "Jai gave bread to a talking bird",
+        "Dr.Norton put the bird into a cage",
+        "The talking bird was near old houses",
+        "A sailor told Dr.Norton about the bird"
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Clothing is something we all should wear. Clothes are for keeping people warm or serving as protection from the strong burning sun. Certain clothes can be expensive, especially if they are made by a well-known brand or a famous designer. In most countries clothing is taxed, while food is not. Formal and smart clothing is often worn in times of celebration. Some jobs require people to wear a special uniform which should be worn by all employees. A pilot, a doctor or an air hostess may be required to wear a uniform so that people can easily recognize them. Other jobs are less strict and may allow people to wear simple clothes. Construction workers are usually asked to wear protective clothes, especially when the workplace is considered highly dangerous. People often choose to wear comfortable clothing inside their own houses. Old people are likely to wear baggy clothes, while young people often wear tighter clothing. Younger females often wear high heeled shoes while elderly people tend to wear more comfortable shoes which will allow them to walk easily.\n\nAccording to the passage, when can clothes be expensive?",
+      "variantlar": [
+        "When they aren’t sewn by a well-known brand.",
+        "When they are worn by pilots and air hostesses.",
+        "When they are from the supermarket.",
+        "When they are made by a known designer."
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Clothing is something we all should wear. Clothes are for keeping people warm or serving as protection from the strong burning sun. Certain clothes can be expensive, especially if they are made by a well-known brand or a famous designer. In most countries clothing is taxed, while food is not. Formal and smart clothing is often worn in times of celebration. Some jobs require people to wear a special uniform which should be worn by all employees. A pilot, a doctor or an air hostess may be required to wear a uniform so that people can easily recognize them. Other jobs are less strict and may allow people to wear simple clothes. Construction workers are usually asked to wear protective clothes, especially when the workplace is considered highly dangerous. People often choose to wear comfortable clothing inside their own houses. Old people are likely to wear baggy clothes, while young people often wear tighter clothing. Younger females often wear high heeled shoes while elderly people tend to wear more comfortable shoes which will allow them to walk easily.\n\nAccording to the passage, what type of clothing is worn during the celebration?",
+      "variantlar": [
+        "Formal",
+        "Comfortable",
+        "Protective",
+        "Special"
+      ],
+      "javob": 0,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Clothing is something we all should wear. Clothes are for keeping people warm or serving as protection from the strong burning sun. Certain clothes can be expensive, especially if they are made by a well-known brand or a famous designer. In most countries clothing is taxed, while food is not. Formal and smart clothing is often worn in times of celebration. Some jobs require people to wear a special uniform which should be worn by all employees. A pilot, a doctor or an air hostess may be required to wear a uniform so that people can easily recognize them. Other jobs are less strict and may allow people to wear simple clothes. Construction workers are usually asked to wear protective clothes, especially when the workplace is considered highly dangerous. People often choose to wear comfortable clothing inside their own houses. Old people are likely to wear baggy clothes, while young people often wear tighter clothing. Younger females often wear high heeled shoes while elderly people tend to wear more comfortable shoes which will allow them to walk easily.\n\nWhat kind of jobs requires people to wear protective clothing?",
+      "variantlar": [
+        "Doctors",
+        "Air hostesses",
+        "Pilots",
+        "Builders"
+      ],
+      "javob": 3,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Clothing is something we all should wear. Clothes are for keeping people warm or serving as protection from the strong burning sun. Certain clothes can be expensive, especially if they are made by a well-known brand or a famous designer. In most countries clothing is taxed, while food is not. Formal and smart clothing is often worn in times of celebration. Some jobs require people to wear a special uniform which should be worn by all employees. A pilot, a doctor or an air hostess may be required to wear a uniform so that people can easily recognize them. Other jobs are less strict and may allow people to wear simple clothes. Construction workers are usually asked to wear protective clothes, especially when the workplace is considered highly dangerous. People often choose to wear comfortable clothing inside their own houses. Old people are likely to wear baggy clothes, while young people often wear tighter clothing. Younger females often wear high heeled shoes while elderly people tend to wear more comfortable shoes which will allow them to walk easily.\n\nAccording to the passage, how do some young people usually like to wear their clothes?",
+      "variantlar": [
+        "comfortable",
+        "simple",
+        "tight",
+        "protective Сборник тестовых заданий 2019”: тр 1 19 – 64-стр 133 25 – 87-стр 95 тр 52 20 – 64-стр 134 26 – 87-стр 96 тр 14 21 – 64-стр 135 27 – 114-стр 93 тр 5 22 – 64-стр 136 28 – 114-стр 94 тр 4 23 – 87-стр 93 29 – 114-стр 95 тр 19 24 – 87-стр 94 30 – 114-стр 96"
+      ],
+      "javob": 2,
+      "manba": "2034419.pdf"
+    },
+    {
+      "savol": "Jane became . . . as she was growing up.",
+      "variantlar": [
+        "more and more beautifully",
+        "most and most beautiful",
+        "more and more beautiful",
+        "much and much beautifully"
+      ],
+      "javob": 2,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "You . . . wash those strawberries because I’ve already washed them.",
+      "variantlar": [
+        "needn’t",
+        "must",
+        "couldn’t",
+        "can"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The dentist asked the little boy, “How much chocolate do you eat every day?”.",
+      "variantlar": [
+        "The dentist asked the little boy how much chocolate he ate every day.",
+        "The dentist asked the little boy how much chocolate will he eat every day.",
+        "How much chocolate he eats every day asked the dentist to little boy.",
+        "The dentist asked the little boy how much chocolate he eat every day."
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "If the students . . . diaries, they wouldn’t forget their homework so often.",
+      "variantlar": [
+        "kept",
+        "will keep",
+        "have kept",
+        "keep"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "I’ve brought you . . . interesting books to read.",
+      "variantlar": [
+        "some",
+        "any",
+        "anything",
+        "something"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "He stood glancing . . . the picture for a long time.",
+      "variantlar": [
+        "for",
+        "at",
+        "to",
+        "after"
+      ],
+      "javob": 1,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The letter was so badly written that I could not make . . . what she was trying to say.",
+      "variantlar": [
+        "out",
+        "from",
+        "of",
+        "up"
+      ],
+      "javob": 3,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Mike went on . . . newspaper as if nothing had happened.",
+      "variantlar": [
+        "reading",
+        "to be read",
+        "read",
+        "to reading"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The book is on . . . table.",
+      "variantlar": [
+        "a",
+        "an",
+        "the",
+        "−"
+      ],
+      "javob": 2,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Jane wanted to know if . . .",
+      "variantlar": [
+        "I had met Lucy Dowson.",
+        "had I met Lucy Dowson?",
+        "had I met Lucy Dowson.",
+        "I had met Lucy Dowson?"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Your brother is very . . . . He can lend you money.",
+      "variantlar": [
+        "richly",
+        "richest",
+        "rich",
+        "richer"
+      ],
+      "javob": 2,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "If I . . . better, I would go to the cinema with you.",
+      "variantlar": [
+        "felt",
+        "would feel",
+        "will feel",
+        "fell"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "That’s the shop where you used to work, . . . ?",
+      "variantlar": [
+        "is that",
+        "isn’t that",
+        "isn’t it",
+        "is it"
+      ],
+      "javob": 2,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Aziz, I thought one packet of flour was enough, but it isn’t. Can you get . . . packet from a market?",
+      "variantlar": [
+        "the other",
+        "the others",
+        "others",
+        "another"
+      ],
+      "javob": 3,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "I . . . my foot playing tennis, but now I can walk.",
+      "variantlar": [
+        "has injured",
+        "injured",
+        "injure",
+        "was injuring"
+      ],
+      "javob": 1,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The main . . . of this meeting is to decide what we should do about the problem of noise.",
+      "variantlar": [
+        "habit",
+        "behaviour",
+        "device",
+        "purpose"
+      ],
+      "javob": 3,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": ". . . he going to be an economist?",
+      "variantlar": [
+        "Has",
+        "Is",
+        "Does",
+        "Will . as one of the largest land animals to have ever lived. compared it now, it would be a little longer than a and may have even been partly covered in feathers. ter with strong mouth and had up to 60 teeth. Some metres long. The T-rex was a carnivore, meat eater, w fast the T-rex could run, or if it could even run at n of a T-rex ever found. It was sold to a museum for or dinosaur bones."
+      ],
+      "javob": 1,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The Tyrannosaurus rex, also known as T-rex, was one of the largest land animals to have ever lived. The T-rex could grow to 12 metres in length. If we compared it now, it would be a little longer than a bus. It lived in what is now western North America and may have even been partly covered in feathers. The T-rex was a hungry meat eater and the best hunter with strong mouth and had up to 60 teeth. Some of these teeth could grow to be almost thirty centimetres long. The T-rex was a carnivore, meat eater, and hunted other dinosaurs. Scientists aren’t sure how fast the T-rex could run, or if it could even run at all. In 1990, a man found the most complete skeleton of a T-rex ever found. It was sold to a museum for eight million dollars, the highest amount ever paid for dinosaur bones.\n\nAccording to the passage, compared to a bus, the Tyrannosaurus rex was . . . .",
+      "variantlar": [
+        "longer",
+        "shorter",
+        "stronger",
+        "taller"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The Tyrannosaurus rex, also known as T-rex, was one of the largest land animals to have ever lived. The T-rex could grow to 12 metres in length. If we compared it now, it would be a little longer than a bus. It lived in what is now western North America and may have even been partly covered in feathers. The T-rex was a hungry meat eater and the best hunter with strong mouth and had up to 60 teeth. Some of these teeth could grow to be almost thirty centimetres long. The T-rex was a carnivore, meat eater, and hunted other dinosaurs. Scientists aren’t sure how fast the T-rex could run, or if it could even run at all. In 1990, a man found the most complete skeleton of a T-rex ever found. It was sold to a museum for eight million dollars, the highest amount ever paid for dinosaur bones.\n\nAccording to the passage, which is NOT true about the Tyrannosaurus rex?",
+      "variantlar": [
+        "Comparing to other animals, T-rex was too small.",
+        "Tyrannosaurus rex hunted and ate other dinosaurs.",
+        "The T-rex’s skeleton was sold for 8 000 000$.",
+        "Some of T-rex’s teeth were about thirty centimetres long."
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The Tyrannosaurus rex, also known as T-rex, was one of the largest land animals to have ever lived. The T-rex could grow to 12 metres in length. If we compared it now, it would be a little longer than a bus. It lived in what is now western North America and may have even been partly covered in feathers. The T-rex was a hungry meat eater and the best hunter with strong mouth and had up to 60 teeth. Some of these teeth could grow to be almost thirty centimetres long. The T-rex was a carnivore, meat eater, and hunted other dinosaurs. Scientists aren’t sure how fast the T-rex could run, or if it could even run at all. In 1990, a man found the most complete skeleton of a T-rex ever found. It was sold to a museum for eight million dollars, the highest amount ever paid for dinosaur bones.\n\nAccording to the passage, what are scientists not sure of?",
+      "variantlar": [
+        "Where the Tyrannosaurus rex lived.",
+        "If the Tyrannosaurus rex had 60 teeth.",
+        "If the Tyrannosaurus rex could run.",
+        "If the Tyrannosaurus rex ate plants."
+      ],
+      "javob": 2,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "The Tyrannosaurus rex, also known as T-rex, was one of the largest land animals to have ever lived. The T-rex could grow to 12 metres in length. If we compared it now, it would be a little longer than a bus. It lived in what is now western North America and may have even been partly covered in feathers. The T-rex was a hungry meat eater and the best hunter with strong mouth and had up to 60 teeth. Some of these teeth could grow to be almost thirty centimetres long. The T-rex was a carnivore, meat eater, and hunted other dinosaurs. Scientists aren’t sure how fast the T-rex could run, or if it could even run at all. In 1990, a man found the most complete skeleton of a T-rex ever found. It was sold to a museum for eight million dollars, the highest amount ever paid for dinosaur bones.\n\nAll of the following statements are TRUE, EXCEPT . . . .",
+      "variantlar": [
+        "The T-rex was a carnivore and hunted other dinosaurs",
+        "The T-rex may have been partly covered in feathers",
+        "The T-rex lived in what is now western North America",
+        "The T-rex was the worst hunter with more than 50 teeth"
+      ],
+      "javob": 3,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Lately, some people have been concerned that the explosion in text messaging among young people is having a negative effect on their literacy skills. However, a recent study at the department of communication and science at City University in London compared the spelling and punctuation of 11 and 12-year-old texters and non-texters, finding no significant differences between the two groups. It is important when texting to be fast and concise. This is to save on time and space. A non-texter who is unfamiliar with texting will feel lost when they see abbreviations, acronyms and emoticons. For texters, this ’language’ is easy to read and easy to write. The debate about effects of texting started a few years ago. Teachers began noticing examples of the harmful texting language in their students’ exam papers. One case, a 13-year-old Scottish girl who wrote an entire description of her summer holidays in text language, became famous. Her teacher sent a sample of the essay to a national newspaper and readers sent hundreds of letters giving their opinion.\n\nWhat is the passage mainly about?",
+      "variantlar": [
+        "Text messaging",
+        "Writing books",
+        "Essay writing",
+        "Language learning"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Lately, some people have been concerned that the explosion in text messaging among young people is having a negative effect on their literacy skills. However, a recent study at the department of communication and science at City University in London compared the spelling and punctuation of 11 and 12-year-old texters and non-texters, finding no significant differences between the two groups. It is important when texting to be fast and concise. This is to save on time and space. A non-texter who is unfamiliar with texting will feel lost when they see abbreviations, acronyms and emoticons. For texters, this ’language’ is easy to read and easy to write. The debate about effects of texting started a few years ago. Teachers began noticing examples of the harmful texting language in their students’ exam papers. One case, a 13-year-old Scottish girl who wrote an entire description of her summer holidays in text language, became famous. Her teacher sent a sample of the essay to a national newspaper and readers sent hundreds of letters giving their opinion.\n\nAccording to the passage, what is the disadvantage of texting for non-texters?",
+      "variantlar": [
+        "There is no significant differences between the two groups.",
+        "They wrote an entire description of their summer holidays.",
+        "This ’language’ is easy to read and easy to write for non-texters.",
+        "They feel lost when they see abbreviations and acronyms."
+      ],
+      "javob": 3,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Lately, some people have been concerned that the explosion in text messaging among young people is having a negative effect on their literacy skills. However, a recent study at the department of communication and science at City University in London compared the spelling and punctuation of 11 and 12-year-old texters and non-texters, finding no significant differences between the two groups. It is important when texting to be fast and concise. This is to save on time and space. A non-texter who is unfamiliar with texting will feel lost when they see abbreviations, acronyms and emoticons. For texters, this ’language’ is easy to read and easy to write. The debate about effects of texting started a few years ago. Teachers began noticing examples of the harmful texting language in their students’ exam papers. One case, a 13-year-old Scottish girl who wrote an entire description of her summer holidays in text language, became famous. Her teacher sent a sample of the essay to a national newspaper and readers sent hundreds of letters giving their opinion.\n\nThe word “space” is closest in meaning to . . .",
+      "variantlar": [
+        "place",
+        "world",
+        "universe",
+        "sky"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Lately, some people have been concerned that the explosion in text messaging among young people is having a negative effect on their literacy skills. However, a recent study at the department of communication and science at City University in London compared the spelling and punctuation of 11 and 12-year-old texters and non-texters, finding no significant differences between the two groups. It is important when texting to be fast and concise. This is to save on time and space. A non-texter who is unfamiliar with texting will feel lost when they see abbreviations, acronyms and emoticons. For texters, this ’language’ is easy to read and easy to write. The debate about effects of texting started a few years ago. Teachers began noticing examples of the harmful texting language in their students’ exam papers. One case, a 13-year-old Scottish girl who wrote an entire description of her summer holidays in text language, became famous. Her teacher sent a sample of the essay to a national newspaper and readers sent hundreds of letters giving their opinion.\n\nAll of the following statements are TRUE, EXCEPT . . .",
+      "variantlar": [
+        "It is important that texting should be fast and concise.",
+        "Teachers began noticing harmful texting language.",
+        "A Scottish girl sent some text to the newspaper.",
+        "A reader who is unfamiliar with texting will feel lost."
+      ],
+      "javob": 2,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Dear Manager, You know that I work for your company as a guide. It’s my job to make everything go well for the tourists. But something unpleasant happened last weekend. Last Saturday I met a group of tourists at the airport. I normally take our tourists to “The Sheraton Hotel”, but this time it was hosting an international conference. So I took them to another hotel “The Navruz Hotel”. I hadn’t used the service of “The Navruz Hotel” before and didn’t quite know what kind of service they had. When we arrived at the reception, they said the hotel was full and didn’t have any free room. Although I had booked rooms beforehand, the manager said that somebody phoned a day before and said that we wouldn’t need the rooms. The manager insisted it was I who made that phone call. I was very annoyed but the manager phoned other hotels and found rooms but in four different hotels. I don’t know who made that phone call. I hope you will understand and won’t blame me for what happened that day. Sincerely, Salima Anvarovna.\n\nAccording to the passage, Salima is writing to the manager because she wants to . . .",
+      "variantlar": [
+        "say that “The Navruz Hotel” had a good service.",
+        "say that what happened is not her fault.",
+        "speak about her work experience and hard life.",
+        "tell the manager how she was enjoying the job."
+      ],
+      "javob": 1,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Dear Manager, You know that I work for your company as a guide. It’s my job to make everything go well for the tourists. But something unpleasant happened last weekend. Last Saturday I met a group of tourists at the airport. I normally take our tourists to “The Sheraton Hotel”, but this time it was hosting an international conference. So I took them to another hotel “The Navruz Hotel”. I hadn’t used the service of “The Navruz Hotel” before and didn’t quite know what kind of service they had. When we arrived at the reception, they said the hotel was full and didn’t have any free room. Although I had booked rooms beforehand, the manager said that somebody phoned a day before and said that we wouldn’t need the rooms. The manager insisted it was I who made that phone call. I was very annoyed but the manager phoned other hotels and found rooms but in four different hotels. I don’t know who made that phone call. I hope you will understand and won’t blame me for what happened that day. Sincerely, Salima Anvarovna.\n\nAccording to the passage, “The Navruz Hotel” couldn’t receive the guests because . . . .",
+      "variantlar": [
+        "it had an international conference",
+        "there weren’t any free rooms",
+        "it was too late and they were hungry",
+        "the manager didn’t like the guide"
+      ],
+      "javob": 1,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Dear Manager, You know that I work for your company as a guide. It’s my job to make everything go well for the tourists. But something unpleasant happened last weekend. Last Saturday I met a group of tourists at the airport. I normally take our tourists to “The Sheraton Hotel”, but this time it was hosting an international conference. So I took them to another hotel “The Navruz Hotel”. I hadn’t used the service of “The Navruz Hotel” before and didn’t quite know what kind of service they had. When we arrived at the reception, they said the hotel was full and didn’t have any free room. Although I had booked rooms beforehand, the manager said that somebody phoned a day before and said that we wouldn’t need the rooms. The manager insisted it was I who made that phone call. I was very annoyed but the manager phoned other hotels and found rooms but in four different hotels. I don’t know who made that phone call. I hope you will understand and won’t blame me for what happened that day. Sincerely, Salima Anvarovna.\n\nAccording to the passage, who found the rooms for the tourists in the end?",
+      "variantlar": [
+        "The manager of “The Sheraton Hotel”.",
+        "The tourists themselves.",
+        "The guide herself.",
+        "The manager of “The Navruz Hotel”."
+      ],
+      "javob": 3,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "Dear Manager, You know that I work for your company as a guide. It’s my job to make everything go well for the tourists. But something unpleasant happened last weekend. Last Saturday I met a group of tourists at the airport. I normally take our tourists to “The Sheraton Hotel”, but this time it was hosting an international conference. So I took them to another hotel “The Navruz Hotel”. I hadn’t used the service of “The Navruz Hotel” before and didn’t quite know what kind of service they had. When we arrived at the reception, they said the hotel was full and didn’t have any free room. Although I had booked rooms beforehand, the manager said that somebody phoned a day before and said that we wouldn’t need the rooms. The manager insisted it was I who made that phone call. I was very annoyed but the manager phoned other hotels and found rooms but in four different hotels. I don’t know who made that phone call. I hope you will understand and won’t blame me for what happened that day. Sincerely, Salima Anvarovna.\n\nAccording to the passage, what is the writer trying to do in her letter?",
+      "variantlar": [
+        "argue",
+        "entertain",
+        "inquire",
+        "apologize Сборник тестовых заданий 2019”: тр 15 19 – 47-стр 17 25 – 75-стр 19 тр 20 20 – 47-стр 18 26 – 75-стр 20 тр 39 21 – 47-стр 19 27 – 108-стр 57 тр 39 22 – 47-стр 20 28 – 108-стр 58 тр 3 23 – 75-стр 17 29 – 108-стр 59 тр 9 24 – 75-стр 18 30 – 108-стр 60"
+      ],
+      "javob": 0,
+      "manba": "2034719.pdf"
+    },
+    {
+      "savol": "He said, “I saw a book here.”",
+      "variantlar": [
+        "He said that she had seen a book here.",
+        "He said that he had seen a book there.",
+        "He said that he saw a book here.",
+        "He said that she saw a book there."
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": ". . . is your mother? Is she feeling any better now?",
+      "variantlar": [
+        "Why",
+        "How",
+        "What",
+        "When"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "This armchair is . . . . You may sink in it.",
+      "variantlar": [
+        "softly",
+        "most soft",
+        "soft",
+        "more soft"
+      ],
+      "javob": 2,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Brian said that no other car could go . . . .",
+      "variantlar": [
+        "so fast like his car",
+        "as fast like his car",
+        "as fast as the car of him",
+        "as fast as his"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The Browns have got three . . ., two . . . and one . . . .",
+      "variantlar": [
+        "child/boy/girls",
+        "children/boys/girls",
+        "children/boys/girl",
+        "childs/boys/girl"
+      ],
+      "javob": 2,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Do you know the news? We . . . the exam!",
+      "variantlar": [
+        "passed",
+        "pass",
+        "have passed",
+        "had passed"
+      ],
+      "javob": 2,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The doctor persuaded the patient . . . in hospital for 3 more days.",
+      "variantlar": [
+        "stay",
+        "to stay",
+        "being stayed",
+        "staying"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "I haven’t heard . . . about him since we left school.",
+      "variantlar": [
+        "none",
+        "anything",
+        "nothing",
+        "any"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The guests came to the party . . . bus.",
+      "variantlar": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The dentist had to pull out two of my teeth, . . . was a real pity.",
+      "variantlar": [
+        "what",
+        "when",
+        "who",
+        "which"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "When the traffic lights are red, you . . . stop; when they are green, you . . . go.",
+      "variantlar": [
+        "couldn’t/didn’t have to",
+        "must/can",
+        "needn’t/must",
+        "can/aren’t able to"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The restaurant was very crowded . . . people last week.",
+      "variantlar": [
+        "on",
+        "at",
+        "in",
+        "with"
+      ],
+      "javob": 0,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Maria would understand the text if her teacher . . . the important sentences.",
+      "variantlar": [
+        "has marked",
+        "marked",
+        "marks",
+        "will mark"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "That is . . . cat.",
+      "variantlar": [
+        "−",
+        "these",
+        "an",
+        "a"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The two sides couldn’t reach an . . . after long hours of discussion.",
+      "variantlar": [
+        "agreement",
+        "assignment",
+        "excitement",
+        "entertainment"
+      ],
+      "javob": 0,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Mehmet . . . to the radio.",
+      "variantlar": [
+        "listen",
+        "is listening",
+        "was listened",
+        "have listened"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "She . . . the whole day if she hadn’t stayed up late last night.",
+      "variantlar": [
+        "hadn’t yawned",
+        "won’t have yawned",
+        "wouldn’t have yawned",
+        "hasn’t yawned"
+      ],
+      "javob": 2,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "− My brother is a member of the sports club. − . . . .",
+      "variantlar": [
+        "So I am",
+        "So my brother is",
+        "Neither are we",
+        "So are we . eaking records. It was the highest moneymaking film estimated that the film has earned over $361 million hest-earning film ever. The film had been helped by tten Tomatoes\" gave it a 97 per cent rating. It was The Los Angeles Times newspaper compared \"Black her\" took over Los Angeles. Black Panther is the first the leading role."
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The new superhero film \"Black Panther\" was breaking records. It was the highest moneymaking film ever for a February film. Disney, the movie’s maker, estimated that the film has earned over $361 million in its first three days. The opening was the fifth highest-earning film ever. The film had been helped by great reviews from critics. The film review site \"Rotten Tomatoes\" gave it a 97 per cent rating. It was very rare for any movie to get such a high score. The Los Angeles Times newspaper compared \"Black Panther\" to a \"Star Wars\" film. It said \"Black Panther\" took over Los Angeles. Black Panther is the first Marvel superhero film with an African-American in the leading role.\n\nWhat is the passage mainly about?",
+      "variantlar": [
+        "about a review of a film",
+        "about a famous newspaper",
+        "about a film website",
+        "about a new superhero"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The new superhero film \"Black Panther\" was breaking records. It was the highest moneymaking film ever for a February film. Disney, the movie’s maker, estimated that the film has earned over $361 million in its first three days. The opening was the fifth highest-earning film ever. The film had been helped by great reviews from critics. The film review site \"Rotten Tomatoes\" gave it a 97 per cent rating. It was very rare for any movie to get such a high score. The Los Angeles Times newspaper compared \"Black Panther\" to a \"Star Wars\" film. It said \"Black Panther\" took over Los Angeles. Black Panther is the first Marvel superhero film with an African-American in the leading role.\n\nAccording to the passage, what score did the website give Black Panther?",
+      "variantlar": [
+        "a low one",
+        "a bad one",
+        "a little one",
+        "a high one"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The new superhero film \"Black Panther\" was breaking records. It was the highest moneymaking film ever for a February film. Disney, the movie’s maker, estimated that the film has earned over $361 million in its first three days. The opening was the fifth highest-earning film ever. The film had been helped by great reviews from critics. The film review site \"Rotten Tomatoes\" gave it a 97 per cent rating. It was very rare for any movie to get such a high score. The Los Angeles Times newspaper compared \"Black Panther\" to a \"Star Wars\" film. It said \"Black Panther\" took over Los Angeles. Black Panther is the first Marvel superhero film with an African-American in the leading role.\n\nAll of the following statements are TRUE, EXCEPT . . .",
+      "variantlar": [
+        "The film got more than $361 million in its first three days.",
+        "The film gave itself a 97 per cent rating in first three days.",
+        "An African-American actor played the main role in the film.",
+        "The film was the highest moneymaking film in February."
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "The new superhero film \"Black Panther\" was breaking records. It was the highest moneymaking film ever for a February film. Disney, the movie’s maker, estimated that the film has earned over $361 million in its first three days. The opening was the fifth highest-earning film ever. The film had been helped by great reviews from critics. The film review site \"Rotten Tomatoes\" gave it a 97 per cent rating. It was very rare for any movie to get such a high score. The Los Angeles Times newspaper compared \"Black Panther\" to a \"Star Wars\" film. It said \"Black Panther\" took over Los Angeles. Black Panther is the first Marvel superhero film with an African-American in the leading role.\n\nAccording to the passage, what did the Los Angeles Times compare Black Panther to?",
+      "variantlar": [
+        "to another superhero",
+        "to another day",
+        "to another film",
+        "to another newspaper"
+      ],
+      "javob": 2,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Humans have always been fascinated by owls. Prehistoric people painted pictures of owls in caves. The ancient Romans thought that owls were signs of death and bad luck. But in ancient Greece, owls were connected with the idea of wisdom and good luck. The connection with wisdom still exists in English. The expression “a wise owl” is a clever person who knows a lot. Owls have very good hearing and eyesight. They can see very well during the day and at night. They are very good hunters. They are more successful hunters than hawks. But owls are much less intelligent than hawks. They are even less intelligent than pigeons. Hawks can be trained, which means that they can learn things. For example, they learn to hunt with their human trainer. They will come and land on the trainer’s arm when the trainer calls. But owls can’t learn to do any of these things. They are impossible to be trained. Owls look wise animals, but in reality they are not wise at all.\n\nWhat is the passage mainly about?",
+      "variantlar": [
+        "about a hunting ability of hawks.",
+        "about some information on owls",
+        "about the most intelligent birds",
+        "about prehistoric paintings"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Humans have always been fascinated by owls. Prehistoric people painted pictures of owls in caves. The ancient Romans thought that owls were signs of death and bad luck. But in ancient Greece, owls were connected with the idea of wisdom and good luck. The connection with wisdom still exists in English. The expression “a wise owl” is a clever person who knows a lot. Owls have very good hearing and eyesight. They can see very well during the day and at night. They are very good hunters. They are more successful hunters than hawks. But owls are much less intelligent than hawks. They are even less intelligent than pigeons. Hawks can be trained, which means that they can learn things. For example, they learn to hunt with their human trainer. They will come and land on the trainer’s arm when the trainer calls. But owls can’t learn to do any of these things. They are impossible to be trained. Owls look wise animals, but in reality they are not wise at all.\n\nAccording to the passage, what does the expression “a wise owl” mean?",
+      "variantlar": [
+        "a man with bad eyesight",
+        "a man with good hearing",
+        "a man who trains owls",
+        "a man who knows much"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Humans have always been fascinated by owls. Prehistoric people painted pictures of owls in caves. The ancient Romans thought that owls were signs of death and bad luck. But in ancient Greece, owls were connected with the idea of wisdom and good luck. The connection with wisdom still exists in English. The expression “a wise owl” is a clever person who knows a lot. Owls have very good hearing and eyesight. They can see very well during the day and at night. They are very good hunters. They are more successful hunters than hawks. But owls are much less intelligent than hawks. They are even less intelligent than pigeons. Hawks can be trained, which means that they can learn things. For example, they learn to hunt with their human trainer. They will come and land on the trainer’s arm when the trainer calls. But owls can’t learn to do any of these things. They are impossible to be trained. Owls look wise animals, but in reality they are not wise at all.\n\nAll of the following statements are FALSE, EXCEPT . . .",
+      "variantlar": [
+        "Owls are the most intelligent birds among other birds.",
+        "It’s not possible to teach owls to hunt with humans.",
+        "Owls are much more intelligent than pigeons and hawks.",
+        "Prehistoric people thought owls were signs of bad luck."
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "Humans have always been fascinated by owls. Prehistoric people painted pictures of owls in caves. The ancient Romans thought that owls were signs of death and bad luck. But in ancient Greece, owls were connected with the idea of wisdom and good luck. The connection with wisdom still exists in English. The expression “a wise owl” is a clever person who knows a lot. Owls have very good hearing and eyesight. They can see very well during the day and at night. They are very good hunters. They are more successful hunters than hawks. But owls are much less intelligent than hawks. They are even less intelligent than pigeons. Hawks can be trained, which means that they can learn things. For example, they learn to hunt with their human trainer. They will come and land on the trainer’s arm when the trainer calls. But owls can’t learn to do any of these things. They are impossible to be trained. Owls look wise animals, but in reality they are not wise at all.\n\nAccording to the passage, what birds can be trained to hunt with humans?",
+      "variantlar": [
+        "pigeons",
+        "sparrows",
+        "hawks",
+        "owls"
+      ],
+      "javob": 2,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "If the temperature drops low enough, the water in lakes begins to freeze. A thick layer of ice creates the right conditions for ice fishing. This popular winter sport is similar in many ways to regular fishing. Both sports require lures, small suspending objects that look like food to a fish, and hooks attached to a rope. And just like regular fishing, ice fishing requires skill and patience. It also provides an opportunity to talk to friends or to enjoy quiet time by yourself. However, ice fishing involves more work and equipment than regular fishing. To fish in water, you simply need a fishing stick, lure, and a good place. Ice fishing must be done on a layer of ice at least ten centimetres thick. Ice fishers use a drill to make a hole about twenty centimetres wide through the ice. Ice fishers also need special clothes, including a thick winter coat, a hat, and gloves. Many ice fishers build shelters to protect themselves from the cold. Some shelters even have ovens and satellite TVs. Shelters look like little huts.\n\nWhat are the similarities between ice fishing and regular fishing?",
+      "variantlar": [
+        "They both require a warm coat.",
+        "Both require skill and patience.",
+        "Both types of fishing use a drill.",
+        "They have nothing in common."
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "If the temperature drops low enough, the water in lakes begins to freeze. A thick layer of ice creates the right conditions for ice fishing. This popular winter sport is similar in many ways to regular fishing. Both sports require lures, small suspending objects that look like food to a fish, and hooks attached to a rope. And just like regular fishing, ice fishing requires skill and patience. It also provides an opportunity to talk to friends or to enjoy quiet time by yourself. However, ice fishing involves more work and equipment than regular fishing. To fish in water, you simply need a fishing stick, lure, and a good place. Ice fishing must be done on a layer of ice at least ten centimetres thick. Ice fishers use a drill to make a hole about twenty centimetres wide through the ice. Ice fishers also need special clothes, including a thick winter coat, a hat, and gloves. Many ice fishers build shelters to protect themselves from the cold. Some shelters even have ovens and satellite TVs. Shelters look like little huts.\n\nWhich is used in both types of fishing?",
+      "variantlar": [
+        "a drill",
+        "a lure",
+        "a TV",
+        "an oven"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "If the temperature drops low enough, the water in lakes begins to freeze. A thick layer of ice creates the right conditions for ice fishing. This popular winter sport is similar in many ways to regular fishing. Both sports require lures, small suspending objects that look like food to a fish, and hooks attached to a rope. And just like regular fishing, ice fishing requires skill and patience. It also provides an opportunity to talk to friends or to enjoy quiet time by yourself. However, ice fishing involves more work and equipment than regular fishing. To fish in water, you simply need a fishing stick, lure, and a good place. Ice fishing must be done on a layer of ice at least ten centimetres thick. Ice fishers use a drill to make a hole about twenty centimetres wide through the ice. Ice fishers also need special clothes, including a thick winter coat, a hat, and gloves. Many ice fishers build shelters to protect themselves from the cold. Some shelters even have ovens and satellite TVs. Shelters look like little huts.\n\nAccording to the passage, all statements are FALSE, EXCEPT . . . .",
+      "variantlar": [
+        "10-centimetre-thick ice is enough for regular fishing",
+        "You need clothes protecting from cold for ice fishing",
+        "You cannot have a talk during ice or regular fishing",
+        "Ice fishers catch more fish than regular fishers"
+      ],
+      "javob": 1,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "If the temperature drops low enough, the water in lakes begins to freeze. A thick layer of ice creates the right conditions for ice fishing. This popular winter sport is similar in many ways to regular fishing. Both sports require lures, small suspending objects that look like food to a fish, and hooks attached to a rope. And just like regular fishing, ice fishing requires skill and patience. It also provides an opportunity to talk to friends or to enjoy quiet time by yourself. However, ice fishing involves more work and equipment than regular fishing. To fish in water, you simply need a fishing stick, lure, and a good place. Ice fishing must be done on a layer of ice at least ten centimetres thick. Ice fishers use a drill to make a hole about twenty centimetres wide through the ice. Ice fishers also need special clothes, including a thick winter coat, a hat, and gloves. Many ice fishers build shelters to protect themselves from the cold. Some shelters even have ovens and satellite TVs. Shelters look like little huts.\n\nAccording to the passage, what are ice shelters most similar to?",
+      "variantlar": [
+        "ice layers",
+        "small palaces",
+        "fishing hooks",
+        "little houses Сборник тестовых заданий 2019”: тр 20 19 – 71-стр 189 25 – 97-стр 151 р 13 20 – 71-стр 190 26 – 97-стр 152 тр 13 21 – 71-стр 191 27 – 103-стр 29 тр 27 22 – 71-стр 192 28 – 103-стр 30 тр 50 23 – 97-стр 149 29 – 103-стр 31 тр 32 24 – 97-стр 150 30 – 103-стр 32"
+      ],
+      "javob": 3,
+      "manba": "2035619.pdf"
+    },
+    {
+      "savol": "These sentences are . . . . You should extend them.",
+      "variantlar": [
+        "shorter",
+        "shortly",
+        "shortest",
+        "short"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Do you always come to work . . . bike?",
+      "variantlar": [
+        "by",
+        "in",
+        "to",
+        "of"
+      ],
+      "javob": 0,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "My brother never lets me . . . in bed.",
+      "variantlar": [
+        "to read",
+        "read",
+        "to reading",
+        "reading"
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "− I’m going to visit my friend tomorrow. − . . . .",
+      "variantlar": [
+        "Nor did Peter",
+        "Neither are we",
+        "So am I",
+        "So does he"
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "The situation was hopeless. Nobody could do . . . to help.",
+      "variantlar": [
+        "nothing",
+        "anything",
+        "any",
+        "none"
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "If they had eaten breakfast earlier, they. . . so hungry now.",
+      "variantlar": [
+        "won’t be",
+        "hadn’t been",
+        "weren’t",
+        "wouldn’t be"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Jane . . . her house painted at the moment.",
+      "variantlar": [
+        "has had",
+        "is having",
+        "will have",
+        "has"
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "He promised, \"I will do it tomorrow\". He promised that . . . .",
+      "variantlar": [
+        "he would do it the next day",
+        "he does it tomorrow",
+        "he did it the next day",
+        "he will do it tomorrow"
+      ],
+      "javob": 0,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "He played well yesterday, . . . ?",
+      "variantlar": [
+        "didn’t he",
+        "had he",
+        "isn’t it",
+        "doesn’t he"
+      ],
+      "javob": 0,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Jane . . . pay the bill now. She may do it tomorrow.",
+      "variantlar": [
+        "needn’t",
+        "must",
+        "doesn’t need",
+        "doesn’t have"
+      ],
+      "javob": 0,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Egyptian mummies are more than . . . years old.",
+      "variantlar": [
+        "four thousands of",
+        "four thousand",
+        "the fourth thousand",
+        "four thousands"
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "No animal is as big . . . Blue Whale.",
+      "variantlar": [
+        "that",
+        "so",
+        "than",
+        "as"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Choose the right expression of the underlined words. The exam takes 1.5h to finish.",
+      "variantlar": [
+        "one point one half hour",
+        "one and a half hours",
+        "half an hour",
+        "one and a second hour"
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "He . . . a workman to bring his new TV set home.",
+      "variantlar": [
+        "evaluated",
+        "worked",
+        "concentrated",
+        "hired"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "He asked . . . his mother . . . money.",
+      "variantlar": [
+        "on/−",
+        "from/by",
+        "to/in",
+        "−/for"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "What would you do if you . . . your house keys?",
+      "variantlar": [
+        "have lost",
+        "lose",
+        "lost",
+        "would lose"
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "In 2006 Honda Motor Corporation presented the world with Z-1, a robot different from any other that . . . until then.",
+      "variantlar": [
+        "appeared",
+        "has appeared",
+        "have appeared",
+        "had appeared"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "That is the girl . . . brother came to see . . . .",
+      "variantlar": [
+        "that/we",
+        "what/us",
+        "whose/us",
+        "whom/its . ghbour Ali. Ali was a man with bad manners. The nside. \"That’s not mine,\" said Ali. \"Yes, it is,\" said had a baby.\" Ali was very pleased with having two him a pot again. Ali agreed, hoping that he would passed and Nasreddin had still not returned the pot. roperty. \"I am sorry,\" said Nasreddin. \"I can’t give ed Ali, \"how can a pot die?\" \"Well,\" said Nasreddin, had a baby.\""
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "One day Nasreddin borrowed a pot from his neighbour Ali. Ali was a man with bad manners. The next day he brought it back with another little pot inside. \"That’s not mine,\" said Ali. \"Yes, it is,\" said Nasreddin.\"While your pot was staying with me, it had a baby.\" Ali was very pleased with having two pots. A little time later Nasreddin asked Ali to lend him a pot again. Ali agreed, hoping that he would once again receive two pots in return. However, days passed and Nasreddin had still not returned the pot. Finally Ali lost patience and went to demand his property. \"I am sorry,\" said Nasreddin. \"I can’t give you back your pot, since it has died.\" \"Died!\" screamed Ali, \"how can a pot die?\" \"Well,\" said Nasreddin, \"You believed me when I told you that your pot had had a baby.\"\n\nAccording to the passage, how many times did Nasreddin borrow the pot?",
+      "variantlar": [
+        "once",
+        "three times",
+        "twice",
+        "four times"
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "One day Nasreddin borrowed a pot from his neighbour Ali. Ali was a man with bad manners. The next day he brought it back with another little pot inside. \"That’s not mine,\" said Ali. \"Yes, it is,\" said Nasreddin.\"While your pot was staying with me, it had a baby.\" Ali was very pleased with having two pots. A little time later Nasreddin asked Ali to lend him a pot again. Ali agreed, hoping that he would once again receive two pots in return. However, days passed and Nasreddin had still not returned the pot. Finally Ali lost patience and went to demand his property. \"I am sorry,\" said Nasreddin. \"I can’t give you back your pot, since it has died.\" \"Died!\" screamed Ali, \"how can a pot die?\" \"Well,\" said Nasreddin, \"You believed me when I told you that your pot had had a baby.\"\n\nAccording to the passage, how many pots did Nasreddin give back the first time?",
+      "variantlar": [
+        "Two pots",
+        "Three pots",
+        "Not any",
+        "One pot"
+      ],
+      "javob": 0,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "One day Nasreddin borrowed a pot from his neighbour Ali. Ali was a man with bad manners. The next day he brought it back with another little pot inside. \"That’s not mine,\" said Ali. \"Yes, it is,\" said Nasreddin.\"While your pot was staying with me, it had a baby.\" Ali was very pleased with having two pots. A little time later Nasreddin asked Ali to lend him a pot again. Ali agreed, hoping that he would once again receive two pots in return. However, days passed and Nasreddin had still not returned the pot. Finally Ali lost patience and went to demand his property. \"I am sorry,\" said Nasreddin. \"I can’t give you back your pot, since it has died.\" \"Died!\" screamed Ali, \"how can a pot die?\" \"Well,\" said Nasreddin, \"You believed me when I told you that your pot had had a baby.\"\n\nAccording to the passage, why was the neighbour happy to lend his pot for a second time?",
+      "variantlar": [
+        "He was very kind, noble and helpful man.",
+        "He hoped to receive four pots in return.",
+        "He wanted to help his best friend Nasreddin.",
+        "He thought he would have more pots."
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "One day Nasreddin borrowed a pot from his neighbour Ali. Ali was a man with bad manners. The next day he brought it back with another little pot inside. \"That’s not mine,\" said Ali. \"Yes, it is,\" said Nasreddin.\"While your pot was staying with me, it had a baby.\" Ali was very pleased with having two pots. A little time later Nasreddin asked Ali to lend him a pot again. Ali agreed, hoping that he would once again receive two pots in return. However, days passed and Nasreddin had still not returned the pot. Finally Ali lost patience and went to demand his property. \"I am sorry,\" said Nasreddin. \"I can’t give you back your pot, since it has died.\" \"Died!\" screamed Ali, \"how can a pot die?\" \"Well,\" said Nasreddin, \"You believed me when I told you that your pot had had a baby.\"\n\nAccording to the passage, how many pots did Nasreddin return the second time?",
+      "variantlar": [
+        "Two pots",
+        "One pot",
+        "None",
+        "Three pots"
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "In the year 221 BC, the first great emperor of China united the nation. He called himself Qin Shi Huang. He was a tireless ruler, but he trusted no one. Qin created a new capital city for China. Qin made thousands of his citizens work on his special projects. His most famous project is still visible today. He began to build the 5500-mile-long Great Wall of China. He even ordered the destruction of most of the books in the kingdom. Many scholars buried their books to save them. However, if the king’s servants found the buried or hidden books, the owners were killed. One of the emperor’s most secret projects was discovered in modern China. In 1974, a farmer accidentally fell into an underground tomb where he found an entire army standing in order. The army was made of terracotta, a kind of clay. The emperor had more than 8,000 of these clay figures in his tomb. Surprisingly, scientists believe that there are even more of these clay figures that have yet to be discovered.\n\nAccording to the passage, what can you infer from the description of the Great Wall of China?",
+      "variantlar": [
+        "Nobody died at the construction.",
+        "The wall was very long.",
+        "Workers liked to build the wall.",
+        "It was used as a cemetery."
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "In the year 221 BC, the first great emperor of China united the nation. He called himself Qin Shi Huang. He was a tireless ruler, but he trusted no one. Qin created a new capital city for China. Qin made thousands of his citizens work on his special projects. His most famous project is still visible today. He began to build the 5500-mile-long Great Wall of China. He even ordered the destruction of most of the books in the kingdom. Many scholars buried their books to save them. However, if the king’s servants found the buried or hidden books, the owners were killed. One of the emperor’s most secret projects was discovered in modern China. In 1974, a farmer accidentally fell into an underground tomb where he found an entire army standing in order. The army was made of terracotta, a kind of clay. The emperor had more than 8,000 of these clay figures in his tomb. Surprisingly, scientists believe that there are even more of these clay figures that have yet to be discovered.\n\nFrom the context of the passage, what is the best meaning of “citizens”?",
+      "variantlar": [
+        "kingdoms",
+        "projects",
+        "people",
+        "books"
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "In the year 221 BC, the first great emperor of China united the nation. He called himself Qin Shi Huang. He was a tireless ruler, but he trusted no one. Qin created a new capital city for China. Qin made thousands of his citizens work on his special projects. His most famous project is still visible today. He began to build the 5500-mile-long Great Wall of China. He even ordered the destruction of most of the books in the kingdom. Many scholars buried their books to save them. However, if the king’s servants found the buried or hidden books, the owners were killed. One of the emperor’s most secret projects was discovered in modern China. In 1974, a farmer accidentally fell into an underground tomb where he found an entire army standing in order. The army was made of terracotta, a kind of clay. The emperor had more than 8,000 of these clay figures in his tomb. Surprisingly, scientists believe that there are even more of these clay figures that have yet to be discovered.\n\nFrom the context of the passage, we can conclude that Qin Shi Huang . . . .",
+      "variantlar": [
+        "made more than eight hundred clay figures",
+        "began the construction of the long wall",
+        "trusted everyone who served him in his court",
+        "ordered all the books to be published"
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "In the year 221 BC, the first great emperor of China united the nation. He called himself Qin Shi Huang. He was a tireless ruler, but he trusted no one. Qin created a new capital city for China. Qin made thousands of his citizens work on his special projects. His most famous project is still visible today. He began to build the 5500-mile-long Great Wall of China. He even ordered the destruction of most of the books in the kingdom. Many scholars buried their books to save them. However, if the king’s servants found the buried or hidden books, the owners were killed. One of the emperor’s most secret projects was discovered in modern China. In 1974, a farmer accidentally fell into an underground tomb where he found an entire army standing in order. The army was made of terracotta, a kind of clay. The emperor had more than 8,000 of these clay figures in his tomb. Surprisingly, scientists believe that there are even more of these clay figures that have yet to be discovered.\n\nWhich word refers to a kind of clay?",
+      "variantlar": [
+        "tomb",
+        "underground",
+        "terracotta",
+        "figures"
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Archaeologists are scientists who study human life and cultures of the past. Some archaeologists work outside on field crews, digging and searching where people lived long ago. Field crews discover all kinds of things from the past, including findings, homes, roads, tools and even rubbish pits. Archaeologists often deal in certain areas of study. One kind of archaeologists, for example, studies the remaining parts of animals from sites where humans lived long ago. They want to know more about the animals which were raised for food, or kept as companions. Some archaeologists study remaining parts of ships. They look for evidence that explain why the ships sunk. The findings they find at the bottom of the ocean can reveal where people traveled, how they got there. Not all archaeologists work outdoors. Some work at museums, universities, or parks. They study the records that other archaeologists create and help preserve the findings that field crews dig up. These specialists not only discover secrets about life long ago, but they also help the public to understand those discoveries.\n\nAccording to the passage, what have all archaeologists in common?",
+      "variantlar": [
+        "They study only humans lived in the past.",
+        "They study various matters relating to the past.",
+        "They work only in museums or universities.",
+        "They study only plant and animal’s dead bodies."
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Archaeologists are scientists who study human life and cultures of the past. Some archaeologists work outside on field crews, digging and searching where people lived long ago. Field crews discover all kinds of things from the past, including findings, homes, roads, tools and even rubbish pits. Archaeologists often deal in certain areas of study. One kind of archaeologists, for example, studies the remaining parts of animals from sites where humans lived long ago. They want to know more about the animals which were raised for food, or kept as companions. Some archaeologists study remaining parts of ships. They look for evidence that explain why the ships sunk. The findings they find at the bottom of the ocean can reveal where people traveled, how they got there. Not all archaeologists work outdoors. Some work at museums, universities, or parks. They study the records that other archaeologists create and help preserve the findings that field crews dig up. These specialists not only discover secrets about life long ago, but they also help the public to understand those discoveries.\n\nWhich is true about archaeologists who discover findings and those who preserve findings?",
+      "variantlar": [
+        "Both types work underwater.",
+        "Neither is interested in rubbish pits.",
+        "They work in different places.",
+        "Both types teach the public."
+      ],
+      "javob": 2,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Archaeologists are scientists who study human life and cultures of the past. Some archaeologists work outside on field crews, digging and searching where people lived long ago. Field crews discover all kinds of things from the past, including findings, homes, roads, tools and even rubbish pits. Archaeologists often deal in certain areas of study. One kind of archaeologists, for example, studies the remaining parts of animals from sites where humans lived long ago. They want to know more about the animals which were raised for food, or kept as companions. Some archaeologists study remaining parts of ships. They look for evidence that explain why the ships sunk. The findings they find at the bottom of the ocean can reveal where people traveled, how they got there. Not all archaeologists work outdoors. Some work at museums, universities, or parks. They study the records that other archaeologists create and help preserve the findings that field crews dig up. These specialists not only discover secrets about life long ago, but they also help the public to understand those discoveries.\n\nHow are archaeologists who search in the oceans similar to those in the fields?",
+      "variantlar": [
+        "Both types of archaeologists work at museums.",
+        "Both types of archaeologists discover findings.",
+        "Both types of archaeologists preserve findings.",
+        "Both types of archaeologists work in the ocean."
+      ],
+      "javob": 1,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Archaeologists are scientists who study human life and cultures of the past. Some archaeologists work outside on field crews, digging and searching where people lived long ago. Field crews discover all kinds of things from the past, including findings, homes, roads, tools and even rubbish pits. Archaeologists often deal in certain areas of study. One kind of archaeologists, for example, studies the remaining parts of animals from sites where humans lived long ago. They want to know more about the animals which were raised for food, or kept as companions. Some archaeologists study remaining parts of ships. They look for evidence that explain why the ships sunk. The findings they find at the bottom of the ocean can reveal where people traveled, how they got there. Not all archaeologists work outdoors. Some work at museums, universities, or parks. They study the records that other archaeologists create and help preserve the findings that field crews dig up. These specialists not only discover secrets about life long ago, but they also help the public to understand those discoveries.\n\nWhich archaeologists would be most interested in ancient tools made from stone?",
+      "variantlar": [
+        "those who examine animal’s dead body",
+        "those who teach history at universities",
+        "those who look for findings in the oceans",
+        "those who look for findings at dig sites Сборник тестовых заданий 2019”: р 39 19 – 49-стр 33 25 – 77-стр 35 тр 23 20 – 49-стр 34 26 – 77-стр 36 тр 54 21 – 49-стр 35 27 – 103-стр 33 тр 25 22 – 49-стр 36 28 – 103-стр 34 тр 57 23 – 77-стр 33 29 – 104-стр 35 тр 42 24 – 77-стр 34 30 – 104-стр 36"
+      ],
+      "javob": 3,
+      "manba": "2035919.pdf"
+    },
+    {
+      "savol": "Do we have . . . food for ten people? If we don’t, let me know.",
+      "variantlar": [
+        "conscious",
+        "sufficient",
+        "efficient",
+        "dependent"
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Jamol knows how to take advantage . . . others.",
+      "variantlar": [
+        "in",
+        "of",
+        "with",
+        "on"
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "If I saw her again, I . . . to her.",
+      "variantlar": [
+        "don’t speak",
+        "won’t speak",
+        "didn’t speak",
+        "wouldn’t speak"
+      ],
+      "javob": 3,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "The famous scientist says that the sea is . . . unknown part of our planet.",
+      "variantlar": [
+        "the largest",
+        "the larger",
+        "the most large",
+        "the most largest"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "How many contracts . . . you make last month?",
+      "variantlar": [
+        "did",
+        "do",
+        "will",
+        "had"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "My father . . . me to school this week because we had an accident and our car is being repaired.",
+      "variantlar": [
+        "is driving",
+        "hadn’t driven",
+        "doesn’t drive",
+        "isn’t driving"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Choose the right expression of the underlined numeral. Electrical energy costs $0.12 per kilowatt-hour.",
+      "variantlar": [
+        "nought one and two cents",
+        "twelve dollars",
+        "nought point twelve dollar",
+        "twelve cents"
+      ],
+      "javob": 3,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "The shirt is not dirty. You . . . wash it.",
+      "variantlar": [
+        "needn’t",
+        "should",
+        "must",
+        "couldn’t"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "The man is very . . . . He should go on a diet.",
+      "variantlar": [
+        "fattest",
+        "fatly",
+        "fatter",
+        "fat"
+      ],
+      "javob": 3,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Mike would rather . . . Mary the truth.",
+      "variantlar": [
+        "tell",
+        "telling",
+        "to tell",
+        "told"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "If my father . . . time, he would help me to fix my bicycle.",
+      "variantlar": [
+        "had had",
+        "had",
+        "would have",
+        "will have"
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "The computer . . . I bought last week is already broken.",
+      "variantlar": [
+        "which",
+        "when",
+        "who",
+        "whom"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "− Are you going . . . for the weekend? − I don’t know. It depends . . . the weather.",
+      "variantlar": [
+        "about/for",
+        "away/on",
+        "into/at",
+        "−/to"
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "When Sitora was in her . . ., she left her city.",
+      "variantlar": [
+        "the twentieth",
+        "twentieth",
+        "twenties",
+        "a twenty"
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "− Janet’s bought this CD only because of the cover picture. − . . . .",
+      "variantlar": [
+        "So was Nelly",
+        "Neither did Ben",
+        "So has Alan",
+        "So did Mike"
+      ],
+      "javob": 3,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "He told,\"I am writing an email to my friend.\" He told me that . . . an email to his friend.",
+      "variantlar": [
+        "he was writing",
+        "he wrote",
+        "he is writing",
+        "he writes"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "You do have sugar in your coffee, . . . you?",
+      "variantlar": [
+        "don’t",
+        "haven’t",
+        "aren’t",
+        "isn’t"
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "There is . . . point in wasting time on this issue.",
+      "variantlar": [
+        "nobody",
+        "no",
+        "none",
+        "nothing . house, mending a hole on the roof. He had nearly y, he heard a voice below calling \"Hello!\". When he othes standing below. \"What do you want?\" asked e man. Nasreddin was annoyed, but he was a polite ed all the way down to the ground. \"What do you uld you give a little money for an old beggar?\" asked n he said, \"Come with me.\" He began climbing the to the top. When they were both sitting on the roof,"
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "One day, Nasreddin was up on the roof of his house, mending a hole on the roof. He had nearly finished, and he was pleased with his work. Suddenly, he heard a voice below calling \"Hello!\". When he looked down, Nasreddin saw an old man in dirty clothes standing below. \"What do you want?\" asked Nasreddin. \"Come down and I’ll tell you,\" called the man. Nasreddin was annoyed, but he was a polite man, so he put down his tools. Carefully, he climbed all the way down to the ground. \"What do you want?\" he asked, when he reached the ground. \"Could you give a little money for an old beggar?\" asked the old man. Nasreddin thought for a minute. Then he said, \"Come with me.\" He began climbing the ladder again. The old man followed him all the way to the top. When they were both sitting on the roof, Nasreddin turned to the beggar. \"No,\" he said.\n\nAccording to the passage, why was Nasreddin on the roof of the house?",
+      "variantlar": [
+        "He was fixing the roof of his house.",
+        "He was thinking about his life.",
+        "He was waiting for the old beggar.",
+        "He was looking at the view."
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "One day, Nasreddin was up on the roof of his house, mending a hole on the roof. He had nearly finished, and he was pleased with his work. Suddenly, he heard a voice below calling \"Hello!\". When he looked down, Nasreddin saw an old man in dirty clothes standing below. \"What do you want?\" asked Nasreddin. \"Come down and I’ll tell you,\" called the man. Nasreddin was annoyed, but he was a polite man, so he put down his tools. Carefully, he climbed all the way down to the ground. \"What do you want?\" he asked, when he reached the ground. \"Could you give a little money for an old beggar?\" asked the old man. Nasreddin thought for a minute. Then he said, \"Come with me.\" He began climbing the ladder again. The old man followed him all the way to the top. When they were both sitting on the roof, Nasreddin turned to the beggar. \"No,\" he said.\n\nAccording to the passage, why was Nasreddin angry?",
+      "variantlar": [
+        "He gave all his saved money to the beggar.",
+        "He knew that he couldn’t repair the roof himself.",
+        "The beggar made him go down for a question.",
+        "The beggar wasn’t pleased with Nasreddin’s work."
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "One day, Nasreddin was up on the roof of his house, mending a hole on the roof. He had nearly finished, and he was pleased with his work. Suddenly, he heard a voice below calling \"Hello!\". When he looked down, Nasreddin saw an old man in dirty clothes standing below. \"What do you want?\" asked Nasreddin. \"Come down and I’ll tell you,\" called the man. Nasreddin was annoyed, but he was a polite man, so he put down his tools. Carefully, he climbed all the way down to the ground. \"What do you want?\" he asked, when he reached the ground. \"Could you give a little money for an old beggar?\" asked the old man. Nasreddin thought for a minute. Then he said, \"Come with me.\" He began climbing the ladder again. The old man followed him all the way to the top. When they were both sitting on the roof, Nasreddin turned to the beggar. \"No,\" he said.\n\nAccording to the passage, why did Nasreddin go down the ladder?",
+      "variantlar": [
+        "He wanted to bring tools from down.",
+        "Because he wanted to drink some water.",
+        "Because the beggar asked him to do so.",
+        "He wanted to get away from his work."
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "One day, Nasreddin was up on the roof of his house, mending a hole on the roof. He had nearly finished, and he was pleased with his work. Suddenly, he heard a voice below calling \"Hello!\". When he looked down, Nasreddin saw an old man in dirty clothes standing below. \"What do you want?\" asked Nasreddin. \"Come down and I’ll tell you,\" called the man. Nasreddin was annoyed, but he was a polite man, so he put down his tools. Carefully, he climbed all the way down to the ground. \"What do you want?\" he asked, when he reached the ground. \"Could you give a little money for an old beggar?\" asked the old man. Nasreddin thought for a minute. Then he said, \"Come with me.\" He began climbing the ladder again. The old man followed him all the way to the top. When they were both sitting on the roof, Nasreddin turned to the beggar. \"No,\" he said.\n\nAccording to the passage, why did Nasreddin make the beggar climb up the ladder?",
+      "variantlar": [
+        "He wanted the beggar to help him fix the house roof.",
+        "He wanted to get his wallet on the roof and give him.",
+        "He wanted the beggar to do the same in return.",
+        "He wanted to show him the view from the roof."
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "A long time ago, ships were the only way for people to journey across the sea. So ships traveled both day and night. They sailed in all kinds of weather, too. It was easy to see when the sun lit the way. However, being in the sea at night or during a storm was dangerous. If the sailors were not careful, the ship could easily crash. So sailors depended on lighthouses. They were built in all places that could cause problems for a ship. Lighthouses were made of materials that could stand up to terrible storms. Every night and during storms, the keepers climbed up hundreds of stairs to the lantern room. They put whale oil into a large tube. They lit a rope-like cloth that stood up in the middle. The light burned in a tube just like fire on a candle. Later, lighthouse keepers burned different kinds of oils to make the light. Nowadays, electricity and light bulbs replaced the burning oil to make the actual light.\n\nAccording to the passage, when did the keepers burn the lights in lighthouses?",
+      "variantlar": [
+        "During the darkest nights.",
+        "Only during terrible storms.",
+        "During night and day.",
+        "During nights and storms."
+      ],
+      "javob": 3,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "A long time ago, ships were the only way for people to journey across the sea. So ships traveled both day and night. They sailed in all kinds of weather, too. It was easy to see when the sun lit the way. However, being in the sea at night or during a storm was dangerous. If the sailors were not careful, the ship could easily crash. So sailors depended on lighthouses. They were built in all places that could cause problems for a ship. Lighthouses were made of materials that could stand up to terrible storms. Every night and during storms, the keepers climbed up hundreds of stairs to the lantern room. They put whale oil into a large tube. They lit a rope-like cloth that stood up in the middle. The light burned in a tube just like fire on a candle. Later, lighthouse keepers burned different kinds of oils to make the light. Nowadays, electricity and light bulbs replaced the burning oil to make the actual light.\n\nAll of the following statements are TRUE, EXCEPT. . .",
+      "variantlar": [
+        "The sailors depended on lighthouses.",
+        "Today lighthouse keepers use whale oil.",
+        "The ships traveled both day and night.",
+        "Lighthouses could stand up to terrible storms."
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "A long time ago, ships were the only way for people to journey across the sea. So ships traveled both day and night. They sailed in all kinds of weather, too. It was easy to see when the sun lit the way. However, being in the sea at night or during a storm was dangerous. If the sailors were not careful, the ship could easily crash. So sailors depended on lighthouses. They were built in all places that could cause problems for a ship. Lighthouses were made of materials that could stand up to terrible storms. Every night and during storms, the keepers climbed up hundreds of stairs to the lantern room. They put whale oil into a large tube. They lit a rope-like cloth that stood up in the middle. The light burned in a tube just like fire on a candle. Later, lighthouse keepers burned different kinds of oils to make the light. Nowadays, electricity and light bulbs replaced the burning oil to make the actual light.\n\nAccording to passage, the light which the early keepers made was SIMILAR to a candle because . . . .",
+      "variantlar": [
+        "it used light bulbs",
+        "it made electricity",
+        "it was in a tube",
+        "it was made of glass"
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "A long time ago, ships were the only way for people to journey across the sea. So ships traveled both day and night. They sailed in all kinds of weather, too. It was easy to see when the sun lit the way. However, being in the sea at night or during a storm was dangerous. If the sailors were not careful, the ship could easily crash. So sailors depended on lighthouses. They were built in all places that could cause problems for a ship. Lighthouses were made of materials that could stand up to terrible storms. Every night and during storms, the keepers climbed up hundreds of stairs to the lantern room. They put whale oil into a large tube. They lit a rope-like cloth that stood up in the middle. The light burned in a tube just like fire on a candle. Later, lighthouse keepers burned different kinds of oils to make the light. Nowadays, electricity and light bulbs replaced the burning oil to make the actual light.\n\nAccording to the passage, what makes the light in lighthouses today?",
+      "variantlar": [
+        "whale oil and kinds of oils",
+        "electricity and light bulbs",
+        "rope-like cloth and woods",
+        "mirrors and glasses"
+      ],
+      "javob": 1,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Vampire bats may seem threatening, but these small animals aren’t as terrifying as their name suggests. In fact, they do not do harm to humans, but they can even help humans live longer. You may be surprised to hear that vampire bats don’t actually suck blood. Instead, they stick an animal with their two front teeth and lick the blood from the cut. A chemical in the bat’s saliva, liquid in the mouth, prevents blood from being thick. This allows the bat to feed without causing pain to its victim or even waking it up. The vampire bat takes only about two tablespoons of blood at a time. Vampire bats are sweet, gentle creatures that live together in groups. Like good neighbours, vampire bats are willing to share their meals with each other during hard times. It seems that these gentle creatures live for the good of the group. Scientists have studied ways to use the chemical in the saliva to break up thick blood in people who have had a heart attack. The very same saliva helped to save human lives.\n\nAccording to the passage, all statements are FALSE, EXCEPT . . . .",
+      "variantlar": [
+        "Vampire bats do not really suck blood.",
+        "Vampire bats should be feared and avoided.",
+        "Vampire bats are blood sucking creatures.",
+        "Vampire bats are very ugly creatures."
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Vampire bats may seem threatening, but these small animals aren’t as terrifying as their name suggests. In fact, they do not do harm to humans, but they can even help humans live longer. You may be surprised to hear that vampire bats don’t actually suck blood. Instead, they stick an animal with their two front teeth and lick the blood from the cut. A chemical in the bat’s saliva, liquid in the mouth, prevents blood from being thick. This allows the bat to feed without causing pain to its victim or even waking it up. The vampire bat takes only about two tablespoons of blood at a time. Vampire bats are sweet, gentle creatures that live together in groups. Like good neighbours, vampire bats are willing to share their meals with each other during hard times. It seems that these gentle creatures live for the good of the group. Scientists have studied ways to use the chemical in the saliva to break up thick blood in people who have had a heart attack. The very same saliva helped to save human lives.\n\nWhat opinion does the author of the passage have about vampire bats?",
+      "variantlar": [
+        "They are ugly.",
+        "They are harmful.",
+        "They are useful.",
+        "They are dangerous."
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Vampire bats may seem threatening, but these small animals aren’t as terrifying as their name suggests. In fact, they do not do harm to humans, but they can even help humans live longer. You may be surprised to hear that vampire bats don’t actually suck blood. Instead, they stick an animal with their two front teeth and lick the blood from the cut. A chemical in the bat’s saliva, liquid in the mouth, prevents blood from being thick. This allows the bat to feed without causing pain to its victim or even waking it up. The vampire bat takes only about two tablespoons of blood at a time. Vampire bats are sweet, gentle creatures that live together in groups. Like good neighbours, vampire bats are willing to share their meals with each other during hard times. It seems that these gentle creatures live for the good of the group. Scientists have studied ways to use the chemical in the saliva to break up thick blood in people who have had a heart attack. The very same saliva helped to save human lives.\n\nAccording to the passage, all statements are TRUE, EXCEPT . . . .",
+      "variantlar": [
+        "The bats do harm to people for they feed on blood.",
+        "The bat’s meal is about two tablespoons of blood.",
+        "Vampire bats are good neighbours living in the group.",
+        "Vampire bats are sweet and gentle creatures."
+      ],
+      "javob": 0,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "Vampire bats may seem threatening, but these small animals aren’t as terrifying as their name suggests. In fact, they do not do harm to humans, but they can even help humans live longer. You may be surprised to hear that vampire bats don’t actually suck blood. Instead, they stick an animal with their two front teeth and lick the blood from the cut. A chemical in the bat’s saliva, liquid in the mouth, prevents blood from being thick. This allows the bat to feed without causing pain to its victim or even waking it up. The vampire bat takes only about two tablespoons of blood at a time. Vampire bats are sweet, gentle creatures that live together in groups. Like good neighbours, vampire bats are willing to share their meals with each other during hard times. It seems that these gentle creatures live for the good of the group. Scientists have studied ways to use the chemical in the saliva to break up thick blood in people who have had a heart attack. The very same saliva helped to save human lives.\n\nHow can humans benefit from vampire bats?",
+      "variantlar": [
+        "Vampire bats are threatening and terrifying.",
+        "Vampire bats share food with the other bats.",
+        "Vampire bats have special chemicals in their saliva.",
+        "Vampire bats stick an animal with their teeth. Сборник тестовых заданий 2019”: тр 52 19 – 50-стр 37 25 – 85-стр 79 р 1 20 – 50-стр 38 26 – 85-стр 80 тр 52 21 – 50-стр 39 27 – 104-стр 37 тр 29 22 – 50-стр 40 28 – 104-стр 38 тр 8 23 – 85-стр 77 29 – 104-стр 39 тр 19 24 – 85-стр 78 30 – 104-стр 40"
+      ],
+      "javob": 2,
+      "manba": "2036219.pdf"
+    },
+    {
+      "savol": "“I went shopping yesterday”, said Tim",
+      "variantlar": [
+        "Tim said he had went shopping the previous day",
+        "Tim said he has gone shopping the previous day",
+        "Tim said he had gone shopping the previous day",
+        "Tim said he goes shopping the previous day"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Complete the sentence: She---(not to need) a babysitter for the baby on Sunday, if she (not to  \nask) to come by her boss that day.",
+      "variantlar": [
+        "wouldn’t have needed/ weren’t asked",
+        "wouldn’t need/ weren’t been asked",
+        "wouldn’t have needed/ hadn’t been asked",
+        "wouldn’t have needed/ hadn’t asked"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Find the “odd word” among the following words: passive- experienced- qualified-knowledgeable",
+      "variantlar": [
+        "Passive",
+        "Experienced",
+        "Qualified",
+        "Knowledgeable"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Find the antonym. Overcast-",
+      "variantlar": [
+        "cloudy",
+        "rainy",
+        "sunny",
+        "windy"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "That’s the reason …. he’s so popular.",
+      "variantlar": [
+        "where",
+        "why",
+        "which",
+        "what"
+      ],
+      "javob": 1,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. I want to work for Microsoft. I am going to …. for a programming job  \nat Microsoft.",
+      "variantlar": [
+        "questionnaire",
+        "apply",
+        "confirm",
+        "survey"
+      ],
+      "javob": 1,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Find the meaning of expression. Hit home=",
+      "variantlar": [
+        "A free drink",
+        "Information that is true but not pleasant or welcome",
+        "Become fully understood or fully felt",
+        "Something everyone knows"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "The theatre …. I first acted is something around here.",
+      "variantlar": [
+        "why",
+        "when",
+        "where",
+        "what"
+      ],
+      "javob": 3,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Find the correctly used modal verb.",
+      "variantlar": [
+        "That’s not Clara’s car. She must have borrowed it from her parents.",
+        "That’s not Clara’s car. She must has borrowed it from her parents.",
+        "That’s not Clara’s car. She can have borrowed it from her parents.",
+        "That’s not Clara’s car. She should have borrowed it from her parents."
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. At the moment the washing-up …. by my aunt.",
+      "variantlar": [
+        "Is being done",
+        "Does",
+        "Is do",
+        "Is doing"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. Our survey indicates that one in four children is …. at school.",
+      "variantlar": [
+        "Trained",
+        "Learnt",
+        "Bullied",
+        "Scared"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Where … he from? …. from Tashkent.",
+      "variantlar": [
+        "is/he’s",
+        "is/ his",
+        "are/you",
+        "are/they"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "One word in sentence does not fit the sentence. Which is it? Lopez collected /reflected/  \nobtained/ recorded some fascinating data.",
+      "variantlar": [
+        "Recorded",
+        "Obtained",
+        "Reflected",
+        "Collected"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Sixty percent of television viewers chose him as their _ actor.",
+      "variantlar": [
+        "favourite",
+        "preferred",
+        "favored",
+        "popular"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Thank you for the books. They will be ____ for my studies.",
+      "variantlar": [
+        "useful",
+        "harmful",
+        "tasteful",
+        "hopeful"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "She enjoys swimming and ____ at the beach.",
+      "variantlar": [
+        "sunbathing",
+        "eating",
+        "speaking",
+        "drinking"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. The pan was …. hot that I nearly dropped it.",
+      "variantlar": [
+        "too",
+        "such",
+        "so",
+        "very"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "“What do you want for supper?” “…….. , I don’t mind”",
+      "variantlar": [
+        "anything",
+        "nothing",
+        "something",
+        "everything"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. What … does the book fall into: comedy or tragedy?",
+      "variantlar": [
+        "genre",
+        "species",
+        "score",
+        "type"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. My aunt has not found a suitable job for her yet. She is temporarily  \na ….",
+      "variantlar": [
+        "worker",
+        "employer",
+        "employee",
+        "jobseeker"
+      ],
+      "javob": 3,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Match the beginning of sentence with the most appropriate ending. An extensive body of  \nliterature",
+      "variantlar": [
+        "An extensive body of literature body of the book; they are in the appendix.",
+        "An extensive body of literature exists on human to animal communication.",
+        "An extensive body of literature resource for the study of the poet’s life.",
+        "An extensive body of literature study, which focuses on metals only"
+      ],
+      "javob": 1,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct definition for “analyse”.",
+      "variantlar": [
+        "To study or examine something in detail",
+        "To decide how to do something",
+        "To make necessary",
+        "To share information"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "What do the abbreviation stand for? UNESCO",
+      "variantlar": [
+        "United Nations Empire Scientific and Cultural Organization",
+        "United Nations Educational Scientific and Cruelty Organization",
+        "United Nations Educational Society and Cultural Organization",
+        "United Nations Educational Scientific and Cultural Organization"
+      ],
+      "javob": 3,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "I went there ….. the party",
+      "variantlar": [
+        "In",
+        "For",
+        "On",
+        "At"
+      ],
+      "javob": 1,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Find the basic meaning of the used in discussing clothes expression. Dressy=",
+      "variantlar": [
+        "Suitable for formal occasions",
+        "Close-fitting, using little material",
+        "Clothes that are informal but clean, tidy and stylish",
+        "Wear less formal clothes"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "I learnt to ____ a bicycle when I was six years old.",
+      "variantlar": [
+        "ride",
+        "guide",
+        "conduct",
+        "drive"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Find the correct definition for “camp”",
+      "variantlar": [
+        "A large area covered chiefly with trees",
+        "Small dormitory",
+        "Place with temporary accommodation of hunts, tents",
+        "Living or growing in the natural environment"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. This soup is …. salty to eat.",
+      "variantlar": [
+        "enough",
+        "very",
+        "many",
+        "too"
+      ],
+      "javob": 3,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. These books …. the library, so you can take them for a while",
+      "variantlar": [
+        "Show off",
+        "Hand out",
+        "Leave behind",
+        "Belong to"
+      ],
+      "javob": 3,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "…. better trained, we might a larger profit.",
+      "variantlar": [
+        "Was our staff",
+        "Had been our staff",
+        "Were our staff",
+        "Having been our staff"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the right answer: I would prefer …. be an architect. She would rather …. be a designer.",
+      "variantlar": [
+        "To/to",
+        "To/-",
+        "-/-",
+        "-/to"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. “How … you … to drive?” (learn) “My father …. me”. (teach)",
+      "variantlar": [
+        "did/ learn/ taught",
+        "did/ learn/ teached",
+        "was/ learn/ taught",
+        "did/ learned/ teached"
+      ],
+      "javob": 0,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Complete the sentence with the correct passive form of the verb in bracket. When people ….  \n(arrest), they … (take) to the police station.",
+      "variantlar": [
+        "are be arrested/ are being taken",
+        "are arresting/ are taking",
+        "are arrest/ are take",
+        "are arrested/ are taken"
+      ],
+      "javob": 3,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Choose the correct answer. I was dreamin about my favourite band when the alarm clock …. off.",
+      "variantlar": [
+        "gone",
+        "goes",
+        "went",
+        "going"
+      ],
+      "javob": 2,
+      "manba": "mock 1.docx"
+    },
+    {
+      "savol": "Ann _ that she _ the visitor before.",
+      "variantlar": [
+        "thought / saw",
+        "thinks / sees",
+        "is thinking / sees",
+        "thought / had seen",
+        "have thought / had seen"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "As it _ dark we _ to go home.",
+      "variantlar": [
+        "gets / decided",
+        "would get / shall decide",
+        "had got / have decided",
+        "was getting / decided",
+        "will be getting / had decided"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He _ looking at her, wondering where he _ her",
+      "variantlar": [
+        "keep / see",
+        "kept / had seen",
+        "keeps / saw",
+        "had kept / had seen",
+        "being kept / would see"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "They _ to get married last month although they _ each other \nfor only six weeks.",
+      "variantlar": [
+        "decide / know",
+        "decided / know",
+        "decided / had known",
+        "decided / knew",
+        "decided / has known"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "_ the weather good when you _ tennis?",
+      "variantlar": [
+        "is / played",
+        "was / were playing",
+        "will be / played",
+        "is / will be playing",
+        "has been / will play"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "When he _ to the station the train already _ .",
+      "variantlar": [
+        "comes / left",
+        "came / leaves",
+        "came / had left",
+        "had come / left",
+        "has come / leaves"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Last Monday when I _ the house it _ heavily.",
+      "variantlar": [
+        "leave / rain",
+        "left / was raining",
+        "left / had rained",
+        "was leaving / rained",
+        "leave / rains"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Yesterday when Tom _ the lesson_ .",
+      "variantlar": [
+        "comes / already begins",
+        "came / had already begun",
+        "came / already began",
+        "will come / already begins",
+        "came / already begins"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I _ the call because I _ a shower.",
+      "variantlar": [
+        "didn’t answer / was taking",
+        "don’t answer / take",
+        "doesn’t answer / am taking",
+        "will not answer / take",
+        "am answering / am taking"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "After Mary _ the room, she _ the floor.",
+      "variantlar": [
+        "tidied up / washes",
+        "tidies up / has washed",
+        "has tidied up / washed",
+        "had tidied up / washed",
+        "is tidying up / washes"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Yesterday at this time when his hat _ he _ across the bridge.",
+      "variantlar": [
+        "blows off / is walking",
+        "blew off / had walked",
+        "has blown off / is walking",
+        "blew off / was walking",
+        "had blown off / walks"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He wanted me to go to the skating-rink together. \nAs he _ I _ my skates he ___ me his brother’s.",
+      "variantlar": [
+        "knows / broke / offer",
+        "knew / broke / offers",
+        "knew / had broken / offered",
+        "know / had broken / will offer",
+        "knew / has broken / offered"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Tom looked at his hands. He _ that those hands _ young and \nstrong before.",
+      "variantlar": [
+        "knew / was",
+        "know / are",
+        "had known / were",
+        "knew / be",
+        "knew / had been"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He _ us the firm _ wool since 1935.",
+      "variantlar": [
+        "told / had been exporting",
+        "tells / would export",
+        "said / is exporting",
+        "will be told / exports",
+        "told / has been exporting"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He didn’t _ well though he _ a hard day before.",
+      "variantlar": [
+        "slept / spent",
+        "sleep / spend",
+        "sleeping / had spent",
+        "sleep / had spent",
+        "slept / had spent"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He _ at the blackboard and _ that the English teacher ___ \nthe word “apple” there.",
+      "variantlar": [
+        "was looking / sees/wrote",
+        "looks / sees / had written",
+        "looked / saw / was writing",
+        "is looking / saw / writes",
+        "has looked / has seen / is writing"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Mr. Brown ___ to me 2 hours ago to return the book which he \n___ .",
+      "variantlar": [
+        "comes / borrows",
+        "came / had borrowed",
+        "will come / borrowed",
+        "came / borrowed",
+        "was coming / borrowed"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "No sooner he _ than he _ ill.",
+      "variantlar": [
+        "had arrived / falls",
+        "had arrived / fell",
+        "arrives / has fallen",
+        "arrived / will fall",
+        "is arriving / is falling"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I ___ my homework by 6 o’clock yesterday and when my mother \ncame home I ___ supper.",
+      "variantlar": [
+        "did / have",
+        "have done / had",
+        "had done / was having",
+        "was doing / had",
+        "do / have"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He said that he _ school and he _ to enter the academy.",
+      "variantlar": [
+        "finished / was going",
+        "has finished / is going",
+        "had finished / was going",
+        "finishes / are going",
+        "finish / was going"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "It _ dark and it _ .",
+      "variantlar": [
+        "is / are raining",
+        "was / was raining",
+        "are / was",
+        "were / were",
+        "were / was"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "The pupils _ the sentences yet, the teacher _ the blackboard.",
+      "variantlar": [
+        "has not written / will clean",
+        "had not written / cleaned",
+        "did not write / cleans",
+        "are not writing / clean",
+        "had not written / had cleaned"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Henry _ Puerto Rico before he _ to St. Thomas.",
+      "variantlar": [
+        "visited / had gone",
+        "had visited / went",
+        "was visiting / went",
+        "would visit / goes",
+        "visited / went"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "The company _ some new equipments before the strike _ .",
+      "variantlar": [
+        "have ordered / begin",
+        "had ordered / began",
+        "ordered / begins",
+        "is ordering / began",
+        "will order / had begun"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I _ he _ it interesting.",
+      "variantlar": [
+        "hoped / find",
+        "hoped / finds",
+        "hopes / would find",
+        "hoped / would find",
+        "will find / find"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Mark Twain _ that they _ about him.",
+      "variantlar": [
+        "understand / speaks",
+        "understands / speaks",
+        "will understand / spoke",
+        "understood / are speaking",
+        "understood / were speaking"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "On our way home we _ the problem if we could _ the fine \ncelebration of our mother’s birthday.",
+      "variantlar": [
+        "discussed / organized",
+        "were discussing / organize",
+        "had discussed / organize",
+        "have discussed / were organizing",
+        "discuss / organizes"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "The greater part of London ___ of wood, but after the great fire \nwider streets and brick houses ___ .",
+      "variantlar": [
+        "had been / were built",
+        "was / were built",
+        "is / have been built",
+        "are / are built",
+        "has been / is built"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "After my parents _ home my life _ better.",
+      "variantlar": [
+        "had returned / became",
+        "will return / become",
+        "return / have become",
+        "return / have become",
+        "return / would become"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Why _ you come yesterday? We _ a good time.",
+      "variantlar": [
+        "don’t / can have",
+        "didn’t / could have had",
+        "will / might have",
+        "doesn’t / will have",
+        "did not / shall have"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He_ even before I _ a finger on him.",
+      "variantlar": [
+        "screams / was laid",
+        "screamed / had laid",
+        "would scream / am laying",
+        "screams / laid",
+        "screamed / would lay"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I_ never_ to Cambridge, but I once ___ Oxford.",
+      "variantlar": [
+        "did / go / visit",
+        "have / been / visited",
+        "have / been / had visited",
+        "was / visiting / had been visiting",
+        "will / have gone / don’t visit"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "We _ to wait because the man _ .",
+      "variantlar": [
+        "told / was questioned",
+        "were told / questioned",
+        "were told / is questioned",
+        "told / was being questioned",
+        "were told / was being questioned"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "They didn’t know that he ___ from the University in 1990 and \nthen ___ abroad.",
+      "variantlar": [
+        "had graduated / is working",
+        "graduated / works",
+        "graduated / was working",
+        "was graduating / worked",
+        "had graduated / worked"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "We learned that he _ the office 5 minutes before he _ .",
+      "variantlar": [
+        "left / returned",
+        "had left / returned",
+        "would leave / returned",
+        "would have left / came",
+        "had left / had returned"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "- _ you _ him this week? \n- Yes, I ___ him on Sunday.",
+      "variantlar": [
+        "did / see / saw",
+        "did / see / have seen",
+        "have / seen / see",
+        "do / see / saw",
+        "have / seen / saw"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I ___ my interview with the vice-president when my daughter \n___ me.",
+      "variantlar": [
+        "had / were calling",
+        "was having / had called",
+        "have had / called",
+        "had / called",
+        "was having / called"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Ronald Reagan _ president for 8 years before he _ .",
+      "variantlar": [
+        "had been / has retired",
+        "had been / had retired",
+        "was / had retired",
+        "had been / retired",
+        "was / retired"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I went out of the house. It _ . It _ for two weeks.",
+      "variantlar": [
+        "rained / was raining",
+        "had rained / was raining",
+        "was raining / had been raining",
+        "had been raining / was raining",
+        "was raining / rained"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "After long consideration we ___ to the conclusion our behavior \n___ .",
+      "variantlar": [
+        "came / had been justified",
+        "came / will be justified",
+        "will come / would be justified",
+        "are coming / will justify",
+        "has come / are being justified"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "The plan _ for two hours when he _ .",
+      "variantlar": [
+        "had been discussed / came",
+        "is discussed / comes",
+        "will be discussed / come",
+        "has been discussed / comes",
+        "was discussed / would come"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Christopher Columbus didn’t know where he ___. When he landed \nhe didn’t know where he ___ when he got back to Spain he didn’t \nknow where he ___.",
+      "variantlar": [
+        "was sailing / was / had been",
+        "had sailed / was / was",
+        "is sailing / had been / has been",
+        "will be sailing / will be / will have been",
+        "would sail / hadn’t been / haven’t been"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "That day after Mr. Brown _ the letter he _ me to clarify some \ndetails.",
+      "variantlar": [
+        "has studied / phoned",
+        "studied / phoned",
+        "had studied / phoned",
+        "had studied / had phoned",
+        "studied / is phoning"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "When Christopher Columbus _ 14 he _ a sailor.",
+      "variantlar": [
+        "is / became",
+        "was / became",
+        "was / becomes",
+        "are / become",
+        "were / became"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "When Mr. Brown _ to the party all the guests _ at the table.",
+      "variantlar": [
+        "come / sat",
+        "came / are sitting",
+        "came / were sitting",
+        "comes / sit",
+        "came / had sat"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Nick _ he _ his homework by 4 o’clock.",
+      "variantlar": [
+        "say / has done",
+        "said / had done",
+        "says / do",
+        "said / does",
+        "said / has done"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "The American _ the question slowly so that we _",
+      "variantlar": [
+        "repeated / should understand",
+        "repeat / understood",
+        "repeats / would understand",
+        "repeated / understand",
+        "repeats / understands"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "My sister _ in Florida for one year when we _ to New York.",
+      "variantlar": [
+        "has lived / came",
+        "have lived / come",
+        "lived / come",
+        "had lived / came",
+        "live / came"
+      ],
+      "javob": 3,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He came to the writing table and ___ through the letters which \n___ for him.",
+      "variantlar": [
+        "look / was waiting",
+        "looked / were waiting",
+        "looks / has been waiting",
+        "looked / waiting",
+        "looks / are waiting"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Ann _ her work by 4 o’clock and _ shopping.",
+      "variantlar": [
+        "finished / went",
+        "finishes / will go",
+        "had finished / went",
+        "has finished / go",
+        "will finish / went"
+      ],
+      "javob": 2,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He _ he _ lunch an hour before.",
+      "variantlar": [
+        "say / had",
+        "said / would have",
+        "says / shall have",
+        "said / had",
+        "said / had had"
+      ],
+      "javob": 4,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "When we _ the station the train _ already ___ .",
+      "variantlar": [
+        "reach / has / left",
+        "reached / had / left",
+        "reach / was / leaving",
+        "shall reach / - / left",
+        "were reaching / were / leaving"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I knew that she ___ Miss Betsy, because I remembered how my \nmother ___ her.",
+      "variantlar": [
+        "was / had described",
+        "is / described",
+        "would be / had described",
+        "had been / described",
+        "has been / describes"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "She said that Bob _ as he _ research work.",
+      "variantlar": [
+        "was busy / was doing",
+        "was busy / had done",
+        "was busy / have done",
+        "was busy / would be doing",
+        "is busy / will be doing"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "He says he _ his friend whom he _ for many years.",
+      "variantlar": [
+        "meets / didn’t see",
+        "met / hadn’t seen",
+        "met / haven’t seen",
+        "will meet / sees",
+        "meet / doesn’t see"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "That day when we were in the restaurant each one ___ what he \n___ .",
+      "variantlar": [
+        "receive / orders",
+        "received / had ordered",
+        "is receiving / is ordering",
+        "will receive / would order",
+        "is received / is ordered"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "- What _ you _ here? \n- I ___ for my friend. \n- How long _ you _ for him? \n- For twenty minutes.",
+      "variantlar": [
+        "are / doing / am waiting / have / been waiting",
+        "do / do / am waiting / do / wait",
+        "are / doing / wait / have / been waiting",
+        "have / done / am waiting / are / waiting",
+        "are / doing / am waiting / are / waiting"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Julia has overslept again. She is going ___ late to her work. “I had \nbetter ___ a taxi” she thinks.",
+      "variantlar": [
+        "being / take",
+        "to be / take",
+        "be / to take",
+        "to be / to take",
+        "to be / taking"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "They _ just _ and ___ supper now.",
+      "variantlar": [
+        "have / come / are having",
+        "had / come / are having",
+        "have / come / is having",
+        "had / come / had",
+        "have / come / have"
+      ],
+      "javob": 1,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "I usually _ there by train but this week-end I _ by bus.",
+      "variantlar": [
+        "go / am going",
+        "went / go",
+        "go / go",
+        "go / are going",
+        "go / was going"
+      ],
+      "javob": 0,
+      "manba": "Aralash testlar.Zamonlar bo'yicha.pptx"
+    },
+    {
+      "savol": "Meat ...... kept in a refrigerator",
+      "variantlar": [
+        "must",
+        "must be",
+        "should",
+        "have to"
+      ],
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Do your parents have their own car?",
+      "variantlar": [
+        "yes, they have",
+        "yes, they has",
+        "they do",
+        "yes, they do"
+      ],
+      "javob": 3,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the silend sound in KNIFE",
+      "variantlar": [
+        "n",
+        "I",
+        "k",
+        "f"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the definition of the phrasal verb \" rip up \" .",
+      "variantlar": [
+        "tear into pieces",
+        "the reason for doing something",
+        "something for catching animals",
+        "allow something to fall"
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "These are at the end of a sentences",
+      "variantlar": [
+        "comas",
+        "apostrophes",
+        "full stops",
+        "quotation mark"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the odd word",
+      "variantlar": [
+        "teacher",
+        "model",
+        "actor",
+        "act"
+      ],
+      "javob": 3,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Could you hang _____a minute? I’ll be right back",
+      "variantlar": [
+        "up",
+        "in",
+        "on",
+        "out"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Does your mother work at school? There is a ______",
+      "variantlar": [
+        "Falling intonation",
+        "rising intonation",
+        "no intonation",
+        "both falling and rising intonation"
+      ],
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "I was …. at the news.It was …. .",
+      "variantlar": [
+        "surprising/surprising",
+        "surprised/surprising",
+        "surprising/surprised",
+        "surprised/surprised"
+      ],
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "She took her coat off and …. .",
+      "variantlar": [
+        "hung it up",
+        "went it off",
+        "hung it on",
+        "went it down"
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the compound noun which is maked NOUN+NOUN",
+      "variantlar": [
+        "beautiful girl",
+        "cycle tour",
+        "amazing story",
+        "cloudy sky"
+      ],
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the words with /ɒ/: sound",
+      "variantlar": [
+        "horrible, want, what",
+        "coffee, much, what",
+        "horrible, one, onion",
+        "want, onion, coffee"
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Let’s discuss this topic tomorrow, ……?",
+      "variantlar": [
+        "will we",
+        "shall we",
+        "do you",
+        "will you"
+      ],
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "If the dress ... so beautiful she ... buy it now when she is short of money.",
+      "variantlar": [
+        "was/would",
+        "weren’t/will",
+        "were not/wouldn’t",
+        "were/wouldn’t"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "1.Don’t worry if you don’t like what you put online – you can always change it later. 2. And family before you put your post online. 3.Remember, make sure people let you use their photos or information. 4. It’s a good plan to share your ideas with close friends. 5. It can sometimes be difficult to write your first blog post.",
+      "variantlar": [
+        "5, 4, 1, 2 3",
+        "5, 4, 2, 1, 3",
+        "5, 4, 2, 3, 1",
+        "4, 5, 2, 1, 3"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": ". Choose the word that doesn’t go with the word “honour”. Throughout the Middle Ages knives remained a symbol of honour and for this reason great importance was attached to their decoration.",
+      "variantlar": [
+        "dignity",
+        "glory",
+        "fame",
+        "shame"
+      ],
+      "javob": 3,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "In fashion, optical illusions are used to change our appearance. This dress was designed by the famous fashion designer, Alexander McQueen. But it wasn’t designed just to look good. The narrow black and white lines create an illusion, and the person _______ slimmer than they are. Several celebrities bought one.",
+      "variantlar": [
+        "appears",
+        "shows",
+        "tells",
+        "sees"
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "The club is for members only; you can’t go in . . . you are not a member.",
+      "variantlar": [
+        "if",
+        "unless",
+        "till",
+        "but"
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "The population of the world ___ very fast.",
+      "variantlar": [
+        "rise",
+        "rises",
+        "is rising",
+        "rose",
+        "is risen"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "How many diphthongs have in coin",
       "variantlar": [
         "1",
         "2",
-        "0,5",
-        "3"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "¹⁴C izotopi hosil qilgan uglerod(IV) oksidining molyar massasini (g/mol) aniqlang.",
-      "variantlar": [
-        "47",
-        "44",
-        "45",
-        "46"
-      ],
-      "javob": 3
-    },
-    {
-      "savol": "Ham kation, ham anion bo‘yicha gidrolizlanadigan tuzni aniqlang.",
-      "variantlar": [
-        "Al₂S₃",
-        "KNO₃",
-        "CuSO₄",
-        "Na₂SO₃"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Al₂S₃ dan tashqari yana qaysi tuzlar qatorida ham kation, ham anion bo‘yicha to‘liq gidroliz ketadi?",
-      "variantlar": [
-        "Na₂S",
-        "Al₂S₃",
-        "Ca(NO₃)₂",
-        "AlCl₃"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Atomli kristall panjaradagi moddalarni aniqlang:\n1. Mis; 2. Olmos; 3. Karborund; 4. Quruq muz; 5. Yod; 6. Galit; 7. Grafit; 8. Korund; 9. Qizil fosfor; 10. Gematit; 11. Oq fosfor; 12. Kvars.",
-      "variantlar": [
-        "2, 7, 9, 12",
-        "1, 2, 5, 8",
-        "4, 5, 10, 11",
-        "6, 7, 8, 9"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Massasi 41 g temir va xrom aralashmasiga xlorid kislota ta’sir ettirilganda 0,75 mol vodorod gazi ajraldi. Dastlabki aralashmadagi xromning massasini (g) toping (reaksiya to‘liq sodir bo‘lgan).",
-      "variantlar": [
-        "13",
-        "26",
-        "20,8",
-        "15,6"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "CH₂=CH–CH=CH₂ + 2 Br₂ → reaksiyasi natijasida hosil bo‘lgan moddani toping.",
-      "variantlar": [
-        "1,4-dibrombutan",
-        "2,3-dibrombutan",
-        "1,2,3,4-tetrabrombutan",
-        "2,2,3,3-tetrabrombutan"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "(MeOH)₂SO₄ tarkibli moddaning ekvivalenti 89 ga teng bo‘lsa, noma’lum metallni toping.",
-      "variantlar": [
-        "Ba",
-        "Ca",
-        "Mg",
-        "Fe"
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "Uglerod(II) oksid va vodoroddan metan sintez qilish reaksiyasida (CO + 3H₂ → CH₄ + H₂O) muvozanat konsentratsiyalari: [CO] = 0,3 mol/l, [H₂] = 0,8 mol/l, [CH₄] = 0,2 mol/l, [H₂O] = 0,2 mol/l bo‘lsa, CO va H₂ ning dastlabki konsentratsiyalarini (mol/l) aniqlang.",
-      "variantlar": [
-        "0,5; 1,4",
-        "0,5; 1,0",
-        "0,6; 1,8",
-        "0,1; 0,3"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Kimyoviy stakanda karbonat kislota eritmasi bor edi. Stakanga HCl eritmasidan solinsa, karbonat kislota eritmasining dissotsilanish darajasi ortadimi?",
-      "variantlar": [
-        "Ha, ortadi",
-        "Yo‘q, kamayadi",
-        "O‘zgarmaydi",
-        "Avval ortadi, keyin kamayadi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "36,5 g 20 % li HCl eritmasiga 13 g Zn ta’sir ettirildi, ajralib chiqqan gaz qizdirilgan CuO ustidan o‘tkazilganda hosil bo‘lgan qattiq qoldiq (mis) massasini (g) hisoblang.",
-      "variantlar": [
-        "12,8",
-        "6,4",
-        "13",
-        "6,5"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Spirt lampasi alangasining yuqori qismi qanday tuzilgan?",
-      "variantlar": [
-        "Chetlari xira, eng issiq qismi",
-        "Ravshan, issiq qismi",
-        "Juda xira, issiq bo‘lmagan qismi",
-        "Chetlari xira, issiq bo‘lmagan qismi"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "X₂Y₃ moddani molyar massasini aniqlang, agar XY tarkibli moddada protonlar soni yig‘indisi 33, X₂Y₃ da esa 74 bo‘lsa.",
-      "variantlar": [
-        "158",
-        "152",
-        "160",
-        "102"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "IV guruh elementining yuqori oksidi tarkibida 13,33 % kislorod bo‘lsa, elementni toping.",
-      "variantlar": [
-        "Sn",
-        "Si",
-        "Ge",
-        "Pb"
-      ],
-      "javob": 3
-    },
-    {
-      "savol": "3 M li CuSO₄ eritmasi elektroliz qilinganda eritma massasi 138 g ga kamaydi va 22,4 l (n.sh.) vodorod ajraldi. Dastlabki eritma hajmini (ml) aniqlang.",
-      "variantlar": [
-        "400",
-        "500",
-        "600",
-        "800"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "P₄S₇ + HNO₃ → H₃PO₄ + H₂SO₄ + NO₂ + H₂O oksidlanish-qaytarilish reaksiyasida barcha moddalar oldidagi koeffitsiyentlar yig‘indisini aniqlang.",
-      "variantlar": [
-        "153",
-        "91",
-        "63",
-        "154"
-      ],
-      "javob": 3
-    },
-    {
-      "savol": "Bir idishdagi eritmada K⁺, NO₃⁻, CrO₄²⁻, Ba²⁺ ionlari berilgan va ular reaksiyasi natijasida Ba²⁺ + CrO₄²⁻ → BaCrO₄↓ cho‘kma hosil qilgan. To‘liq ionli tenglamadagi ionlar koeffitsiyentlari yig‘indisini aniqlang.",
-      "variantlar": [
-        "10",
-        "11",
-        "12",
-        "13"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Sistemada bosim 2 marta oshirilganda qaysi reaksiya tezligi 16 marta ortadi? (Reaksiyalarni oddiy bosqichli deb hisoblang.)",
-      "variantlar": [
-        "H₂ + S = H₂S",
-        "N₂ + 3H₂ = 2NH₃",
-        "2H₂ + O₂ = 2H₂O",
-        "H₂ + Cl₂ = 2HCl"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Massasi 40 g bo‘lgan temir plastinka mis(II) sulfat eritmasiga tushirildi. Plastinka massasi 43 g ga yetganda, eritmaga necha gramm temir o‘tadi?",
-      "variantlar": [
-        "15",
-        "19",
-        "21",
+        "3",
         "4"
       ],
-      "javob": 2
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "Cr₂(SO₄)₃ + Cl₂ + KOH → K₂CrO₄ + KCl + K₂SO₄ + H₂O tenglamaning o‘ng tomonidagi moddalar koeffitsiyentlari yig‘indisini hisoblang.",
+      "savol": "Find the appropriate questions for the following answer The river is very wide and from the Hermitage you can look across at the Peter and Paul fortress or in the other direction you can see the University and other old buildings.",
       "variantlar": [
-        "3",
-        "4",
-        "17",
-        "19"
+        "What can you see at the fortress?",
+        "You can see universities and fortresses, can't",
+        "What is the sight from the Hermitage?",
+        "The Peter and Paul fortress is in the other direction, isn't it?"
       ],
-      "javob": 3
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "Qaysi olim sikloalkanlarni digaloid alkanlarga Zn ta’sir ettirib olgan?",
+      "savol": "Loch Ness is well known as the lake in which a monster is said to live. _____ Many people have claimed to have seen this monster and some have even taken pictures which are not really clear enough to be good evidence for scientists.",
       "variantlar": [
-        "Gustavson",
-        "Kolbe",
-        "Bertlo",
-        "Markovnikov"
+        "The lake is extremely deep and believed to be large enough to hide a huge animal in it.",
+        "The monster has disrupted many fishermen in the lake.",
+        "People around the lake have created the legend to attract tourists.",
+        "It is not possible to see' the monster easily."
       ],
-      "javob": 0
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "7,8 g noma’lum metall gidroksidi qizdirilganda 5,1 g metall oksidi hosil bo‘ldi. Noma’lum metallni aniqlang.",
+      "savol": "Many people who have to start the day early find it difficult to wake up properly. For some of them the solutions is very straightforward: they drink two cups of coffee and the feelings of the fatigue disappear. This is the effect of caffeine; one of a family of stimulants found not only in coffee but also in such drinks as tea, cola and cocoa. Taken in reasonable amounts, the stimulating chemical may help some people to work more efficiently. However, excessive quantities can cause several irritating, unhealthy side effects. Studies show, in fact, that more than two cups of coffee a day can cause unpleasant symptoms such as nervousness, irritability, stomach pain and insomnia. The passage suggests that it is inadvisable for one to _____.",
       "variantlar": [
-        "Co",
-        "Al",
-        "Fe",
-        "Ni"
+        "drink any tea, coffee or cocoa at all.",
+        "drink more than two cups of coffee a day.",
+        "start the day without a stimulant of some sort.",
+        "use any other stimulant but caffeine"
       ],
-      "javob": 1
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "Qaysi moddaning dissotsiyalanish darajasi eng yuqori?",
+      "savol": "Caffeine and other similar stimulants _____.",
       "variantlar": [
-        "Dixlorsirka kislota",
-        "Trixlorsirka kislota",
-        "Sirka kislota",
-        "Xlorsirka kislota"
+        "can produce certain unpleasant side effects, if large doses are taken.",
+        "are completely harmless.",
+        "always have a negative effect upon people.",
+        "actually never lead to improved work efficiency."
       ],
-      "javob": 1
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "Glukozani A.M. Butlerov usuli bo‘yicha olinishida tarkibida 90 mol sp² gibrid orbital saqlagan reagent (formaldegid) sarf bo‘ldi. Hosil bo‘lgan monosaxarid massasini (g) aniqlang.",
+      "savol": "The passage points out that many people begin the day with two cups of coffee _____.",
       "variantlar": [
-        "450",
-        "180",
-        "360",
-        "480"
+        "even when they don’t feel sleepy.",
+        "because by doing so they soon feel wide awake.",
+        "because there is less caffeine in coffee than in tea.",
+        "if they know the day ahead is likely to be an irritating one."
       ],
-      "javob": 0
+      "javob": 1,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "Neonga nisbatan zichligi 3 ga teng bo‘lgan gazning geliyga nisbatan zichligini toping.",
+      "savol": "I felt a sharp ________ when I put my hand in the boiling water.",
       "variantlar": [
-        "30",
-        "45",
-        "15",
-        "7,5"
+        "ache",
+        "harm",
+        "hurt",
+        "pain"
       ],
-      "javob": 2
+      "javob": 3,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "C₄H₉COOC₆H₁₃ moddasidan gidroliz natijasida qaysi spirtni olish mumkin?",
+      "savol": "We decided to ______ early to avoid the rush-hour traffic.",
       "variantlar": [
-        "etanol",
-        "geptanol",
-        "vinil spirt",
-        "geksanol"
+        "set down",
+        "set on",
+        "set back",
+        "set out"
       ],
-      "javob": 3
+      "javob": 3,
+      "manba": "Davomat O'quvchilarniki.docx"
     },
     {
-      "savol": "Molekulyar massasi 62500 g/mol bo‘lgan polivinilxloridning polimerlanish darajasini hisoblang.",
+      "savol": "The government wants people to set ______ their own businesses.",
       "variantlar": [
-        "1000",
-        "800",
-        "500",
-        "300"
+        "off",
+        "in",
+        "up",
+        "down"
       ],
-      "javob": 0
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the synonym of the underlined word. Why argue? There is no alternative; the president must approve the bill if Congress passes it.",
+      "variantlar": [
+        "admonish",
+        "criticize",
+        "endorse",
+        "condemn"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "River, valleys and coastal plains constitute approximately a third of the country.",
+      "variantlar": [
+        "more or less",
+        "decreasingly",
+        "minimally",
+        "precisely"
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "On the day of my first piano recital, I became more and more nervous. To help me calm down, my piano teacher told me to place several cabbages in the room where I practiced. I was so eager to get over my nerves that I was willing to try anything. For the next few hours, I played to an audience of cabbages. When the time of the recital finally arrived, I was still terribly nervous. My hands felt like ice. When I finally walked across the stage, I looked out into the dark audience. I could not see anyone! All those people out there could just as easily have been cabbages. As I sat down to play, my hands relaxed. Before I knew it, I had played all my pieces without a mistake. For the first time, the cabbage heads applauded. On the day of the recital the music teacher _____.",
+      "variantlar": [
+        "advised the writer to put cabbages in the room where he practiced and play for them.",
+        "warned the writer not to look at the audience.",
+        "had no patience with the writer because he was nervous too.",
+        "felt nearly as nervous about the recital as the writer did."
+      ],
+      "javob": 0,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "The writer stopped feeling nervous _____.",
+      "variantlar": [
+        "because he had practiced a great deal",
+        "when the audience began to applaud",
+        "before he walked onto the stage",
+        "when he found he couldn’t see the audience."
+      ],
+      "javob": 3,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "In the passage it is explained that _____.",
+      "variantlar": [
+        "the writer was always nervous on the day of a concert",
+        "the writer played to some cabbages because there was no real audience",
+        "the writer finally began to relax just before he began his recital",
+        "the room was so cold the writer’s hands felt like ice"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
+    },
+    {
+      "savol": "Find the odd word",
+      "variantlar": [
+        "tablet",
+        "computer",
+        "paper",
+        "keyboard"
+      ],
+      "javob": 2,
+      "manba": "Davomat O'quvchilarniki.docx"
     }
   ]
 }
