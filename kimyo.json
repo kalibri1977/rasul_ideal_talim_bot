@@ -1,0 +1,355 @@
+{
+  "nomi": "Geografiya",
+  "savollar": [
+    {
+      "savol": "Nechta materik mavjud?",
+      "variantlar": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Eng katta materik qaysi?",
+      "variantlar": [
+        "Afrika",
+        "Yevrosiyo",
+        "Shimoliy Amerika",
+        "Avstraliya"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston qaysi iqlim mintaqasida joylashgan?",
+      "variantlar": [
+        "Tropik",
+        "Ekvatorial",
+        "Mo''tadil (keskin kontinental)",
+        "Subarktik"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "O'zbekistonning asosiy ikkita daryosi qaysilar?",
+      "variantlar": [
+        "Nil va Amazonka",
+        "Amudaryo va Sirdaryo",
+        "Volga va Don",
+        "Dunay va Reyn"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Demografiya nimani o'rganadi?",
+      "variantlar": [
+        "Iqlimni",
+        "Aholi sonini va tarkibini",
+        "Tog' jinslarini",
+        "Dengiz oqimlarini"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Neft qanday resurs turiga kiradi?",
+      "variantlar": [
+        "Tiklanadigan",
+        "Tiklanmaydigan",
+        "Cheksiz",
+        "Sun'iy"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Eng katta okean qaysi?",
+      "variantlar": [
+        "Atlantika",
+        "Tinch okean",
+        "Hind okeani",
+        "Shimoliy Muz okeani"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "To'qimachilik korxonalari odatda qayerga yaqin joylashtiriladi?",
+      "variantlar": [
+        "Dengiz portlariga",
+        "Paxta yetishtiriladigan hududlarga",
+        "Tog' hududlariga",
+        "Cho'l hududlariga"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yer yuzasining necha foizini okeanlar egallaydi (taxminan)?",
+      "variantlar": [
+        "51%",
+        "61%",
+        "71%",
+        "81%"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Litosfera nima?",
+      "variantlar": [
+        "Yer yuzasidagi suv qobig'i",
+        "Yerning qattiq tosh qobig'i",
+        "Atmosferaning yuqori qatlami",
+        "Yer yadrosi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yer qobig'ining harakatlanuvchi bo'laklari qanday ataladi?",
+      "variantlar": [
+        "Vulqonlar",
+        "Litosfera plitalari",
+        "Daryolar",
+        "Muzliklar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Eng baland tog' tizmasi qaysi?",
+      "variantlar": [
+        "Alp tog'lari",
+        "Gimalay tog'lari",
+        "Ural tog'lari",
+        "Kavkaz tog'lari"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Gidrosfera nima?",
+      "variantlar": [
+        "Yerning suv qobig'i",
+        "Havo qobig'i",
+        "Tosh qobig'i",
+        "Tirik organizmlar qobig'i"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Dunyodagi eng chuqur ko'l qaysi?",
+      "variantlar": [
+        "Orol dengizi",
+        "Baykal ko'li",
+        "Viktoriya ko'li",
+        "Kaspiy dengizi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Dunyodagi eng katta ko'l (dengiz) qaysi?",
+      "variantlar": [
+        "Orol dengizi",
+        "Kaspiy dengizi",
+        "Baykal ko'li",
+        "O'rta dengiz"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Atmosfera nima?",
+      "variantlar": [
+        "Yerning havo qobig'i",
+        "Yerning suv qobig'i",
+        "Yerning tosh qobig'i",
+        "Kosmik fazo"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Atmosferaning asosiy gazlari qaysilar?",
+      "variantlar": [
+        "Kislorod va vodorod",
+        "Azot va kislorod",
+        "Karbonat angidrid va metan",
+        "Geliy va argon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Passatlar nima?",
+      "variantlar": [
+        "Doimiy esuvchi shamollar",
+        "Okean oqimlari",
+        "Tog' jinslari turi",
+        "Iqlim mintaqasi nomi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'zbekistonning maydoni taxminan qancha?",
+      "variantlar": [
+        "150 ming km²",
+        "448,9 ming km²",
+        "1 million km²",
+        "50 ming km²"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekiston necha ta viloyat va Qoraqalpog'iston Respublikasidan iborat?",
+      "variantlar": [
+        "10 ta viloyat",
+        "12 ta viloyat + QR + Toshkent shahri",
+        "5 ta viloyat",
+        "20 ta viloyat"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekistonda eng baland nuqta (tog' cho'qqisi) qaysi?",
+      "variantlar": [
+        "Xazrati Sulton",
+        "Adelunga cho'qqisi",
+        "Qo'ng'ur tog'",
+        "Chimyon"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Orol dengizining qurishiga asosiy sabab nima?",
+      "variantlar": [
+        "Faqat iqlim o'zgarishi",
+        "Sug'orish uchun daryo suvlarining haddan tashqari olinishi",
+        "Zilzilalar",
+        "Vulqon otilishi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Tuproq unumdorligi nimaga bog'liq?",
+      "variantlar": [
+        "Faqat rangiga",
+        "Gumus (chirindi) miqdoriga",
+        "Faqat haroratga",
+        "Faqat balandlikka"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Cho'l zonasida qanday o'simliklar ustun bo'ladi?",
+      "variantlar": [
+        "Namsevar o'simliklar",
+        "Qurg'oqchilikka chidamli o'simliklar (kserofitlar)",
+        "Faqat suv o'simliklari",
+        "Faqat daraxtlar"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Geografik kenglik nimani ko'rsatadi?",
+      "variantlar": [
+        "Ekvatordan shimol yoki janubga masofani",
+        "Grinvichdan sharq/g'arbga masofani",
+        "Dengiz sathidan balandlikni",
+        "Vaqt mintaqasini"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Geografik uzunlik nimani ko'rsatadi?",
+      "variantlar": [
+        "Ekvatordan masofani",
+        "Grinvich meridianidan sharq yoki g'arbga masofani",
+        "Balandlikni",
+        "Haroratni"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Vaqt mintaqalari nima asosida belgilangan?",
+      "variantlar": [
+        "Geografik kenglik",
+        "Geografik uzunlik (meridianlar)",
+        "Balandlik",
+        "Iqlim turi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Demografik portlash nima?",
+      "variantlar": [
+        "Aholi sonining keskin ko'payishi",
+        "Urush",
+        "Zilzila",
+        "Iqlim o'zgarishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Urbanizatsiya nima?",
+      "variantlar": [
+        "Qishloq aholisining ko'payishi",
+        "Shahar aholisi ulushining ortishi va shaharlarning rivojlanishi",
+        "Sanoatning yo'qolishi",
+        "Qishloq xo'jaligining rivojlanishi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yer yuzasidagi eng katta cho'l qaysi?",
+      "variantlar": [
+        "Qoraqum",
+        "Sahroi Kabir (Sahara)",
+        "Qizilqum",
+        "Gobi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "O'zbekistonda qaysi cho'l joylashgan?",
+      "variantlar": [
+        "Sahara",
+        "Qizilqum",
+        "Gobi",
+        "Atakama"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Global isish nimaga olib kelishi mumkin?",
+      "variantlar": [
+        "Muzliklarning erishi va okean sathining ko'tarilishi",
+        "Haroratning doimiy pasayishi",
+        "Hech qanday o'zgarish",
+        "Faqat yomg'irning kamayishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tabiiy ofatlarga nimalar kiradi?",
+      "variantlar": [
+        "Zilzila, sel, qurg'oqchilik",
+        "Faqat iqtisodiy inqiroz",
+        "Faqat urushlar",
+        "Faqat kasalliklar"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O'zbekistonda asosiy qishloq xo'jaligi ekini (an'anaviy) qaysi?",
+      "variantlar": [
+        "Bug'doy va paxta",
+        "Kofe",
+        "Kakao",
+        "Banan"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sanoatning qaysi turi xomashyo manbaiga yaqin joylashtiriladi (odatda)?",
+      "variantlar": [
+        "Mashinasozlik",
+        "Og'ir sanoat (metallurgiya)",
+        "Elektronika",
+        "Moda sanoati"
+      ],
+      "javob": 1
+    }
+  ]
+}
