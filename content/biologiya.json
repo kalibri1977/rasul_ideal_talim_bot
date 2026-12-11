@@ -1090,6 +1090,316 @@
         "2-raqam; chunki o'simliklar nitratni o'zlashtirib azotli organik birikma hosil qiladi."
       ],
       "javob": 1
+    },
+    {
+      "savol": "O‘simliklarda moddalar almashinuvidagi eng muhim jarayonlar – fotosintez va nafas olishdir. Quyidagi fikrlardan qaysi biri to‘g‘ri?",
+      "variantlar": [
+        "Fotosintez natijasida hosil bo‘lgan kislorod nafas olish jarayonida ishlatiladi",
+        "Fotosintez jarayonida hosil bo‘lgan barcha moddalar nafas olish jarayonida ham hosil bo‘ladi",
+        "Fotosintez zarur moddalar suv va karbonat angidrid nafas olish uchun ham asosiy modda hisoblanadi",
+        "Fotosintez natijasida hosil bo‘lgan moddalar miqdori ortishi nafas olish tezligini pasaytiradi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Umurtqalilar neyronlari boshqa hujayralardan qanday farq qiladi?",
+      "variantlar": [
+        "hujayra devoriga ega",
+        "mitoxondriyaga ega",
+        "dentritga ega",
+        "yadroga ega"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Makkajo‘xori xromatidalari sonini ekvatsion bo‘linish jarayonidagi to‘plamlari to‘g‘ri ketma-ketlikda berilgan javob variantini aniqlang.",
+      "variantlar": [
+        "10 → 10 → 10 → 20 → 10",
+        "20 → 20 → 20 → 10",
+        "20 → 20 → 40 → 20",
+        "20 → 40 → 40 → 40 → 20"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Bir hududda quyonlar va bo‘rilar soni hisoblanib, vaqt o‘tishi bilan qanday o‘zgarishi bashorat qilinmoqda. Bu hodisa ekologiyaning qaysi bo‘limida o‘rganiladi?",
+      "variantlar": [
+        "matematik ekologiya",
+        "ijtimoiy ekologiya",
+        "meteorologik ekologiya",
+        "landshaftlar ekologiyasi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Tropik hududning ma’lum bir arealining turli qismlarida olib borilgan tadqiqot davomida bitta turga mansub entomofil o‘simliklarning uchta populyatsiyasi (A, B, D) o‘rganildi. Ma’lumotlar diagrammada ifodalangan (A da gullayotgan o‘simliklar ~25%, gullar soni ~18, meva hosil bo‘lish foizi ~31%; B da gullayotgan ~33%, gullar ~22, meva ~18%; D da gullayotgan ~46%, gullar ~22, meva ~14%). Berilgan ma’lumotlarni tahlil qiling, ularning to‘g‘ri yoki noto‘g‘ri ekanligini aniqlang.\n1) A populyatsiyada mevalar foizining yuqori bo‘lishi iqlim sharoitlari optimal bo‘lishi bilan bog‘liq\n2) B populyatsiyadagi mevalar foizining kam bo‘lishi changlatuvchilar soni kamayishi bilan bog‘liq\n3) D populyatsiyadagi gullar soni meva hosil bo‘lish foiziga proporsional ravishda kamaygan",
+      "variantlar": [
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Grafikda turli vaqtlarda odamga berilgan antigenlarga bog‘liq ravishda uning qonidagi antitanachalar miqdorining vaqt o‘tishi bilan o‘zgarishi ko‘rsatilgan (0-kuni A antigen berilganda antitelolar ~10¹·⁴ gacha ko‘tariladi; 28-kuni A+B antigen berilganda A ga qarshi antitelolar 10⁴ gacha, B ga qarshi antitelolar ~10¹·³ gacha ko‘tariladi). Mulohazalarning to‘g‘ri yoki noto‘g‘ri ekanini aniqlang.\n1) Antitelolar faolligi yuqori bo‘lishi uchun antigenlarni qayta yuborish kerak;\n2) Antitelolar reaksiyasi kuchsizlanishi antigen birga kiritilishi bilan bog‘liq;\n3) B antigen birinchi marta kiritilganligi tufayli antitelolar faolligi past bo‘ladi.",
+      "variantlar": [
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Asosan suv muhitida oziqlanishga moslashgan hayvonning oyoqlari tanasini dast ko‘tarib turmasligi, orqa oyoqlari orasida parda tortilganligi va ikki yon tomondan siqilgan dum umurtqalari yordamida harakat qilishi ma’lum bo‘lsa, bu hayvonning tayanch-harakat organlariga berilgan to‘g‘ri ma’lumotni aniqlang.\na) qilichsimon qovurg‘alari muskullari uchun tayanch vazifasini bajaradi;\nb) qovurg‘alari to‘sh suyagiga birikib ko‘krak qafasini hosil qiladi;\nd) 8 ta harakatchan bo‘yin umurtqalari boshning harakatini ta’minlaydi;\ne) orqa oyoqlari kamarini uch juft chanoq suyaklar tashkil qiladi.",
+      "variantlar": [
+        "b, d",
+        "b, e",
+        "a, b",
+        "d, e"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Karam o‘simligida bir qator o‘zaro mos kelmaydigan allellar mavjud. Diploid o‘simlikning urug‘chidagi allellar bilan gulchangi naychasining allellari bir xil bo‘lsa, u holda spermiylar murtak xaltasigacha yetib bormaydi. Ushbu o‘simlikda o‘z-o‘ziga mos kelmaydigan 4 ta allellar mavjud, bular: S₁, S₂, S₃, S₄. Urug‘chi genotipi S₁S₄, changchi genotipi S₃S₄ o‘simliklar chatishtirilsa, urug‘lardagi murtak va endospermlarning genotiplari to‘g‘ri berilgan javobni aniqlang.",
+      "variantlar": [
+        "murtak S₁S₃, endosperm S₁S₁S₃",
+        "murtak S₁S₃, endosperm S₃S₃S₄",
+        "murtak S₃S₄, endosperm S₁S₄S₄",
+        "murtak S₁S₄, endosperm S₃S₃S₄"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "O‘rganilayotgan hujayrada umumiy membrana bilan o‘ralgan, ichida parchalanayotgan mitoxondriyalar va kanalchalar joylashgan yirik pufakcha aniqlandi. Ushbu tuzilma hujayraning qaysi tarkibiy qismiga tegishli va u qaysi mikroskop yordamida kuzatilgan?",
+      "variantlar": [
+        "lizosoma; yorug‘lik mikroskop",
+        "lizosoma; elektron mikroskop",
+        "endoplazmatik to‘r; yorug‘lik mikroskop",
+        "golji majmuasi; elektron mikroskop"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Xitoy primulasi gulining ustunchasi va og‘izchasi rangini belgilovchi genlar bitta xromosomada joylashgan. Gul ustunchasining qisqaligi uzunligi ustidan, yashil rangi qizil rangi ustidan dominantlik qiladi. Tajribada digeterozigotali (dominant allellar bir xromosomada, retsessiv allellar boshqa xromosomada) ustunchasi qisqa, yashil rangli va ustunchasi uzun, qizil o‘simlik chatishtirilganda 600 ta o‘simlik olinsa, krossoverlar ulushi 16 foizni tashkil etishi ma’lum bo‘lsa, F₁ da bu belgining irsiylanishiga oid to‘g‘ri ma’lumotlarni aniqlang.\n1) yashil ustunchali o‘simliklar 300 ta\n2) dominant belgiga ega nokrossoverlar 504 ta\n3) retsessiv belgiga ega o‘simliklar 300 ta\n4) retsessiv belgiga ega nokrossoverlar 252 ta",
+      "variantlar": [
+        "3, 4",
+        "2, 3",
+        "1, 4",
+        "1, 3"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Rasmda ko‘rsatilgan bosh miya qismlarini (1 – o‘rta miya, 2 – varoliy ko‘prigi) ularning asosiy funksiyalari bilan to‘g‘ri moslashtirilgan javob variantini tanlang.\na) eshitish reflekslarini boshqaradi;\nb) ongli faoliyat va xotirani boshqaradi;\nd) ko‘z soqqasi harakatlanishida ishtirok etadi;\ne) gormonal tizimni boshqaradi.",
+      "variantlar": [
+        "1 – a, 2 – d",
+        "1 – b; 2 – d",
+        "1 – e, 2 – b",
+        "1 – d, 2 – b"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Ovlanadigan baliqlarning ikki model populyatsiyasi tahlil qilinmoqda. Qishki hisob-kitoblar natijasida birinchi populyatsiya 820 ta, ikkinchi populyatsiya esa 460 ta ekanligi aniqlangan. Baliqchilik instituti tahlil asosida kelgusi yil uchun birinchi populyatsiyadan 260 ta baliqni ovlash uchun ruxsatnoma berishni, ikkinchi populyatsiya bo‘yicha esa ovni umuman o‘tkazmaslikni rejalashtirgan.\nDemografik ko‘rsatkichlar:\n1-populyatsiya: Tug‘ilish 380, O‘lim 410, Immigratsiya 20, Emigratsiya 58\n2-populyatsiya: Tug‘ilish 262, O‘lim 210, Immigratsiya 60, Emigratsiya 20\nChiqarilgan qarorning ijrosi tahlil qilingach, populyatsiya sonidagi yuz beradigan o‘zgarishlar oqibati to‘g‘ri yoki noto‘g‘ri ekanligini aniqlang.\n1) 1- populyatsiyada ov vaqtincha to‘xtatilishi kerak, chunki 40 foizga kamaygan\n2) 1- populyatsiyada baliqlar 8 foizga kamayadi, ov sonini kamaytirish kerak\n3) 2- populyatsiya uchun qaror to‘g‘ri chiqarilgan, baliqlar 20 %ga ortgan",
+      "variantlar": [
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Layma kasalligi Borrelia bakteriyasi sababli yuzaga keladigan, kanalar orqali yuqadigan infeksion kasallikdir. Boshoqli ekinlar ko‘p o‘sadigan hududlarda ushbu kasallikning tarqalish ehtimoli yuqori. Berilgan ma’lumotlar asosida bu holatni ekologik zanjir asosida izohlashga doir ma’lumotlar to‘g‘ri yoki noto‘g‘ri ekanligini aniqlang.\n1. Boshoqli ekinlar kemiruvchilar uchun oziqa manbai bo‘lib, ular sonining ortishiga olib keladi.\n2. Boshoqli ekinlar odamlar uchun asosiy ozuqa bo‘lgani sababli, oziqa zanjiri orqali yuqadi.\n3. Kanalar sonining ortishi odamlar orasida Layma kasalligi tarqalish ehtimolini oshiradi.",
+      "variantlar": [
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Quyidagilardan qaysi biri makroevolyutsiya jarayoniga mos?",
+      "variantlar": [
+        "Sudralib yuruvchilardan sutemizuvchilarning kelib chiqishi",
+        "Antibiotikka chidamli bakteriyalarning paydo bo‘lishi",
+        "Sho‘r suvda yashovchi baliqlarning turli rangda bo‘lishi",
+        "Odam ko‘z ranglarining turlicha bo‘lishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sigir zotlarida shoxsizlik belgisi dominant gen bilan boshqariladi (A), shoxli bo‘lish esa retsessiv (a). Shajarada qoraytirilgan shakllar shoxsiz individlarni bildiradi: I-1 va I-2 shoxsiz, ularning farzandi II-2 shoxli, II-3 shoxsiz; II-1 (shoxsiz) × II-2 (shoxli) → III-1 (shoxsiz); II-3 (shoxsiz) × II-4 (shoxsiz) → III-2 (shoxsiz). Shajarada II-1 va II-4 retsessiv genga ega emasligi ma’lum. Agar mutatsiyalar yuz berishi hisobga olinmasa, naslchilik samaradorligini oshirish uchun qaysi qoramol zotlaridan nasl olishda foydalanish ehtimoli yuqori bo‘ladi?",
+      "variantlar": [
+        "II 1 va III 1 qoramollar",
+        "III 1 va III 2 qoramollar",
+        "I 1 va I 2 qoramollar",
+        "II 1 va II 4 qoramollar"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "O‘simliklarni qalamchalardan ko‘paytirish keng qo‘llaniladi. Yosh gulchi qalamchalarni bir necha soat auksinli eritmaga solib qo‘ydi, keyin toza suvda chayib, nam tuproqqa ekdi. Qalamchalarni auksinli eritmaga solish qanday ahamiyatga ega ekanligi berilgan to‘g‘ri ma’lumotlarni aniqlang.\n1) qo‘shimcha ildizlar hosil bo‘lishi tezlashadi;\n2) asosiy ildizlar rivojlanishi tezlashadi;\n3) hosil qiluvchi to‘qimalar bo‘linishi tezlashadi;\n4) gul va mevalar pishishi tezlashadi.",
+      "variantlar": [
+        "1, 4",
+        "2, 4",
+        "1, 3",
+        "1, 2"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Olimlar Orolbo‘yi hududida ekologik muhit buzilishi natijasida hayvonot dunyosi va aholining hayot tarzida yuz bergan o‘zgarishlarni o‘rgandilar. Bu jarayon ekologiyaning qaysi bo‘limida o‘rganiladi?",
+      "variantlar": [
+        "eksperimental ekologiya",
+        "sanoat ekologiyasi",
+        "landshaftlar ekologiyasi",
+        "ijtimoiy ekologiya"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Himoya vositasi sifatida kaktuslarda bargning tikanga aylanishi qanday moslanish xiliga kiradi?",
+      "variantlar": [
+        "morfologik",
+        "etologik",
+        "biokimyoviy",
+        "fiziologik"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Jadvalda oqsil biosintezi va unda ishtirok etgan tuzilmalar tarkibi berilgan. Matrisa vazifasini DNKning ikkinchi zanjiri bajarganligi ma’lum bo‘lsa, raqamlar o‘rnida tuzilmalar tarkibi ketma-ketligi to‘g‘ri berilgan javob variantini aniqlang.\n2-zanjir: [1] | A T A | [ ]\nantikodon: [ ] | [2] | A G G\naminokislota: gistidin | [ ] | [3]\nKodonlar: CAC – gistidin, UCC – serin, GUG – valin, AGG – arginin.",
+      "variantlar": [
+        "1-CAC, 2-AUA, 3-serin",
+        "1-GTG, 2-AUA, 3-serin",
+        "1-GUG, 2-AUA, 3-arginin",
+        "1-GUG, 2-UAU, 3-serin"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Matnda keltirilgan ekologik tur hosil bo‘lishining tavsifi berilgan misollarni aniqlang.\n1) agar organizmlar turli ekologik joylashuv o‘rinlarida yashasalar, tur hosil bo‘lishi bir uzluksiz arealda sodir bo‘lishi mumkin;\n2) tur hosil bo‘lishining sabablari organizmlarning yashash joyini o‘zgartirmasdan yangi ozuqaga o‘tishidir;\n3) ilonbaliqlarning Shimoliy Afrika va Yevropa daryolarida yashovchi turlari paydo bo‘lishi;\n4) organizmlar guruhlarining fazoviy ajralishi areal kengayishi va populyatsiyaning yangi sharoitga tushishi natijasida yuz berishi mumkin.",
+      "variantlar": [
+        "2, 3",
+        "1, 3",
+        "1, 2",
+        "3, 4"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Quyida sezgi analizatori (teri) qismlarining funksiyasi haqida ma’lumotlar keltirilgan (1 – epidermis, 2 – derma, 3 – gipoderma). Ushbu funksiyalarni rasmda raqamlar bilan ko‘rsatilgan qismlarga mos ravishda to‘g‘ri ketma-ketlikda joylashtirilgan javobni aniqlang.\na) yog‘ va ter bezlari ishlab chiqish;\nb) suv muvozanatini saqlash;\nd) mikroblardan saqlash va boshqarish;\ne) energiyani va haroratni saqlash",
+      "variantlar": [
+        "1-d, 2-a, 3-e",
+        "1-d, 2-b, 3-a",
+        "1-b, 2-a, 3-e",
+        "1-e, 2-d, 3-a"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Sportchining nafas hajmi 600 ml, qo‘shimcha nafas hajmi 2200 ml, zaxira nafas hajmi 2000 ml va qoldiq havo hajmi 700 ml ekanligi ma’lum. Mashqlardan keyin o‘pkaning qo‘shimcha nafas hajmi 2700 ml ga oshdi. Mashqdan keyin o‘pkaning tiriklik sig‘imi nechaga teng bo‘ladi?",
+      "variantlar": [
+        "5400 ml",
+        "5300 ml",
+        "5800 ml",
+        "4600 ml"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Jadvalda maxsus ajratib olingan normal va mutant gen Sistofibroz (SF)ning nukleotidlar ketma-ketligidagi o‘zgarish ifodalangan.\nNormal: AAT ATC ATC TTT GGT\nSistofibroz: AAT ATC ATT GTT GTT\nKodonlar: AUC – izoleysin, AUU – izoleysin, UUU – fenilalanin, GGU – glitsin, GUU – valin, AAA – lizin.\nShu ma’lumot asosida berilgan fikrlarning To‘g‘ri yoki Noto‘g‘ri ekanligini aniqlang.\n1. Mutatsiya boshlangan joydan izo – fen – gli o‘rniga izo – val – val sintezlanadi.\n2. Mutant genning 4-triplet kodonida lizin o‘rniga valin sintezlanadi.\n3. Transversiya sabab mutant gen 3-triplet kodonida boshqa aminokislota sintezlanadi.",
+      "variantlar": [
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri",
+        "1-to‘g‘ri, 2-noto‘g‘ri, 3-noto‘g‘ri",
+        "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Oq rangli erkak akvarium baliqlari qizil urg‘ochi baliqlar bilan chatishtirilganda F₁ da olingan barcha baliqchalar qizil rangli bo‘lgan. Olingan baliqchalar o‘zaro chatishtirilganda erkak baliqchalarning yarmi oq rangli bo‘lgan. F₂ belgining irsiylanishiga oid to‘g‘ri fikrni aniqlang.\nI. Oq rang X xromosomaga birikkan holda dominant tipda irsiylanadi.\nII. Qizil rangli baliqchalarning 1/3 qismida retsessiv gen mavjud.\nIII. Qizil rangli urg‘ochi baliqchalarda dominant gen mavjud.",
+      "variantlar": [
+        "faqat III fikr to‘g‘ri",
+        "faqat II fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri",
+        "I va II fikr to‘g‘ri"
+      ],
+      "javob": 2
+    },
+    {
+      "savol": "Qaysi hodisa nafas olish vaqtida sodir bo‘ladi?",
+      "variantlar": [
+        "Diafragma qisqaradi, ko‘krak qafasi hajmi ortadi",
+        "Diafragma yuqoriga chiqib, o‘pka hajmi ortishi",
+        "Diafragma muskuli bo‘shashadi, qovurg‘alar ko‘tarilishi",
+        "Qovurg‘alar pastga tushib, o‘pkada bosim kamayishi"
+      ],
+      "javob": 0
+    },
+    {
+      "savol": "Zilzila o‘chog‘i yaqinidagi hovuzda yashaydigan qurbaqalarning bir turi zilzila sababli ikkita alohida populyatsiyalarga ajralib qoldi. Uzoq yillardan keyin ushbu populyatsiyalar o‘zaro juftlasha olishmadi. Qurbaqalar juftlasha olmaganligi sababini tushuntiruvchi javobni aniqlang.",
+      "variantlar": [
+        "Ular yangi jamoa hisoblanadi",
+        "Ular yangi tur hisoblanadi",
+        "Ular yangi populyatsiya",
+        "Ular yangi urug‘ hisoblanadi"
+      ],
+      "javob": 1
+    },
+    {
+      "savol": "Yangi belgi hosil bo‘lishida ishtirok etadigan har ikki noallel gen mustaqil u yoki bu belgiga ta’sir etadi. Gulsimon tojga ega tovuqlar genotipini aniqlang.",
+      "variantlar": [
+        "AaBB",
+        "AaBb",
+        "aabb",
+        "Aabb"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Spora orqali shizogoniya usulida ko‘payadi. Zoosporalari va gametalari ikki xivchinli. Zigotadan to‘rtta organizm hosil bo‘ladi. Bu ta’rif qaysi organizmga tegishli?",
+      "variantlar": [
+        "ulotriks",
+        "mog‘or zamburug‘i",
+        "xlorella",
+        "xlamidomonada"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Jigar va skelet muskullaridagi glikogen miqdorini o‘rganish uchun nazorat sichqonlar va transgen sichqonlar (apoA-II geni qo‘shimcha kiritilgan, insulin qarshiligini ko‘rsatadi) ustida tajriba o‘tkazildi. Grafikda jigarda to‘plangan glikogen miqdori transgenlarda 20, nazoratda 8; muskulda esa transgenlarda 0,4, nazoratda 1,1 ga teng. Har bir bayonot to‘g‘ri (T) yoki noto‘g‘ri (N) ekanligini aniqlang.\n1) transgen sichqonlarda skelet mushaklari insulin signaliga qarshilik ko‘rsatganligi sababli glyukoza to‘liq glikogenga aylanmagan\n2) transgen sichqonlarda plazmadagi insulin ko‘p bo‘lsa ham jigar normal ishlaydi va glikogen yig‘iladi\n3) nazorat sichqonlarda jigar va skelet muskullari insulin signaliga sezgir, shuning uchun glikogen miqdori o‘zgarmaydi",
+      "variantlar": [
+        "TTT",
+        "NTN",
+        "NTT",
+        "TTN"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bakteriya hujayrasining raqamlar bilan belgilangan tarkibiy qismlari va ularning vazifasi mos keltirilgan javob variantini aniqlang (1 – sitoplazma, 2 – nukleoid, 3 – plazmatik membrana, 6 – kapsula, 7 – xivchin).\na) 1 – hujayra ichidagi moddalar harakati uchun muhit yaratadigan qism\nb) 2 – genetik ma’lumot saqlaydigan va uzatadigan qism\nd) 3 – moddalar almashinuvini va harakatni nazorat qiladigan qism\ne) 6 – zararli moddalar ta’siridan himoya qiladigan, doimiy bo‘lmagan qism\nf) 7 – suyuqlikda harakatlanishini ta’minlaydigan hujayra qismi",
+      "variantlar": [
+        "d, e",
+        "b, e",
+        "a, b",
+        "a, f"
+      ],
+      "javob": 3
+    },
+    {
+      "savol": "Bir xil turdagi uchta o‘simlikda turli xil yorug‘lik intensivligida CO₂ ning yutilishi bo‘yicha o‘lchov ishlari olib borildi (1-o‘simlikka 1x, 2-o‘simlikka 2x, 3-o‘simlikka 3x yorug‘lik intensivligi). Grafikda 20°C dan 30°C gacha bo‘lgan harorat oralig‘ida uchala egri chiziq gorizontal holatga kelgan va 3-o‘simlik eng yuqori, 1-o‘simlik eng past darajada turadi. Ushbu harorat oralig‘idagi ta’sir ko‘rsatuvchi (cheklovchi) omilni aniqlang.\nI. Harorat cheklovchi omil\nII. Yorug‘lik intensivligi cheklovchi omil\nIII. CO₂ cheklovchi omil",
+      "variantlar": [
+        "I va II fikr to‘g‘ri",
+        "Faqat III fikr to‘g‘ri",
+        "II va III fikr to‘g‘ri",
+        "Faqat I fikr to‘g‘ri"
+      ],
+      "javob": 2
     }
   ]
 }
