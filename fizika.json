@@ -912,36 +912,6 @@
       "javob": 1
     },
     {
-      "savol": "Bir turga mansub qushlar yilning iliq davrida shimoliy hududlarda uchraydi. Sovuq tushishi bilan ularning aksariyat qismi janubiy hududlarga ko'chadi. Qushlarning tarqalishidagi ushbu o'zgarishni to'g'ri izohlagan javobni aniqlang.",
-      "variantlar": [
-        "Qushlarning janubga ko'chishi muhit omillariga bog'liq bo'lmay, ularning yashash hududini tasodifiy ravishda o'zgartiradi.",
-        "Mavsumiy sharoitning o'zgarishi qushlarning tana tuzilishini o'zgartirib, ularni faqat janubiy hududlarda yashashga moslashtiradi.",
-        "Mavsumiy sharoitning o'zgarishi qushlarning qulay muhitga ko'chishiga sabab bo'ladi va ularning hududlar bo'yicha tarqalishini o'zgartiradi.",
-        "Muhit haroratining pasayishi qushlarning ko'chishi natijasida yuzaga keladi va bu ularning tarqalishini belgilaydi."
-      ],
-      "javob": 2
-    },
-    {
-      "savol": "Bir turga mansub A va B populyatsiyalari yashaydigan hududlarda hudud maydoni, yirtqichlar soni va iqlim sharoiti deyarli bir xil. A populyatsiyasi yashaydigan hududda oziqa resurslari ko'p, B populyatsiyasi yashaydigan hududda esa oziqa resurslari kamayib bormoqda. B populyatsiyasi yashaydigan hududda oziqa resurslarining kamayishi davom etsa, ekosistemada qanday oqibat yuz berishi ehtimoli yuqori?",
-      "variantlar": [
-        "Oziqa resurslarining kamayishi populyatsiya soniga ta'sir qilmaydi, iqlim sharoiti o'zgarmagan.",
-        "Individlar soni kamayib, ular bilan oziqlanuvchi yirtqichlar soniga ham ta'sir ko'rsatishi mumkin.",
-        "B populyatsiyasida individlar soni kamayib, qolgan individlar uchun oziqa resurslari yetarli bo'lib qoladi.",
-        "B populyatsiyasida individlar soni o'zgarmaydi, ammo yirtqichlar A populyatsiya sonini kamayiradi."
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Uzoq Sharq dengizlarida losossimonlarga mansub Oncorhynchus keta, Oncorhynchus gorbuscha va Oncorhynchus nerka baliqlari uchraydi. Ushbu ilmiy nomlardagi birinchi va ikkinchi so'z mos ravishda qaysi sistematik birliklarni bildiradi?",
-      "variantlar": [
-        "oila va turkum",
-        "urug' va tur",
-        "turkum va tur",
-        "tur va urug'"
-      ],
-      "javob": 2
-    },
-    {
       "savol": "Laboratoriyada suvli eritma tayyorlash kerak. Qaysi moddalardan foydalanish maqsadga muvofiq?",
       "variantlar": [
         "glikogen, kletchatka",
@@ -1042,26 +1012,6 @@
       "javob": 2
     },
     {
-      "savol": "Laboratoriya mashg'ulotida o'quvchi ikkita bo'g'imoyoqli hayvon namunasini kuzatdi.\nBirinchi namuna: tana boshko'krak va qorin qismlaridan iborat, boshko'krak va qorin bo'g'imlari o'zaro qo'shilib ketgan, to'rt juft yurish oyog'i bor.\nIkkinchi namuna: tana bosh, ko'krak va qorin qismlaridan iborat, uch juft yurish oyog'i hamda bir juft mo'ylovi bor.\nUshbu belgilar asosida namunalar qaysi hayvonlarga tegishli bo'lishi mumkinligi to'g'ri berilgan javobni aniqlang.",
-      "variantlar": [
-        "Birinchi namuna – maxaon kapalagi, ikkinchi namuna – sariq falanga",
-        "Birinchi namuna – butli o'rgimchak, ikkinchi namuna – cho'l chigirtka",
-        "Birinchi namuna – sariq falanga, ikkinchi namuna – moviy ninachi",
-        "Birinchi namuna – butli o'rgimchak, ikkinchi namuna – daryo qisqichbaqasi"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Leykodistrofiya autosoma-retsessiv holda nasldan naslga o'tadi. Ushbu belgi bo'yicha geterozigotali ota-onadan qanday farzandlar tug'ilishi mumkin?",
-      "variantlar": [
-        "Faqat gomozigotali sog'lom va kasal farzandlar tug'iladi.",
-        "Faqat sog'lom, lekin kasallik genini tashuvchi farzandlar tug'iladi.",
-        "Barcha farzandlar kasallik genini tashuvchi bo'lib tug'iladi.",
-        "Sog'lom, kasallik genini tashuvchi va kasal farzandlar tug'iladi."
-      ],
-      "javob": 3
-    },
-    {
       "savol": "Grafikda bir hududda yashovchi C va D turlari populyatsiyalari sonining vaqt davomida o'zgarishi ko'rsatilgan (har ikki tur populyatsiyasining soni navbatma-navbat davriy o'zgarib turadi). Grafik asosida turlar o'rtasidagi ekologik munosabat to'g'ri izohlangan javobni aniqlang.",
       "variantlar": [
         "Turlararo raqobat, chunki bir tur sonining ortishi ikkinchi tur sonining kamayishi bilan kechgan.",
@@ -1070,16 +1020,6 @@
         "Mutualizm, chunki turlar sonidagi o'zgarishlar bir-biriga bog'liq holda bir yo'nalishda kechgan."
       ],
       "javob": 2
-    },
-    {
-      "savol": "Past konsentratsiyali tuz saqlovchi suv bilan ekinlarni muntazam sug'orish tuproqda tuz konsentratsiyasining ortishiga olib keladi. Tuproqdagi tuz konsentratsiyasining ortishi ekinning nobud bo'lishiga sabab bo'lishini to'g'ri izohlagan fikrni aniqlang.",
-      "variantlar": [
-        "Tuproq eritmasining osmotik bosimi ortib, suv ildiz hujayralariga ko'proq kiradi, natijada hujayralarning turgor bosimi ortadi.",
-        "Tuproq eritmasining suv potensiali kamayib, suv osmos orqali ildiz hujayralariga ko'proq kiradi, natijada hujayralarning turgori ortadi.",
-        "Tuproq eritmasining suv potensiali kamayib, ildiz hujayralarinikidan past bo'ladi, natijada suv ildiz hujayralariga ko'proq kiradi.",
-        "Tuproq eritmasining suv potensiali kamayib, ildiz hujayralarining suv potensialidan past bo'ladi, natijada suv ildiz hujayralaridan tashqariga chiqadi."
-      ],
-      "javob": 3
     },
     {
       "savol": "Azotning davriy aylanishi sxemasida 1-raqam bilan NO3 ni N2 ga aylantiruvchi, 2-raqam bilan o'simliklar o'zlashtiruvchi, 4-raqam bilan NH3 hosil qiluvchi, 5-raqam bilan NH3 ni NO2 ga aylantiruvchi organizmlar ko'rsatilgan. Qaysi raqamli organizmlar faolligining ortishi natijasida azot atmosferaga chiqib ketadi va tuproq unumdorligi pasayadi?",
