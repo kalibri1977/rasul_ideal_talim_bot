@@ -1,0 +1,2385 @@
+{
+ "nomi": "Tarix",
+ "savollar": [
+  {
+   "savol": "Amir Temur davlatining poytaxti qaysi shahar edi?",
+   "variantlar": [
+    "Buxoro",
+    "Samarqand",
+    "Xiva",
+    "Qo'qon"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Amir Temur qaysi yillarda yashagan?",
+   "variantlar": [
+    "1336-1405",
+    "1241-1301",
+    "1405-1447",
+    "1300-1370"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O'zbekiston qachon mustaqillikni e'lon qilgan?",
+   "variantlar": [
+    "1990-yil 20-iyun",
+    "1991-yil 31-avgust",
+    "1992-yil 8-dekabr",
+    "1989-yil 1-yanvar"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ikkinchi jahon urushi qaysi yillarda bo'lgan?",
+   "variantlar": [
+    "1914-1918",
+    "1939-1945",
+    "1941-1945",
+    "1936-1940"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ikkinchi jahon urushi qachon yakunlangan (Yaponiyaning taslim bo'lishi)?",
+   "variantlar": [
+    "1945-yil 9-may",
+    "1945-yil 2-sentabr",
+    "1944-yil 1-yanvar",
+    "1946-yil 3-mart"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Sug'd davlatining markazi qaysi shahar edi?",
+   "variantlar": [
+    "Buxoro",
+    "Samarqand",
+    "Xiva",
+    "Marg'ilon"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Buyuk Ipak yo'li nima uchun ahamiyatli edi?",
+   "variantlar": [
+    "Faqat harbiy maqsadda",
+    "Savdo va madaniy almashinuv uchun",
+    "Faqat diniy maqsadda",
+    "Faqat sayohat uchun"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Mirzo Ulug'bek qaysi sohada mashhur bo'lgan?",
+   "variantlar": [
+    "Tibbiyot",
+    "Astronomiya",
+    "Harbiy san'at",
+    "Adabiyot"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ulug'bek rasadxonasi qaysi shaharda qurilgan?",
+   "variantlar": [
+    "Buxoro",
+    "Samarqand",
+    "Termiz",
+    "Andijon"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Birinchi jahon urushi qaysi yillarda bo'lgan?",
+   "variantlar": [
+    "1914-1918",
+    "1904-1905",
+    "1939-1945",
+    "1917-1920"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Jadidlarning asosiy maqsadi nima edi?",
+   "variantlar": [
+    "Urush qilish",
+    "Xalqni ma'rifat orqali uyg'otish",
+    "Savdo rivojlantirish",
+    "Dehqonchilik"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "O'zbekiston SSR qachon tashkil topgan?",
+   "variantlar": [
+    "1917-yil",
+    "1924-yil",
+    "1936-yil",
+    "1941-yil"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "O'zbekiston SSR qachongacha Sovet Ittifoqi tarkibida bo'lgan?",
+   "variantlar": [
+    "1985-yilgacha",
+    "1991-yilgacha",
+    "2000-yilgacha",
+    "1980-yilgacha"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Qadimgi Xorazm davlati qaysi hududda joylashgan edi?",
+   "variantlar": [
+    "Amudaryoning quyi oqimi",
+    "Farg'ona vodiysi",
+    "Zarafshon vohasi",
+    "Tibet platosi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Qang' davlati qaysi davrda mavjud bo'lgan?",
+   "variantlar": [
+    "Miloddan avvalgi III asr - milodiy IV asr",
+    "XX asr",
+    "XV asr",
+    "VIII asr"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Qo'qon xonligi qachon tashkil topgan (taxminan)?",
+   "variantlar": [
+    "XVIII asr boshi",
+    "XV asr",
+    "XX asr",
+    "X asr"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Buxoro amirligi qachongacha mavjud bo'lgan?",
+   "variantlar": [
+    "1920-yilgacha",
+    "1991-yilgacha",
+    "1945-yilgacha",
+    "1917-yilgacha"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Xiva xonligi qachon tugatilgan?",
+   "variantlar": [
+    "1920-yil",
+    "1924-yil",
+    "1991-yil",
+    "1917-yil"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Chor Rossiyasi Turkistonni qachon bosib olgan (asosiy bosqinlar davri)?",
+   "variantlar": [
+    "XVII asr",
+    "XIX asr ikkinchi yarmi",
+    "XX asr boshi",
+    "XVIII asr"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Turkiston general-gubernatorligi markazi qaysi shahar edi?",
+   "variantlar": [
+    "Buxoro",
+    "Toshkent",
+    "Xiva",
+    "Qo'qon"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1917-yilgi Oktabr to'ntarishidan keyin O'rta Osiyoda qanday hokimiyat o'rnatildi?",
+   "variantlar": [
+    "Monarxiya",
+    "Sovet hokimiyati",
+    "Xalifalik",
+    "Mustamlaka"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "O'zbekiston SSR tarkibiga qachon Qoraqalpog'iston qo'shilgan?",
+   "variantlar": [
+    "1936-yil",
+    "1924-yil",
+    "1941-yil",
+    "1991-yil"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1937-1938-yillardagi ommaviy qatag'onlar qaysi davrga to'g'ri keladi?",
+   "variantlar": [
+    "Stalin siyosati davri",
+    "Mustaqillik davri",
+    "Amir Temur davri",
+    "Qo'qon xonligi davri"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Ikkinchi jahon urushi davrida O'zbekistondan necha kishi frontga safarbar qilingan (keng tarqalgan ma'lumotga ko'ra, taxminan)?",
+   "variantlar": [
+    "Yuz mingdan ortiq",
+    "1,5 milliondan ortiq",
+    "10 mingdan kam",
+    "Safarbarlik bo'lmagan"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1966-yildagi Toshkent zilzilasidan keyin shahar qanday tiklandi?",
+   "variantlar": [
+    "Butun SSSR xalqlari yordamida",
+    "Yolg'iz o'zi",
+    "Tiklanmadi",
+    "Xorijiy davlatlar yordamida"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O'zbekiston Respublikasining Davlat bayrog'i qachon qabul qilingan?",
+   "variantlar": [
+    "1991-yil 18-noyabr",
+    "1992-yil 8-dekabr",
+    "1993-yil 1-iyul",
+    "1995-yil 1-yanvar"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O'zbekiston Respublikasining milliy valyutasi (so'm) qachon muomalaga kiritilgan?",
+   "variantlar": [
+    "1993-yil",
+    "1994-yil 1-iyul",
+    "1991-yil",
+    "2000-yil"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Birinchi jahon urushi qaysi voqeadan keyin boshlangan?",
+   "variantlar": [
+    "Avstriya-Vengriya valiahdi otilgandan keyin",
+    "Fransiya inqilobidan keyin",
+    "Rossiya inqilobidan keyin",
+    "Hech qaysi voqeadan keyin"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Qadimgi Yunonistonda demokratiya tushunchasi qaysi shaharda rivojlangan?",
+   "variantlar": [
+    "Sparta",
+    "Afina",
+    "Rim",
+    "Troya"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Qadimgi Rim imperiyasi qachon ikkiga (G'arbiy va Sharqiy) bo'lingan?",
+   "variantlar": [
+    "IV asr oxiri (395-yil)",
+    "I asr",
+    "X asr",
+    "XV asr"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O'rta asrlarda Yevropada feodalizm tizimi nimaga asoslangan edi?",
+   "variantlar": [
+    "Yer egaligi va qaram dehqonchilik",
+    "Sanoat ishlab chiqarish",
+    "Dengiz savdosi",
+    "Bank tizimi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Buyuk Fransuz inqilobi qaysi yilda boshlangan?",
+   "variantlar": [
+    "1789-yil",
+    "1917-yil",
+    "1861-yil",
+    "1848-yil"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Sovuq urush nimani anglatadi?",
+   "variantlar": [
+    "AQSH va SSSR o'rtasidagi ochiq harbiy to'qnashuv",
+    "AQSH va SSSR o'rtasidagi siyosiy-mafkuraviy qarama-qarshilik (ochiq urushsiz)",
+    "Ikkinchi jahon urushining boshqa nomi",
+    "Yevropa davlatlari o'rtasidagi savdo urushi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "SSSR qachon tarqalib ketdi?",
+   "variantlar": [
+    "1991-yil",
+    "1985-yil",
+    "2000-yil",
+    "1989-yil"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Amir Temur sulolasidan bo'lgan, buyuk olim va shoh kim edi?",
+   "variantlar": [
+    "Bobur",
+    "Chingizxon",
+    "Chor Nikolay",
+    "Spartak"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Fransiya qiroli Lyudovik XI faoliyati bilan bog‘liq to‘g‘ri ma’lumotlarni aniqlang. 1. Shampan, Navarra va Lionni Fransiyaga qo‘shib oldi 2. Unga qarshi zodagonlar “Jamiyat baxt-saodati” deb nomlangan ittifoq tashkil etdi 3. Bretan gersogligidan boshqa hududlarni birlashtirdi 4. Toifa vakillari yig‘inidan cherkovga soliq solishni talab qildi 5. Inglizlar bilan sulh tuzib, Fransiyaning shimoli va g‘arbidagi hududlar Angliya tasarrufiga o‘tdi",
+   "variantlar": [
+    "1, 2",
+    "3, 4",
+    "1, 5",
+    "2, 3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Quyidagi ma’lumotlar qaysi davrga tegishli? – 1958-yilgi referendumda fransuzlar yangi konstitutsiyani ma’qulladi; – De Goll kuchli iqtisodiyot va mustaqil tashqi siyosatga ega davlat qurishga kirishdi; – 1962-yili Jazoirga mustaqillik berildi.",
+   "variantlar": [
+    "Beshinchi respublika",
+    "To‘rtinchi respublika",
+    "Uchinchi respublika",
+    "Ikkinchi respublika"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Angela Merkel hokimiyatda bo‘lgan davrda sodir bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "“Shimoliy oqim” va “Shimoliy oqim-2” gaz quvurlari portlatildi",
+    "“Volkswagen” kompaniyasi yopildi",
+    "2014-yil Ukrainadagi hokimiyat almashinuvidan keyin Rossiyaning Qrimni qo‘shib olishiga qarshi qat’iy pozitsiyani egalladi",
+    "Germaniyada Yevropa Ittifoqidan chiqish bo‘yicha referendum o‘tkazildi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Yaponiya Liberal-demokratik partiyasi yetakchisi Ryutaro Xasimoto davriga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Inqirozga qarshi chora sifatida “olti islohot” dasturini e’lon qildi 2. Tashqi siyosatda “yevroosiyochilik” konsepsiyasini tugatdi 3. “Aum Sinrikyo” sektasi faoliyatiga chek qo‘yishdagi qat’iy harakatlari bilan tanildi 4. Harbiy kengash vakolatlarini tugatib, ularni muxolifatga berdi",
+   "variantlar": [
+    "1, 3",
+    "2, 4",
+    "1, 2",
+    "3, 4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Nuqtalar o‘rniga mos so‘zlarni qo‘ying: “1960-yillarda musulmon dunyosida Saudiya podshohi ..A.. obro‘si ortib, ..B.. bilan munosabatlar yaxshilana boshladi. Rabotdagi arab mamlakatlari rahbarlari kengashida uning taklifi bilan ..C.. tashkiloti tuzildi.” 1. Arab mamlakatlari ligasi 2. Feysalning 3. Eron 4. Islom konferensiyasi 5. Abdulloh I ibn Husaynning 6. Isroil",
+   "variantlar": [
+    "A-2, B-3, C-1",
+    "A-5, B-3, C-4",
+    "A-2, B-3, C-4",
+    "A-5, B-6, C-4"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "O‘rta asr hukmdorlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Buyuk Alfred; 2. Genrix II (Angliya); 3. Vilgelm I. a) Baronlarga harbiy xizmat o‘rniga “qalqon puli” to‘lashga ruxsat berildi b) “Daniyaliklar puli” solig‘i joriy etildi c) “Erkinlikning buyuk xartiyasi”ni imzoladi d) Gastings jangida g‘alaba qozondi",
+   "variantlar": [
+    "1-a, 2-b, 3-d",
+    "1-b, 2-a, 3-d",
+    "1-d, 2-b, 3-a",
+    "1-b, 2-c, 3-d"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Quyidagi voqealarni xronologik ketma-ketlikda joylashtiring. 1. Tuman va shaharlarda bandlikka ko‘maklashish markazlari tashkil qilindi 2. Ijtimoiy himoya milliy agentligi tashkil topdi 3. Harakatlar strategiyasi e’lon qilindi 4. Muhammad al-Xorazmiy nomidagi xalqaro matematika olimpiadasi o‘tkazila boshlandi",
+   "variantlar": [
+    "1, 3, 4, 2",
+    "1, 4, 3, 2",
+    "2, 3, 4, 1",
+    "2, 4, 3, 1"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Jarqo‘ton manzilgohi joylashgan hududni aniqlang.",
+   "variantlar": [
+    "Buxoro",
+    "Qashqadaryo",
+    "Samarqand",
+    "Surxondaryo"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Yakuniy hukm to‘g‘ri berilgan javobni aniqlang.",
+   "variantlar": [
+    "1380-yil Kyodja yaqinidagi jangda Venetsiya g‘alaba qozondi – TO‘G‘RI",
+    "Amir Temur Anqara jangidan so‘ng Turkiya hududini o‘g‘illariga taqsimlab berdi – TO‘G‘RI",
+    "Ivan Kalita Oltin O‘rda hukmdoridan rus yerlarida soliq yig‘ish huquqini oldi – NOTO‘G‘RI",
+    "Tevton ordeni Prussiya va Pomoryeni bosib olishi Polshaning Boltiq dengiziga chiqish yo‘lini to‘sib qo‘ydi – NOTO‘G‘RI"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "“Olomon shahar boshlig‘i S. Putinsev huzuriga chora ko‘rish talabi bilan yo‘lga tushadi. Olomonda o‘qotar qurollar yo‘q bo‘lib, ular taxminan 400 kishi edi.” Ma’lumot qaysi voqea haqida?",
+   "variantlar": [
+    "1878-yil Yetimxon qo‘zg‘oloni",
+    "1898-yil Dukchi eshon qo‘zg‘oloni 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 2 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar",
+    "1896-yil Namangan qo‘zg‘oloni",
+    "1892-yil Toshotar voqeasi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "O‘rxon davrida sodir bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "Misr bosib olindi",
+    "Vazir lavozimi joriy etilib, piyoda (yaya) va otliq (musallam) doimiy qo‘shin tuzildi",
+    "Kosovo maydonidagi jangda serblardan mag‘lub bo‘ldi",
+    "Konstantinopol egallanib, Istanbul deb nomlandi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Italiyaning Piza shahrida chaqirilgan cherkov yig‘ini (1409) natijalarini aniqlang. 1. Italiyaliklar Urban VI ni, fransuzlar Kliment VII ni papa qilib sayladi 2. Yig‘ilish Aleksandr V ni yangi papa qilib sayladi 3. Katolik cherkovida rasman uchta papa hukmronligi boshlandi 4. Papa Grigoriy XI Avinyondan Rimga ko‘chib keldi",
+   "variantlar": [
+    "1, 3",
+    "2, 3",
+    "2, 4",
+    "1, 4"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Shayboniy hukmdorlarni ularga oid ma’lumotlar bilan moslashtiring: 1. Muhammad Shayboniyxon; 2. Pirmuhammad II; 3. Subhonqulixon. a) “Nishoniy” taxallusi bilan she’rlar yozdi b) Jonish Sultonga zarba berib, Sig‘noq, Yassi, Savron shaharlarini qo‘lga kiritdi c) Shayboniylar sulolasining so‘nggi vakili d) Temuriyzoda Abu Saidning hokimiyatga kelishiga yordam berdi",
+   "variantlar": [
+    "1-b, 2-d, 3-a",
+    "1-b, 2-c, 3-a",
+    "1-d, 2-c, 3-b",
+    "1-d, 2-a, 3-b"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Quyidagilardan qaysilari Islom Karimov davriga oid? 1. “Fuqarolik jamiyatini rivojlantirishga qo‘shgan hissasi uchun” ko‘krak nishoni ta’sis etildi 2. Soka universitetida Alisher Navoiy haykali o‘rnatildi 3. Toshkent islom universiteti tashkil etildi 4. Al-Xorazmiy nomidagi ixtisoslashtirilgan maktabga asos solindi",
+   "variantlar": [
+    "1, 2",
+    "1, 4",
+    "2, 4",
+    "2, 3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Berilgan voqealarning natijasi to‘g‘ri ko‘rsatilganlarini aniqlang. № Voqea Natija 1 Isfahon aholisi Ko‘chakiy degan ig‘vogarning gapiga uchib, 3 ming askarni qirib tashladi Tug‘luq Temur Isfahonni egallab, Ko‘chakiyni dorga osdi 2 Amir Temur “uch yillik” yurishni amalga oshirdi Ozarbayjon, Mozandaron, G‘ilon bo‘ysundirildi 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 3 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar 3 1388-yil Amir Temur Xorazmga hujum qildi Yusuf So‘fi Xorazmni tashlab qochdi 4 Qozonxon vafot etdi Chig‘atoy xonlarining Movarounnahrdagi hukmronligi amalda tugadi",
+   "variantlar": [
+    "1, 3",
+    "2, 3",
+    "2, 4",
+    "1, 4"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Rofe ibn Lays Harsama A’yan bilan sulh tuzib, ular o‘rtasida quda-andachilik vujudga kelishi Xuroson siyosiy hayotida qanday o‘zgarishga olib keldi?",
+   "variantlar": [
+    "Abu Ja’far Davonaqiy taxtdan ag‘darildi",
+    "Xurosonda umaviylar hukmronligi boshlandi",
+    "Turk lashkarlari yordamiga chek qo‘yildi",
+    "Rofening butun Xurosonni egallab olish xavfiga barham berildi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Qadimgi Misrda Tutmos II va Tutmos III davrida ...",
+   "variantlar": [
+    "Liviya va Nubiya bosib olindi",
+    "Old Osiyo mamlakatlari bo‘ysundirildi",
+    "Misrdagi shahar-davlatlar Fiva atrofida birlashdi",
+    "Yangi podsholik barham topdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Franklar qiroli Xlodvig davrida sodir bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "Puatye jangida arablarni mag‘lub etdi",
+    "Oilada erkak qolmasa, mulk marhumning qiziga o‘tishi haqida qonun qabul qilindi",
+    "Suasson yaqinida Rim qo‘shinlari mag‘lub etildi",
+    "Otliq qo‘shin tuzdi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "“Gitanjali” turkum she’rlari muallifi, 1913-yili adabiyot bo‘yicha Nobel mukofotiga sazovor bo‘lgan shaxs?",
+   "variantlar": [
+    "Javoharlal Neru",
+    "Robin Sharma",
+    "Robindranat Tagor",
+    "Kushvant Singx"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "O‘qtoy Mahmud Yalavochni Shimoliy Xitoyga noib qilib tayinlashdan nimani ko‘zlagan?",
+   "variantlar": [
+    "Erali Sultonga yordam berishni",
+    "Yuqori daromad olishni",
+    "Mahalliy qo‘zg‘olonni bostirishni",
+    "Yapon qaroqchilariga qarshi kurashni"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Temuriylar davridagi janglarni ularga oid ma’lumotlar bilan moslashtiring: 1. Damashq qishlog‘i yaqinidagi jang; 2. Tarnob yaqinidagi jang; 3. Sheroz qishlog‘i yaqinidagi jang. a) Xalil Sulton Amir Xudoydod tomonidan mag‘lub etildi b) Ulug‘bek mo‘g‘ullar ustidan g‘alaba qozondi c) Abdullatif Ulug‘bek qo‘shinini mag‘lub etdi d) Ulug‘bek va Abdullatif qo‘shini Alouddavlani tor-mor keltirdi",
+   "variantlar": [
+    "1-b, 2-c, 3-a",
+    "1-a, 2-c, 3-d",
+    "1-a, 2-b, 3-d",
+    "1-c, 2-d, 3-a"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "2025-yili “Islom dunyosining ma’naviy merosi va madaniy ifodalari: xattotlik, musiqa, she’riyat va hamjihatlik” mavzusidagi xalqaro forum qaysi shaharda o‘tkazildi?",
+   "variantlar": [
+    "Buxoro",
+    "Toshkent",
+    "Namangan",
+    "Samarqand"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Quyidagilardan eng oldin sodir bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "Baqtriyada buddaviylik tarqaldi",
+    "Saklar va massagetlar forslardan mustaqillikka erishdi",
+    "Qo‘yqirilganqal’a bunyod etildi",
+    "Buyuk ipak yo‘li vujudga keldi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Xivada 1917-yil 4-aprel kuni xon devonxonasi ro‘parasida bir necha ming kishilik namoyish bo‘ldi. 5-aprelda ...",
+   "variantlar": [
+    "Asfandiyorxon majlis tuzib, uni 3 yil nazoratida saqladi",
+    "Asfandiyorxonga Nurullaboy saroyida suiqasd uyushtirildi",
+    "Said Abdulla taxtga o‘tkazildi",
+    "Yosh xivaliklar taqdim etgan manifest imzolandi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Mantiqiy ketma-ketlik buzilgan javobni aniqlang.",
+   "variantlar": [
+    "Krass halok bo‘ldi – Pompey uchun Sezar yagona xavfli raqibga aylandi – Sezar cheklanmagan hokimiyatga ega bo‘ldi",
+    "Rimga asos solindi – Olimpiya o‘yinlari o‘tkazila boshlandi – Rim respublikasi tashkil etildi",
+    "Xalq tribuni lavozimi ta’sis etildi – qashshoqlar manfaati himoya qilindi – tribun “veto” so‘zini aytishi mumkin edi",
+    "Spartak qo‘zg‘oloni boshlandi – Mark Krass qo‘shini yuborildi – qo‘zg‘olon bostirildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Nuqtalar o‘rnini to‘ldiring: “Ray hukmdori ..A..ning hali voyaga yetmaganligi tufayli Rayni o‘g‘li nomidan Sayida Xotun idora qilardi. Mahmud G‘aznaviy xutbaga o‘z nomini qo‘shib o‘qitishni va Sulton Mahmud nomi bilan ..B.. chiqarishni talab qildi. Sulton Mahmud Rayga qo‘shin tortib, ..C.. shaharni o‘z hukmronligiga o‘tkazdi.”",
+   "variantlar": [
+    "A-Faxriddin Davlo, B-oltin tanga, C-Sayida Xotun vafotidan keyin 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 5 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar",
+    "A-Najmiddin Davlo, B-mis tanga, C-1029-yil",
+    "A-Zahiriddin Davlo, B-farmon, C-29 yildan keyin",
+    "A-Majdiddin Davlo, B-tanga pul, C-1029-yil"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Xronologik ketma-ketlik to‘g‘ri berilgan javobni aniqlang. 1. Inglizlar Trafalgar jangida fransuz flotini tor-mor qildi 2. Robert Fulton Gudzon daryosida birinchi paroxodni namoyish qildi 3. Aleksandr I yarmarkalarda dehqonlarni sotishni taqiqladi 4. Buyuk Britaniya Kanadaga dominion maqomini berdi",
+   "variantlar": [
+    "1, 2, 3, 4",
+    "2, 1, 4, 3",
+    "3, 2, 4, 1",
+    "4, 2, 3, 1"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "To‘g‘ri moslashtirilgan javobni aniqlang: A. Eftaliylar davlati; B. Turk xoqonligi; C. Umumiy. 1. Saljuqiylar tomonidan tugatilgan 2. Ashina xonadoni vakillari tomonidan boshqarilgan 3. Ilk o‘rta asrlarda yurtimiz hududida hukmronlik qilgan 4. Sosoniylar shohi Pero‘z unga qarshi kurash olib borgan 5. Dastlabki poytaxti Buxoro yaqinidagi Poykent va Varaxsha bo‘lgan 6. El hokimi “yabg‘u” (jabg‘u) deb atalgan",
+   "variantlar": [
+    "A-3, 4; B-2, 6; C-1",
+    "A-2, 5; B-4, 6; C-3",
+    "A-4, 5; B-2, 6; C-1",
+    "A-4, 5; B-2, 6; C-3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "XIX asrning birinchi yarmida xaritada 3-raqam bilan berilgan davlat hududi yarmiga qisqarishiga sabab bo‘lgan omilni aniqlang.",
+   "variantlar": [
+    "1846-yil AQSH Oregon shtatini qo‘shib oldi",
+    "1816-yil Texas ajralib, mustaqil respublikaga aylandi",
+    "1846–1848-yillarda AQSH bu mamlakatning shimoliy qismini anneksiya qildi",
+    "Rossiya bilan AQSH kurashi natijasida bahsli hududga aylandi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Mustaqillik yillaridagi yoshlar siyosati haqidagi fikrlarning to‘g‘ri yoki noto‘g‘riligini aniqlang. 1. 2017-yil Prezident BMTning 72-sessiyasida dunyo yoshlari haqida alohida to‘xtaldi 2. 1991-yil “Kamolot” harakati tashkil etildi 3. 2017-yil barcha viloyatlarda Prezident maktablari tashkil etildi 4. 2025-yil O‘zbekiston BMTning “Yoshlar – 2030” strategiyasini amalga oshirayotgan 10 davlat qatoriga kiritildi 5. “Yosh kitobxon” tanlovida 10 yoshdan 30 yoshgacha bo‘lgan bolalar va yoshlar ishtirok etishi mumkin",
+   "variantlar": [
+    "To‘g‘ri – 1, 4, 5; noto‘g‘ri – 2, 3",
+    "To‘g‘ri – 1, 4; noto‘g‘ri – 2, 3, 5",
+    "To‘g‘ri – 1, 5; noto‘g‘ri – 2, 3, 4",
+    "To‘g‘ri – 2, 3, 4; noto‘g‘ri – 1, 5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1723-yilda jung‘orlarning hujumi natijasida ... 1. Qoraqalpoqlarning bir qismi Sirdaryoning yuqori oqimidan Toshkentga, qolganlari daryoning quyi oqimi bo‘ylab Orolga qarab siljidi 2. Kichik juz qozoq xonligiga qaram bo‘lib qoldi 3. Qoraqalpoqlar jung‘orlarga singib ketdi 4. Qoraqalpoqlar shartli ravishda “yuqori” va “quyi” qoraqalpoqlarga bo‘linib qoldi",
+   "variantlar": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "1, 4"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "XIX asrning ikkinchi yarmidagi O‘rta Osiyo davlatlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Buxoro amirligi; 2. Xiva xonligi; 3. Qo‘qon xonligi. a) Aholisi 3 millionga yaqin bo‘lib, O‘rta Osiyoda aholisi eng ko‘p davlat b) Oliy amaldor – devonbegi, uning ixtiyorida qo‘shbegi, mehtar, otaliqdan iborat kengash c) Sharqda Kaspiy dengizi, g‘arbda Eron bilan chegaradosh d) Janubda Amudaryoning chap qirg‘og‘idan boshlanib, shimolda Sirdaryogacha cho‘zilgan",
+   "variantlar": [
+    "1-b, 2-d, 3-a",
+    "1-d, 2-b, 3-a",
+    "1-d, 2-c, 3-b",
+    "1-b, 2-a, 3-b"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1576-yilda Eronda yuzaga kelgan siyosiy inqirozdan foydalangan usmonli sultoni Murod III safaviylarga qarshi urush ochdi. Abdullaxon II bu vaziyatdan qanday foydalandi?",
+   "variantlar": [
+    "Buxoro–Xiva ittifoqi safaviylarga hujum uyushtirdi",
+    "Turkiyaga qarshi kurashda safaviylarga yordam berdi",
+    "Boburiylar bilan ittifoq tuzib Eronga yordam berdi",
+    "Xurosonga bostirib kirib, Mashhad, Nishopur va boshqa shaharlarni egalladi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. Davr Davlat Voqea A Turkiya Chaldiron tekisligidagi jangda safaviylarga zarba berildi 1549-yil B Erkin aholi turli toifalari vakillarining yig‘ilishi 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 7 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar chaqirildi 1640-yil Angliya C 1. 1517-yil 2. Rossiya 3. “Shonli inqilob” sodir bo‘ldi 4. 1514-yil 5. Tunis 6. “Uzoq muddatli parlament” chaqirildi",
+   "variantlar": [
+    "A-1, B-2, C-3",
+    "A-4, B-5, C-3",
+    "A-1, B-5, C-6",
+    "A-4, B-2, C-6"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. Davr Davlat Voqea 1158-yil Germaniya A IX asr B Kirill va Mefodiy slavyan alifbosini yaratib, Injilni slavyan tiliga tarjima qila boshladi C Bolgar podsholigi Asparux yangi davlatga asos soldi 1. Fridrix I Rimga borib toj kiydi va imperator deb e’lon qilindi 2. Polsha 3. 681-yil 4. German imperatori katta qo‘shin bilan Italiyaga yurish boshladi 5. Buyuk Moraviya 6. 843-yil",
+   "variantlar": [
+    "A-1, B-5, C-6",
+    "A-4, B-2, C-6",
+    "A-1, B-2, C-3",
+    "A-4, B-5, C-3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Mezolit davriga oid manzilgohlarni ular joylashgan hududlar bilan moslashtiring: 1. Obishir; 2. Qo‘shilish; 3. Machay. a) Toshkent vohasi b) Farg‘ona vodiysi c) Surxondaryo viloyati d) Qashqadaryo viloyati",
+   "variantlar": [
+    "1-b, 2-a, 3-c",
+    "1-a, 2-b, 3-c",
+    "1-b, 2-c, 3-a",
+    "1-c, 2-a, 3-d"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Midiya va Bobil ittifoqi natijasida qanday voqea sodir bo‘ldi?",
+   "variantlar": [
+    "Ahamoniylar davlati vujudga keldi",
+    "Ossuriya qo‘shinlari tor-mor etilib, Ossuriya davlati barham topdi",
+    "Bobilni forslar bosib oldi",
+    "Misr Old Osiyo ustidan hukmronlik o‘rnatdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "O‘zlashtiruvchi xo‘jalik turlarini aniqlang.",
+   "variantlar": [
+    "Dehqonchilik, baliqchilik",
+    "Termachilik, dehqonchilik",
+    "Ovchilik, termachilik",
+    "Chorvachilik, ovchilik"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Neolit davrida kashf etilgan va kundalik hayotda muhim o‘rin tutgan hunarmandchilik turlarini aniqlang.",
+   "variantlar": [
+    "Kulolchilik, to‘quvchilik",
+    "Temirchilik, zargarlik",
+    "Misgarlik, shishasozlik",
+    "Qurolsozlik, kemasozlik"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Makedoniyalik Aleksandrning O‘rta Osiyoda qal’a-shaharlar (Aleksandriyalar) qurdirishdan maqsadi nima edi?",
+   "variantlar": [
+    "Yunon tilini majburan joriy etish",
+    "O‘rta Osiyo hududlarini bir-biri bilan bog‘lab, yagona harbiy-strategik tizimga aylantirish",
+    "Buyuk ipak yo‘lini ochish",
+    "Mahalliy hukmdorlarga in’om qilish"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Turk xoqonligi davrida Sug‘d boshqaruviga oid matnni to‘ldiring: “Sug‘d hududlariga hozirgi ..1.. bo‘lgan yerlar kirgan. Buxoro esa ..2.. mustaqil mulklar ittifoqidan iborat bo‘lgan. Sug‘dning mahalliy hokimlari ayrim vaqtlarda ..3.. mustaqil hukmdorlari bilan birlashar edilar.”",
+   "variantlar": [
+    "1-Samarqanddan Buxorogacha; 2-VI asrdan; 3-Farg‘ona va Choch",
+    "1-Panjikentdan Karmanagacha; 2-VI asrdan; 3-Farg‘ona va Xorazm",
+    "1-Panjikentdan Karmanagacha; 2-VII asrdan boshlab; 3-Choch va Xorazm",
+    "1-Kesh va Naxshabdan Karmanagacha; 2-VIII asrdan; 3-Choch va Farg‘ona"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Nuqtalar o‘rnini to‘ldiring: “G‘aznaviylar davrida hojiblikning ulug‘ hojib, saroy hojibi, navbatchi hojib, hojib-jomador shakllari bo‘lgan. Mahmud G‘aznaviydan so‘ng bevosita hokimiyat ishlarini qo‘lga olgan ulug‘ hojib ..A.. bo‘lgan. Rasmiy marosimlarda ulug‘ hojib ..B.. turgan, janglarda unga ..C.. boshchilik qilish yuklatilgan.”",
+   "variantlar": [
+    "A-Ali Qarib; B-hukmdorga eng yaqin joyda; C-qo‘shinning eng salmoqli va mas’uliyatli qismiga",
+    "A-Alptegin; B-vazir yonida; C-qo‘shin ortiga",
+    "A-Ali Qarib; B-saroy darvozasida; C-xos soqchilarga",
+    "A-Abu Ali Simjur; B-hukmdorga eng yaqin joyda; C-qo‘shin markaziga 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 9 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Mahmud G‘aznaviy qanday xizmati uchun “Sayfuddavla” (“Davlat qilichi”) unvonini olgan?",
+   "variantlar": [
+    "Hindistonga 17 marta yurish qilgani uchun",
+    "Somoniylarning qoraxoniylarga tayangan dushmanlari – Abu Ali Simjur va Foyiq qo‘shinlarini mag‘lub etgani uchun",
+    "Rayni egallagani uchun",
+    "Dandanaqon jangidagi g‘alabasi uchun"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Olimlarni ularga oid ma’lumotlar bilan moslashtiring: 1. Abu Nasr Forobiy; 2. Ahmad Farg‘oniy. a) Forob (O‘tror)da tug‘ilgan, “Al-muallim as-Soniy” (“Ikkinchi muallim”), “Sharq Arastusi” unvonlariga sazovor bo‘lgan b) Quva qishlog‘ida tug‘ilgan; 861-yil Qohira yaqinidagi Ravzo orolida “nilometr” yasagan c) 160 dan ortiq asar yaratgan, musiqani tarbiya omili deb bilgan d) Yevropada “Alfraganus” nomi bilan tanilgan; oydagi kraterlardan biri uning nomi bilan atalgan",
+   "variantlar": [
+    "1-a, c; 2-b, d",
+    "1-a, b; 2-c, d",
+    "1-b, d; 2-a, c",
+    "1-a, d; 2-b, c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Saljuqiylar hukmdorlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Saljuq; 2. To‘g‘rulbek; 3. Malikshoh. a) X asrda bir qancha qabilalar sardori, katta harbiy kuch boshlig‘i darajasiga erishgan b) Bag‘dod xalifasi unga “Malik al-Mashriq” (“Sharq hukmdori”) va “Rukn ad-din” nomini bergan c) Uning zamonida Samarqand, Buxoro, Farg‘ona saljuqiylar qo‘l ostida birlashib, saltanat Sharqiy Turkistondan O‘rta dengizgacha cho‘zilgan d) 1071-yil Kichik Osiyoda Vizantiya imperatori Roman IV Diogenni yenggan",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-a, 2-d, 3-c",
+    "1-b, 2-a, 3-d",
+    "1-a, 2-c, 3-b"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Jaloliddin Manguberdi janglarini ularga oid ma’lumotlar bilan moslashtiring: 1. Parvon jangi; 2. Sind daryosi bo‘yidagi jang. a) G‘azna yaqinida Shiki Xutuxu no‘yon boshliq 45 minglik qo‘shin yengildi b) Chingizxon asosiy kuchlarni qanotlarga tashlab, Jaloliddin mag‘lub bo‘ldi; u otda daryodan sakrab o‘tdi c) Jangdan keyin o‘ljalar taqsimotida Sayfiddin Ig‘roq, A’zam Malik, Muzaffar Malik qo‘shindan ajrab ketdi d) Daryoning bir tomoni “Ot sakrash”, narigi tomoni “Cho‘li Jaloliy” deb atala boshladi",
+   "variantlar": [
+    "1-a, c; 2-b, d",
+    "1-a, b; 2-c, d",
+    "1-b, d; 2-a, c",
+    "1-a, d; 2-b, c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Berilgan voqea va natijalarni tahlil qilib, to‘g‘ri yoki noto‘g‘riligini aniqlang. № Voqea Natija 1 1227-yil sentyabrda Isfahon yaqinida Jaloliddin va Taynol no‘yon qo‘shinlari to‘qnashdi Jaloliddin yengildi 2 1218-yil O‘tror hokimi Inolchiq (G‘oyirxon) mo‘g‘ul savdo karvonini josuslikda ayblab qirib tashladi Chingizxon Inolchiqni topshirishni talab qildi, rad javobi urushga bahona bo‘ldi 3 Shohrux Xalil Sultonni asir olgan Amir Xudoydod qo‘shinlarini yengdi Xalil Sulton asirlikdan ozod qilindi 4 1346-yil Qarshi yaqinida Qozonxon va amir Qazag‘on to‘qnashdi Qozonxon g‘alaba qozondi",
+   "variantlar": [
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-noto‘g‘ri"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Chingizxon va Xorazmshohlar o‘rtasidagi urushga bahona bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "Xorazmshoh Chingizxonga qarshi Qoraxitoylar bilan ittifoq tuzdi",
+    "Mahmud Yalavoch Xorazmshohni aldadi",
+    "O‘tror hokimi Inolchiq savdo karvonini qirib tashladi, keyin Chingizxon elchisi ibn Kafraj Bug‘ro o‘ldirildi",
+    "Jo‘chi qo‘shini Irg‘iz bo‘yida Xorazmshohga hujum qildi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Temuriylar davri me’moriy inshootlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Bibixonim jome masjidi; 2. Ko‘ksaroy; 3. Bog‘i Dilkusho. a) Amir Temurning ark ichida qurilgan to‘rt qavatli qarorgohi va xazinasi b) Samarqand atrofidagi mashhur bog‘lardan biri (sharq tomonda) c) Ulug‘bek tomonidan Buxoroda qurilgan madrasa d) O‘z davrida Sharqdagi eng ulkan jome masjidlaridan biri",
+   "variantlar": [
+    "1-a, 2-d, 3-b",
+    "1-d, 2-b, 3-a",
+    "1-c, 2-a, 3-b",
+    "1-d, 2-a, 3-b"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Shayboniy Ubaydullaxonga tegishli ma’lumotlarni aniqlang. 1. 1533-yilda davlat poytaxtini Samarqanddan Buxoroga ko‘chirdi 2. Ikki marta Hirotni eronliklardan tortib oldi 3. 1708-yilda pul islohotini o‘tkazdi 4. “Ubaydiy” taxallusi bilan she’rlar yozdi 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 11 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar 5. Javshan qalmiq boshchiligidagi suiqasdda o‘ldirildi",
+   "variantlar": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4",
+    "3, 4, 5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Hukmdorlarni ularga oid ma’lumotlar bilan moslashtiring: 1. Abdulazizxon (shayboniy); 2. Abdullaxon II; 3. Abdulmo‘minxon. a) Kutubxonasida “kotiblar podshohi” Amir Ali Husayniy, kitobdor Sulton Mirak Munshiy faoliyat yuritgan b) 1557-yil Buxoroni egallab, mamlakatni birlashtirdi, markazlashgan boshqaruvni tikladi c) Otasi vafotidan (1598) so‘ng taxtga chiqib, olti oy hukmronlik qildi; Murod III ga Eronga qarshi birga kurashish taklifi bilan xat yozgan d) Shayboniylar sulolasining so‘nggi vakili",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-b, 2-a, 3-d",
+    "1-a, 2-d, 3-c",
+    "1-c, 2-b, 3-a"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Qo‘qon xonlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Erdonaxon; 2. Olimxon; 3. Muhammad Alixon (Madalixon). a) Minglar orasida birinchi bo‘lib xon unvonini olgan; O‘sh, O‘zgan, 1758-yil Xo‘jand va O‘ratepani egallagan b) Qattiq harbiy intizom joriy qilgan, tarxon yerlarini qayta tekshirgan; 1810-yil Toshkent bekligini qo‘shib olgan c) 1831-yil beklarbegi unvonini joriy qilgan; Qorategin, Ko‘lob, Darvoz, O‘ratepani qo‘shib olgan; choy savdosini nazoratga olgan d) 1709-yil xonlikka asos solgan",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-d, 2-b, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-b, 2-a, 3-c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Shaxslarni ularga oid ma’lumotlar bilan moslashtiring: 1. Alimqul; 2. Jo‘rabek; 3. Muhammad Yoqub. a) Qo‘qon xonining amirlashkari; Turkiston va Chimkent mudofaasiga rahbarlik qilgan, 1865-yil Toshkent mudofaasida halok bo‘lgan b) Kitob begi; Shahrisabz begi Bobobek bilan birga Samarqandda Rossiya qo‘shinlariga qarshi kurashgan c) Toshkent eski shahar oqsoqoli; 1892-yil olomondan qo‘rqib shahar boshlig‘i huzuriga borgan d) Andijon qo‘zg‘oloni (1898) rahbari",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-b, 2-a, 3-d",
+    "1-a, 2-b, 3-d",
+    "1-c, 2-b, 3-a"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1867-yilgi “Turkiston o‘lkasini boshqarish haqidagi Nizom” loyihasi bilan bog‘liq o‘zgarishlarni aniqlang. 1. Turkiston general-gubernatorligi va Turkiston harbiy okrugi tuzildi, markaz – Toshkent 2. O‘troq aholi bir bosqichli tizimda oqsoqolliklarga, chorvador aholi ikki bosqichli – volost va ovullarga birlashtirildi 3. Har bir oqsoqollik 100–200 xonadon, ovul 100–200 o‘tov, volost 1000–2000 o‘tovdan iborat qilib belgilandi 4. Buxoro amirligi Rossiya protektoratiga aylandi",
+   "variantlar": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 3, 4 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 12 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Turkistonda “harbiy kommunizm” siyosatining mohiyatini aniqlang.",
+   "variantlar": [
+    "Xususiy savdo va tadbirkorlikka erkinlik berish",
+    "Sanoatni davlat qo‘lida jamlab, oziq-ovqat razvyorstkasini joriy etish va dehqonlardan ortiqcha mahsulotni majburiy yig‘ib olish",
+    "Oziq-ovqat razvyorstkasini oziq-ovqat solig‘i bilan almashtirish",
+    "Yer-suv islohoti orqali yerlarni dehqonlarga bo‘lib berish"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ikkinchi jahon urushi qatnashchisi: “Moskva uchun janglarda hamshira, minomyotchi va pulemyotchi sifatida qatnashgan, snayperlikni o‘rganib, 129 fashistni yo‘q qilgan, Leningrad yo‘nalishidagi jangda og‘ir yaralangan o‘zbek qizi”. Bu kim?",
+   "variantlar": [
+    "Sobira Yunusova",
+    "Zebo G‘aniyeva",
+    "Halima Nosirova",
+    "Zulfiya Isroilova"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Quyidagi madaniyat maskanlarini xronologik tartibda joylashtiring. 1. Toshkentda “Turkiston” san’at saroyi ish boshladi 2. Hamza nomidagi o‘zbek davlat akademik drama teatriga “Milliy teatr” maqomi berildi 3. Farg‘ona viloyati teatr-konsert saroyi ochildi 4. O‘zbekistonda ilk bor “Turon” harbiy teatr studiyasi tashkil etildi",
+   "variantlar": [
+    "1, 2, 3, 4",
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "4, 1, 2, 3"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "2017-yil BMT Bosh Assambleyasining 72-sessiyasida Sh. Mirziyoyev ilgari surgan tashabbuslarni aniqlang. 1. “Ma’rifat va diniy bag‘rikenglik” rezolyutsiyasini qabul qilish 2. BMTning Yoshlar huquqlari to‘g‘risidagi xalqaro konvensiyasini ishlab chiqish 3. Markaziy Osiyo davlatlari rahbarlarining muntazam maslahat uchrashuvlarini o‘tkazish 4. Markaziy Osiyoni yadro qurolidan xoli hudud deb e’lon qilish",
+   "variantlar": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 3, 4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O‘zbekistonda 2022-yilda kam ta’minlangan oilalarni aniqlash va ularga manzilli yordam ko‘rsatish maqsadida qanday tizim ishga tushirildi?",
+   "variantlar": [
+    "“Temir daftar”",
+    "“Ijtimoiy himoya yagona reestri” axborot tizimi",
+    "“Inson” ijtimoiy xizmatlar markazi",
+    "“Yoshlar daftari”"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Muqaddas Rim imperiyasi imperatorlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Otton I; 2. Fridrix I Barbarossa; 3. Otton III. a) 1176-yil Lenyano jangida italiyaliklardan mag‘lubiyatga uchradi b) 962-yil Rim papasi Ioann XII tomonidan imperator deb e’lon qilindi c) 955-yil Lex daryosi bo‘yida vengerlarni yengdi va qirollikka asos soldi d) Butun xristian dunyosini birlashtirishni orzu qilib, Rimni doimiy poytaxtga aylantirishga urindi",
+   "variantlar": [
+    "1-b, 2-a, 3-d",
+    "1-c, 2-a, 3-d",
+    "1-b, 2-d, 3-a",
+    "1-a, 2-b, 3-d"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Angliya qiroli Ioann (Yersiz Ioann) davriga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Angliya Fransiyadagi deyarli barcha yerlarini yo‘qotdi 2. Birinchi marta jon solig‘i joriy etildi 3. Kenterberi arxiyepiskopini saylash masalasida papa Innokentiy III bilan munosabatlar buzildi 4. Gastings jangida g‘alaba qozonildi",
+   "variantlar": [
+    "1, 3",
+    "2, 3",
+    "1, 4",
+    "2, 4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Angliya qiroli Richard II hukmronligi davriga oid voqeani aniqlang.",
+   "variantlar": [
+    "“Erkinlikning buyuk xartiyasi” imzolandi",
+    "1377-yil Angliya tarixida birinchi marta jon solig‘i joriy qilindi, 1381-yil Uot Tayler qo‘zg‘oloni bo‘ldi",
+    "“Qalqon puli” solig‘i joriy etildi",
+    "Parlament ilk bor chaqirildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Kastiliya qirolligi va qirol Alfonso X ga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Yevropada toifa vakillarining ilk yig‘ini – kortes Kastiliyada 1137-yilda chaqirilgan 2. 1188-yildan kortesda shaharliklar va dehqonlar vakillari ham qatnasha boshlagan 3. Alfonso X Rim huquqiga asoslangan “Huquqning yetti bo‘limi” qonunlar to‘plamini yaratgan 4. Alfonso X davrida Granada amirligi qulatildi 5. Alfonso X Salamanka universitetida rasadxona qurdirgan, Toledo tarjimashunoslik maktabi rivojlangan",
+   "variantlar": [
+    "1, 2, 3, 5",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Sayfiddin Qutuz faoliyatiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Misrda Fotimiylar sulolasiga asos soldi",
+    "1260-yil mamluklar qo‘shiniga boshchilik qilib, mo‘g‘ullarni yengdi va ularning Yaqin Sharq va Afrikaga yurishini to‘xtatdi",
+    "Salibchilardan Quddusni ozod qildi",
+    "Konstantinopolni egallab, Lotin imperiyasini tugatdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Nuriddin Zangiy faoliyatiga oid to‘g‘ri ma’lumotlarni aniqlang. 1. 1146-yil otasi Imomiddin Zangiy o‘rniga taxtga o‘tirdi 2. 1155-yil Damashqni egallab, Suriyada yagona musulmon hokimiyatini o‘rnatdi 3. 1169-yil Shirkuh va Salohiddin boshchiligida qo‘shin yuborib, Misrni egalladi 4. 1187-yil Hittin jangida salibchilarni yengib, Quddusni ozod qildi",
+   "variantlar": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 3, 4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Dehli sultoni Alouddin Xiljiy faoliyatiga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Xiljiylar sulolasiga asos soldi 2. Kuchli qo‘shin tuzib, Dekan, Gujarot va Rajastonni egalladi 3. Kuchli qo‘shin yordamida shimoldan mo‘g‘ullar hujumlarini qaytardi 4. Poytaxtni Dehlidan Agraga ko‘chirdi",
+   "variantlar": [
+    "1, 2",
+    "2, 3",
+    "3, 4",
+    "1, 4"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ikkinchi Bolgariya podshohligi va Asen II davriga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "1018-yil Bolgariya Vizantiyadan mustaqillikka erishdi",
+    "Asen II davrida Bolgariya Bolqondagi eng katta mamlakatga aylanib, Frakiya, Makedoniya, Epir va Fessaliyaning bir qismi qo‘shib olindi, birinchi marta oltin pul zarb qilindi",
+    "Asparux davrida Kirill va Mefodiy alifbo yaratdi",
+    "Asen II Usmoniylar bilan ittifoq tuzdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Koguryo qirolligiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Asoschisi – Tangun, poytaxti Kyondju",
+    "Asoschisi – Jumong (Tonmyon); poytaxti dastlab Kunneson qal’asi bo‘lib, V asrda Pxenyanga ko‘chirilgan",
+    "Asoschisi – Van Gon, poytaxti Kegyon",
+    "Asoschisi – Li Song Gye, poytaxti Xanson (Seul)"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. Yil Davlat Voqea 1808-yil Rossiya A 1832-yil B Rossiya imperiyasining tarkibiy qismi deb e’lon qilindi XIX asr (Mahmud II islohotlari) Usmoniylar imperiyasi C 1859-yil Misr D 👉 @tarixdan_tomchi, 👉 @tarixdan_testlar_bh, 👉 @tarix_tilsimi 15 Zaxiriddin JUMANAZAROV Bahrom HIKMATOV Husanboy XOLDOROV 2026-yil 12-noyabr attestatsiya imtihonlarida tushgan savollar 1. Yarmarkalarda dehqonlarni sotish taqiqlandi 2. Polsha qirolligi 3. Harbiy-len (timar) tizimini bekor qilish, ichki bojxonalarga barham berish 4. Suvaysh kanalini qazish boshlandi 5. Krepostnoylik huquqi bekor qilindi 6. Finlandiya",
+   "variantlar": [
+    "A-1, B-2, C-3, D-4",
+    "A-5, B-2, C-3, D-4",
+    "A-1, B-6, C-3, D-4",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Xaritada 2-raqam bilan belgilangan davlatda Salim III o‘tkazgan “Nizom-i jadid” (“Yangi tuzum”) islohotlarining asosiy mazmuni nima edi?",
+   "variantlar": [
+    "Yanicharlar korpusini kuchaytirish",
+    "Armiyani Yevropa namunasida qayta tuzish, harbiy muhandislik va dengiz floti bilim yurtlarini ochish, flotni qayta tashkil etish orqali markaziy hokimiyatni kuchaytirish",
+    "Konstitutsiya qabul qilib, parlament tuzish",
+    "Diniy hokimiyatni davlatdan ajratish"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "XIX asrda Liviyada sodir bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "Italiya Liviyani mustamlakaga aylantirdi",
+    "1832-yil usmonlilar Ali Qaramoniyni asir olib, Qaramoniylar sulolasi jangsiz ag‘darildi; XIX asr 40–50-yillarida Senusiyya birodarligi ta’siri kuchaydi",
+    "BMT Liviyaga mustaqillik berdi",
+    "Tripoli ispan armiyasi tomonidan zabt etildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Duayt Eyzenxauer haqida to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Demokratlar partiyasidan saylangan, “Yangi kurs” muallifi",
+    "Urush yillari AQShning Yevropadagi qo‘shinlari qo‘mondoni, 1952-yilgi saylovda g‘olib respublikachi; ichki siyosatda demokratlar siyosatini biroz o‘zgarishlar bilan davom ettirgan realist siyosatchi",
+    "1963-yil Dallasda o‘ldirilgan prezident",
+    "Uotergeyt mojarosi tufayli iste’foga chiqqan"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. Yil Hujjat Mazmuni 1951-yil A Yevropa ko‘mir va po‘lat birlashmasi tuzildi 1957-yil Rim shartnomasi B C Maastrixt shartnomasi Yevropa Ittifoqi tuzildi 1. Parij shartnomasi 2. Yevropa iqtisodiy hamjamiyati (YIH) va Yevratom tuzildi 3. 1992-yil 4. NATO tuzildi 5. 1993-yil 6. Vestfal tinchligi",
+   "variantlar": [
+    "A-1, B-2, C-3",
+    "A-6, B-2, C-5",
+    "A-1, B-4, C-3",
+    "A-1, B-2, C-5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "XX asrning 90-yillari boshida Buyuk Britaniyada konservatorlar (J. Meyjor) hukumati o‘tkazgan soliq islohoti va xususiylashtirish urinishlari qanday natija berdi?",
+   "variantlar": [
+    "Konservatorlar obro‘si oshib, 1997-yil saylovda g‘alaba qozondi",
+    "Aholining qarshiligiga uchradi, konservatorlar obro‘sini ko‘tarmadi; 1997-yil saylovda leyboristlar g‘olib chiqib, E. Bler hukumat boshlig‘i bo‘ldi",
+    "Buyuk Britaniya YIdan chiqdi",
+    "Shotlandiya mustaqillikka erishdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Eron prezidenti Ibrohim Raisiyga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "1997-yil saylangan islohotchi prezident",
+    "2021-yil saylangan, ultrakonservativ qanot vakili; sanksiyalarni bekor qilishga intilgan, G‘arb bilan qat’iy munosabat tarafdori; 2024-yil aviahalokatda halok bo‘lgan",
+    "2015-yil yadro dasturi bo‘yicha “oltilik” bilan bitim imzolagan",
+    "2024-yil iyulda saylangan, Eronni BRIKSga a’zo qilgan"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Armanistondagi “Baxmal inqilob”dan (2018) keyin sodir bo‘lgan voqeani aniqlang.",
+   "variantlar": [
+    "S. Sargsyan bosh vazir etib saylandi",
+    "2025-yil mart oyida Armaniston KXShTga badal to‘lashdan bosh tortdi",
+    "Armaniston MDHdan chiqdi",
+    "Tog‘li Qorabog‘da Armaniston suvereniteti tiklandi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Saudiya Arabistonida XX–XXI asrlarda sodir bo‘lgan voqealarni aniqlang. 1. Amerikaning “Aramco” kompaniyasi bilan neft qazib olish bo‘yicha kelishuv 2. 1990-yillarda mamlakat tarixidagi birinchi konstitutsiya qabul qilindi 3. Podshoh Abdulloh davrida (2005–2015) mahalliy kengashlarga saylovlar o‘tkazilib, JSTga a’zo bo‘lindi 4. 1958-yil harbiy to‘ntarish natijasida podshoh Feysal o‘ldirildi",
+   "variantlar": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 3, 4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1973-yil taxtdan ag‘darilgan, ilmli, modernizatsiya muhimligini his etgan, ammo keskin islohotlar o‘tkazmagan hukmdorni aniqlang.",
+   "variantlar": [
+    "Muhammad Zohirshoh",
+    "Muhammad Rizo Pahlaviy",
+    "Rizoxon",
+    "Jamol Abdul Nosir"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Jargo‘ton manzilgohi joylashgan hududni aniqlang.",
+   "variantlar": [
+    "Buxoro",
+    "Qashqadaryo",
+    "Samarqand",
+    "Surxondaryo"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Makedoniyalik Aleksandrning O‘rta Osiyoda_ qal’a-shaharlar (Aleksandriyalar) qurdirishdan maqsadi nima edi?",
+   "variantlar": [
+    "Yunon tilini majburan joriy etish",
+    "O'‘rta Osiyo hududlarini bir-biri bilan bog‘lab, yagona harbiy-strategik tizimga aylantirish",
+    "Buyuk ipak yo'lini ochish",
+    "Mahalliy hukmdorlarga in’om qilish"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Zardushtiylikda Anahita qanday ma’buda hisoblangan?",
+   "variantlar": [
+    "Quyosh va yorug‘lik ma’budi",
+    "Hosildorlik va suv ma’budasi",
+    "Yovuzlik va o‘lim ma’budi",
+    "Oliy xudo"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Mil. avv. IV—-III asrlarda Xorazm shaharsozlik markaziga aylandi. Qaysi qatorda faqat qadimgi Xorazm shaharlari berilgan?",
+   "variantlar": [
+    "Afrosiyob, Yerqo‘rg‘on, Bozorgal’a, Tuproqgqal’a",
+    "Xiva, Jonbosqal’a, Bozorgal’a, Tuproqqal’a",
+    "Kampirtepa, Dalvarzintepa, Xiva, Jonbosqal’a",
+    "Jargo‘ton, Sopollitepa, Jonbosqal’a, Xiva"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Nuqtalar o‘rnini to‘ldiring: “Ray hukmdori ..A..ning hali voyaga yetmaganligi tufayli Rayni o‘g‘li nomidan Sayida Xotun idora qilardi. Mahmud G‘aznaviy xutbaga o‘z nomini qo‘shib o‘qitishni va Sulton Mahmud nomi bilan ..B.. chiqarishni talab qildi. Sulton Mahmud Rayga gqo‘shin tortib, ..C.. shaharni o‘z hukmronligiga o‘tkazdi.”",
+   "variantlar": [
+    "A-Faxriddin Davlo, B-oltin tanga, C-Sayida Xotun vafotidan keyin",
+    "A-Najmiddin Davlo, B-mis tanga, C-1029-yil",
+    "A-Zahiriddin Davlo, B-farmon, C-29 yildan keyin",
+    "A-Majdiddin Davlo, B-tanga pul, C-1029-yil"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "To‘g‘ri moslashtirilgan javobni aniqlang: A. Eftaliylar davlati; B. Turk xoqonligi; C. Umunmiy. 1. Saljuqiylar tomonidan tugatilgan 2. Ashina xonadoni vakillari tomonidan boshqarilgan 3. Ilk o‘rta asrlarda yurtimiz hududida hukmronlik qilgan 4. Sosoniylar shohi Pero‘z unga qgarshi kurash olib borgan 5. Dastlabki poytaxti Buxoro yaqinidagi Poykent va Varaxsha bo‘lgan 6. El hokimi “yabg‘u” (jabg‘u) deb atalgan",
+   "variantlar": [
+    "A-3, 4; B-2, 6; C-1",
+    "A-2, 5; B-4, 6; C-3",
+    "A-4, 5; B-2, 6; C-1",
+    "A-4, 5; B-2, 6; C-3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Nugtalar o‘rnini to‘ldiring: “G‘aznaviylar davrida hojiblikning ulug‘ hojib, saroy hojibi, navbatchi hojib, hojib-jomador shakllari bo‘lgan. Mahmud G‘aznaviydan so‘ng bevosita hokimiyat ishlarini qo‘lga olgan ulug‘ hojib ..A.. bo‘lgan. Rasmiy marosimlarda ulug‘ hojib ..B.. turgan, janglarda unga ..C.. boshchilik qilish yuklatilgan.”",
+   "variantlar": [
+    "A-Ali Qarib; B-hukmdorga eng yaqin joyda; C-qo‘shinning eng salmogqli va mas’uliyatli qismiga",
+    "A-Alptegin; B-vazir yonida; C-go‘shin ortiga",
+    "A-Ali Qarib; B-saroy darvozasida; C-xos soqchilarga",
+    "A-Abu Ali Simjur; B-hukmdorga eng yaqin joyda; C-qo‘shin markaziga"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Saljugiylar hukmdorlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Saljuq; 2. To‘g‘rulbek; 3. Malikshoh. a) X asrda bir qancha qabilalar sardori, katta harbiy kuch boshlig‘i darajasiga erishgan b) Bag‘dod xalifasi unga “Malik al-Mashriq” (“Sharq hukmdori”) va “Rukn ad-din” nomini bergan c) Uning zamonida Samarqand, Buxoro, Farg‘ona saljuqiylar qo‘l ostida birlashib, saltanat Sharqiy Turkistondan O‘rta dengizgacha cho‘zilgan d) 1071-yil Kichik Osiyoda Vizantiya imperatori Roman IV Diogenni yenggan",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-a, 2-d, 3-c",
+    "1-b, 2-a, 3-d",
+    "1-a, 2-c, 3-b"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O‘rta asr shaharlarining tashqi savdo-hunarmandchilik gismi qanday atalgan?",
+   "variantlar": [
+    "Rabod",
+    "Ark",
+    "Shahriston",
+    "Ko‘handiz"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Muqanna va Rofe ibn Lays qo‘zg‘olonlariga oid ma’lumotlarni moslashtiring: 1. Muganna qo‘zg‘oloni; 2. Rofe ibn Lays qo‘zg‘oloni. a) “Oq kiyimlilar” harakati; markazi Kesh vohasidagi Som qal’asi; 783-yilda qal’a olingach rahbar o‘z joniga qasd qildi b) 806-yilda Samarganddan boshlanib, Shosh, Farg‘ona, Buxoro, Naxshab, Xorazmga tarqaldi c) Xuroson noibi Ma’mun Somonxudot nabiralari yordamida rahbarni taslim bo‘lishga majbur qildi d) Rahbari marvlik kudungar, yuziga parda tutgani uchun “Niqobdor” deb atalgan",
+   "variantlar": [
+    "la, d; 2-b, ¢",
+    "1-a, b; 2-c, d",
+    "Lb, c; 2-a, d",
+    "1-a, c; 2-b, d"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "G‘aznaviylar (I) va Saljuqiylar (II) ga xos hamda ikkalasi uchun umumiy (III) belgilarni aniqlang. 1. Sulola asoschisi Sabuqtegin barsxon turkiy qabilasidan bo‘lgan 2. Bag‘dod xalifasi hukmdorga “Malik al-Mashriq” nomini bergan 3. 1040-yilgi Dandanaqon jangi ishtirokchisi 4. 1017-yilda Hazorasp yonidagi jangda Xorazm qo‘shinini mag*‘lub etgan 5. Hukmdori Alp Arslon Roman IV Diogenni yenggan 6. Bag‘dod xalifasini tan olib, undan faxriy unvon olgan 7. Bosh vaziri Nizomulmulk “Siyosatnoma” asarini yozgan",
+   "variantlar": [
+    "1-4; 1-1, 2, 5, 7; M1 -3, 6",
+    "I-1, 4; I - 2, 5; III - 3, 6, 7",
+    "I-1, 4; 1-2, 5, 7; I -3,6",
+    "I-1, 4, 6; 1-2, 5, 7; 1-3"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Turk xogonligining eftaliylarga qarshi kurashiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Turk xogonligi eftaliylar bilan ittifoq tuzib, sosoniylarga qarshi kurashdi",
+    "Turk xogonligi sosoniylar hukmdori Xusrav I Anushervon bilan eftaliylarga qarshi harbiy ittifoq tuzdi; eftaliylar davlati 563-567-yillarda parchalandi",
+    "Eftaliylar sosoniy shoh Pero‘zni 563-yilda asir oldi",
+    "Eftaliylar davlati arablar tomonidan tugatildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Somoniylar sulolasining shajarasi manbalarda kimga borib taqaladi?",
+   "variantlar": [
+    "Sosoniy shoh Xurmazd IV ning harbiy qgo‘mondoni Bahrom Chubinga",
+    "Afrig‘ga",
+    "Ashina xonadoniga",
+    "Abu Muslimga"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Xorazmshohlar Takash (I) va Alovuddin Muhammad (II) ga xos hamda ikkalasi uchun umumiy (III) belgilarni aniqlang. 1. Ukasi Sultonshoh Mahmud bilan taxt uchun kurashgan 2. Movarounnahrdan qoraxitoylarni haydab chigargan 3. Xorazmshohlar (anushteginiylar) sulolasi vakili 4. 1194-yilda Eronni qo‘shib olgan, G‘arbiy Eronning bir qismi va Kirmonni bo‘ysundirgan 5. Vazir lavozimini bekor qilib, olti vakildan iborat kengash joriy etgan 6. Davlat hududini Eron hisobiga kengaytirgan",
+   "variantlar": [
+    "I-1, 4; IL-2, 5; Il -3,6",
+    "1-1, 2; 1-4, 5; I - 3,6",
+    "I-4, 5; 1-1, 2; M-3,6",
+    "I-1, 4, 6; I - 2, 5; 1-3"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "G‘aznaviylar (I) va Qoraxoniylar (II) ga xos hamda ikkalasi uchun umumiy (III) belgilarni aniqlang. 1. Poytaxti G‘azna, 1017-yilda Xorazmni bo‘ysundirgan 2. Siyosiy markazlari Bolasog‘un va Qoshg*‘ar 3. Turkiy sulola, islom davlati 4. 1040-yilda Dandanagonda saljuqiylardan yengilgan 5. Yusuf Xos Hojibning “Qutadg‘u bilig” asari shu davlatda yozilgan 6. Somoniylar hududlari ular o‘rtasida bo‘lingan",
+   "variantlar": [
+    "I-1, 4; 1-2, 5; 1-3, 6",
+    "I-1, 5; Il - 2, 4; II - 3,6",
+    "I-1, 4, 6; 1- 2,5; 1-3",
+    "I- 4; I - 2, 5; II -1, 3, 6"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O‘rta asr hukmdorlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Buyuk Alfred; 2. Genrix II (Angliya); 3. Vilgelm I. a) Baronlarga harbiy xizmat o‘rniga “qalgon puli” to‘lashga ruxsat berildi b) “Daniyaliklar puli” solig‘i joriy etildi c) “Erkinlikning buyuk xartiyasi’ni imzoladi d) Gastings jangida g‘alaba qozondi",
+   "variantlar": [
+    "1-a, 2-b, 3-d",
+    "1-b, 2-a, 3-d",
+    "1-d, 2-b, 3-a",
+    "1-b, 2-c, 3-d"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. IX asr Kirill va Mefodiy slavyan alifbosini yaratib, Injilni iat dha | 1. Fridrix I Rimga borib toj kiydi va imperator deb e’lon qilindi 2. Polsha 3. 681-yil 4. German imperatori katta qo‘shin bilan Italiyaga yurish boshladi 5. Buyuk Moraviya 6. 843-yil",
+   "variantlar": [
+    "A-1, B-5, C-6",
+    "A-4, B-2, C-6",
+    "A-1, B-2, C-3",
+    "A-4, B-5, C-3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Koguryo gqirolligiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Asoschisi - Tangun, poytaxti Kyondju",
+    "Asoschisi - Jumong (Tonmyon); poytaxti dastlab Kunneson qal’asi bo‘lib, V asrda Pxenyanga ko‘chirilgan",
+    "Asoschisi - Van Gon, poytaxti Kegyon",
+    "Asoschisi — Li Song Gye, poytaxti Xanson (Seul)"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1066-yilda Gastings jangi natijasida Angliyada qanday o‘zgarish yuz berdi?",
+   "variantlar": [
+    "Eduard anglosakslar hukmronligini tikladi",
+    "Baronlarga “qalgon puli” to‘lashga ruxsat berildi",
+    "Daniya qiroli Kanut yirik davlat tuzdi",
+    "Normandiya gersogi Vilgelm I o‘zini Angliya qiroli deb e’lon qildi; eng yaxshi yerlar va o‘rmonlar qirol qo‘riqxonalari deb e’lon qilindi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Angliya qgiroli Buyuk Alfred (871-900) faoliyatiga oid to‘g‘ri ma’lumotlarni aniqlang. 1. “Daniyaliklar puli” deb atalgan doimiy soliqni joriy qildi 2. 1066-yilda Gastings jangida g‘alaba qozondi 3. 879-yilda normannilarni ingliz yerlarining daxlsizligini tan olish haqidagi shartnomaga majbur etdi 4. Baronlarga “qalgon puli” to‘lashga ruxsat berdi 5. Uning davrida “Anglosakson solnomasi” tuzildi",
+   "variantlar": [
+    "1, 3,5",
+    "2,/3;5",
+    "3, 4,5",
+    "1, 2,4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. [esivil = |B Asparux ilk slavyan davlatiga asos soldi 1. Fridrix I Italiyaning shimoliy shaharlarini bo‘ysundirdi, Milan boshchiligida Lombardiya shaharlari qo‘zg‘olon ko‘tardi 2. Kiyev Rusi 3. Bulg‘or podsholigi 4. 863-yil 5. Fridrix I Rimda toj kiyib, imperator deb e’lon qilindi 6. 988-yil",
+   "variantlar": [
+    "A-1, B-2, C-6",
+    "A-5, B-2, C-4",
+    "A-5, B-3, C-4",
+    "A-1, B-3, C-4"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Salib yurishlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Birinchi (1096-1099); 2. Ikkinchi (1147-1149); 3. Uchinchi (1189-1192). a) Ritsarlar Konstantinopolda Aleksey I ga vassallik qasamyodi berdi; Quddus olinib, salibchilar davlatlari tuzildi b) Nuriddin Zangiyga qarshi, Fransiya va Germaniya qirollari qatnashdi; Damashqni ololmadi c) Salohiddin 1187-yilda Quddusni olganiga javoban; Fridrix I Barbarossa, Richard Sherdil, Filipp I gatnashdi d) Konstantinopol talanib, Lotin imperiyasi tuzildi",
+   "variantlar": [
+    "1-a, 2-b, 3-c¢",
+    "1-a, 2-c, 3-d",
+    "1-d, 2-b, 3-c",
+    "1-b, 2-a, 3-c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Akvitaniya gersogligi merosxo‘ri Eleonoraga uylanib, qirollik domenini kengaytirgan Fransiya qiroli kim?",
+   "variantlar": [
+    "Lyudovik VI",
+    "Lyudovik VII",
+    "Filipp Il Avgust",
+    "Lyudovik IX"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Salib yurishlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Ikkinchi (1147-1149); 2. Oltinchi (1228-1229); 3. Sakkizinchi (1269-1270). a) Fransiya qiroli Lyudovik IX boshchiligida, Tunis qamal qilindi; salib yurishlarining so‘nggisi b) Fransiya qiroli Lyudovik VII va german imperatori Konrad III boshchiligida, muvaffaqiyatsiz tugadi c) Fridrix II sulton bilan muzokara olib borib, xristianlarning 10 yil davomida muqaddas joylarga kirishiga ruxsat oldi d) Papa Innokentiy II tashkil etgan, Konstantinopol talandi",
+   "variantlar": [
+    "Lb, 2-c, 3-a",
+    "1-b, 2-d, 3-a",
+    "1-c, 2-a, 3-b",
+    "1-d, 2-c, 3-a"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Berilgan vogealarning natijasi to‘g‘ri ko‘rsatilganlarini aniqlang. ig‘vogarning gapiga uchib, 3 osdi ming askarni qirib tashladi amalga oshirdi 3 1388-yil Amir Temur Xorazmga | Yusuf So‘fi Xorazmni tashlab gochdi gan ne [ee amalda tugadi",
+   "variantlar": [
+    "1,3",
+    "2,3",
+    "2,4",
+    "1,4"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Jaloliddin Manguberdi janglarini ularga oid ma’lumotlar bilan moslashtiring: 1. Parvon jangi; 2. Sind daryosi bo‘yidagi jang. a) G‘azna yaqinida Shiki Xutuxu no‘yon boshliq 45 minglik go‘shin yengildi b) Chingizxon asosiy kuchlarni qanotlarga tashlab, Jaloliddin mag*‘lub bo‘ldi; u otda daryodan sakrab o'tdi c) Jangdan keyin o‘ljalar taqsimotida Sayfiddin Ig‘roq, A’zam Malik, Muzaffar Malik qo‘shindan ajrab ketdi d) Daryoning bir tomoni “Ot sakrash”, narigi tomoni “Cho‘li Jaloliy” deb atala boshladi",
+   "variantlar": [
+    "l-a, c; 2-b, d",
+    "1-a, b; 2-c, d",
+    "1-b, d; 2-a, c",
+    "1-a, d; 2-b, ¢"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Berilgan vogea va natijalarni tahlil qilib, to‘g‘ri yoki noto‘g‘riligini aniqlang. yaqinida Jaloliddin va Taynol no‘yon qo‘shinlari to‘qnashdi (G‘oyirxon) mo‘g‘ul savdo urushga bahona bo‘ldi karvonini josuslikda ayblab qirib tashladi 3 Shohrux Xalil Sultonni asir olgan | Xalil Sulton asirlikdan ozod qilindi Amir Xudoydod go‘shinlarini a 4 1346-yil Qarshi yaqinida Qozonxon g‘alaba qozondi Qozonxon va amir Qazag‘on ne",
+   "variantlar": [
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1L-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-noto‘g‘ri"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Chingizxon va Xorazmshohlar o‘rtasidagi urushga bahona bo‘lgan voqgeani aniqlang.",
+   "variantlar": [
+    "Xorazmshoh Chingizxonga garshi Qoraxitoylar bilan ittifoq tuzdi",
+    "Mahmud Yalavoch Xorazmshohni aldadi",
+    "O‘tror hokimi Inolchiq savdo karvonini qirib tashladi, keyin Chingizxon elchisi ibn Kafraj Bug‘ro o'ldirildi",
+    "Jo‘chi go‘shini Irg‘iz bo‘yida Xorazmshohga hujum qildi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "1220-yilda Samarqand ostonasidagi uch kunlik jangdan so‘ng Chingizxon qanday yo‘l tutdi?",
+   "variantlar": [
+    "Shahar darvozasiga chorva haydab, pistirma uyushtirdi",
+    "Shaharni olti oy gamal qilib, ochlik bilan taslim qildi",
+    "Hiyla ishlatib yolg‘ondakam chekindi; ta’qib qilib chiqqan Samarqand jangchilari oldindan belgilangan joyda qurshovga olinib qirib tashlandi",
+    "Temur Malik bilan sulh tuzdi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Guyukxon ulug‘ xon bo‘lgach (1246) Chig‘atoy ulusida qanday vogea yuz berdi?",
+   "variantlar": [
+    "Olg‘uxon mustaqillikni e’lon qildi",
+    "Qora-Hulagu taxtdan ag‘darilib, o‘rniga Yasu Munke o‘tqazildi",
+    "Kebekxon qarorgohini Qarshiga ko‘chirdi",
+    "Mas’udbek pul islohoti o‘tkazdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Chig‘atoy ulusi xonlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Kebekxon; 2. Alouddin Tarmashirin. a) Qarorgohini Qashqadaryo vohasiga ko‘chirib, ma’muriy va pul islohoti o‘tkazdi; tangalari xalq orasida “kepaki” nomini oldi b) Islomni ulusning rasmiy diniga aylantirdi c) Ulus mustaqilligini e’lon qildi d) “Yasoq qo‘riqchisi” deb atalgan",
+   "variantlar": [
+    "1-a, 2-b",
+    "1-b, 2-a",
+    "1-a, 2-c",
+    "l-c, 2-d"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Chig‘atoy ulusi (1) va Hulokuiylar davlati (II) ga xos hamda ikkalasi uchun umumiy (II) belgilarni aniqlang. 1. Xonlikning haqiqiy asoschisi Chig‘atoyning nabirasi Olg‘uxon bo‘lgan 2. 1256-yilda Huloku Eronni bosib olib, asos solgan 3. Mamlakatni mahalliy musulmon amaldorlariga tayanib boshqargan 4. Kebekxon qarorgohini Qarshiga ko‘chirgan 5. 1295-yilda islom davlat dini deb e’lon qilingan 6. Pul islohoti o‘tkazilib, yagona vazndagi tangalar zarb etilgan 7. Hukmdor vaziri qomusiy olim Rashiduddin bo‘lgan",
+   "variantlar": [
+    "I-1, 4, 6; IT - 2, 5, 7; 1-3",
+    "I-1, 3, 4; 1- 2,5; 1-6, 7",
+    "I--4; 1-1, 2,5, 7; IL-3, 6",
+    "I-1, 4; 1-2, 5, 7; I - 3,6"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Vogea va natijalarning to‘g‘ri yoki noto‘g‘riligini aniqlang. G‘iyosiddin shahar kalitlarini Amir Temurga topshirdi 2 Isfahon aholisi Amir Temur Tug‘luq Temur Isfahonga yordamga qo‘shin yubordi goldirgan 3 ming askarni qirib | ees | 3 Eronga “besh yillik” yurish Muzaffariylar sulolasiga barham berildi, Shoh Mansur [ite tou ee | Mahmudxon bilan jang",
+   "variantlar": [
+    "1-to‘g'ri, 2-noto‘g'‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Amir Temurning Xorazmga yurishlari bo‘yicha voqea va natijalarning to‘g‘ri yoki noto‘g‘riligini aniqlang. yurish 2 Qozonxon vafot etdi Chig‘atoy xonadonining Movarounnahrdagi hukmronligi PO eee qildi xutba o‘qildi va tanga zarb etildi",
+   "variantlar": [
+    "L-noto‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri",
+    "1-noto‘g*‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Mirzo Ulug‘bek 1425-yilgi Mo‘g‘ulistonga yurishida har bir jangchisiga tunda besh yerda gulxan yoqishni buyurdi. “Arg‘ay o‘t” deb atalgan bu usulning maqsadi nima edi?",
+   "variantlar": [
+    "Samarganddan yordam chagirish",
+    "G‘alabani nishonlash",
+    "Qo‘shinni sovuqdan saqlash",
+    "Dushmanda qo‘shin soni haqida noto‘g‘ri tasavvur uyg‘otish"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Chig‘atoy ulusi hukmdorlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Muborakshoh; 2. Esan Bugqa; 3. Kebekxon; 4. Tarmashirin. a) Islomni qabul qilib, Chig‘atoy ulusining ilk musulmon hukmdori bo‘ldi b) 1309-yilgi qurultoyda ukasi Kebekxon tashabbusi bilan taxtga chiqarildi; davrida Yuan va Elxoniylar bilan tinimsiz kurash olib borildi c) Qarorgohini Qashqadaryo vohasiga ko‘chirdi, “kepaki” tangalarini zarb ettirdi d) Islomni rasmiy dinga aylantirib, “Sulton al-A’zam” unvonini oldi",
+   "variantlar": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-d, 2-b, 3-c, 4a",
+    "1a, 2-c, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O‘rta Osiyoda ilk bor o‘tochar qurol — to‘p (ra’d) kimning qo‘shinida ishlatilgan?",
+   "variantlar": [
+    "Chingizxon",
+    "Jaloliddin Manguberdi",
+    "Amir Temur",
+    "Mirzo Ulug‘bek"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Amir Temur qo‘shinidagi qurol-aslaha nomlarini ularning ma’nosi bilan moslashtiring: 1. Koskan; 2. Javshan; 3. Baktar. a) temir sovut b) harbiy kamzul c) sim ro‘mol d) o‘qdon",
+   "variantlar": [
+    "lc, 2-a, 3-b",
+    "1-a, 2-c, 3-b",
+    "1-b, 2-a, 3-d",
+    "1-c, 2-d, 3-a"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Amir Temur qo‘shinida koskan (sim ro‘mol) va baktar (harbiy kamzul) bo‘lishi shart qilingan harbiy boshliqni aniqlang.",
+   "variantlar": [
+    "Bahodir",
+    "O‘nboshi",
+    "Yuzboshi",
+    "Piyoda askar"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Fransiya qiroli Lyudovik XI faoliyati bilan bog‘lig to‘g‘ri ma’lumotlarni aniqlang. 1. Shampan, Navarra va Lionni Fransiyaga qo‘shib oldi 2. Unga qarshi zodagonlar “Jamiyat baxt-saodati” deb nomlangan ittifoq tashkil etdi 3. Bretan gersogligidan boshqa hududlarni birlashtirdi 4. Toifa vakillari yig‘inidan cherkovga soliq solishni talab qildi 5. Inglizlar bilan sulh tuzib, Fransiyaning shimoli va g‘arbidagi hududlar Angliya tasarrufiga o‘tdi",
+   "variantlar": [
+    "1,2",
+    "3,4",
+    "1,5",
+    "2,3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Italiyaning Piza shahrida chagqirilgan cherkov yig‘ini (1409) natijalarini aniqlang. 1. Italiyaliklar Urban VI ni, fransuzlar Kliment VII ni papa qilib sayladi 2. Yig‘ilish Aleksandr V ni yangi papa qilib sayladi 3. Katolik cherkovida rasman uchta papa hukmronligi boshlandi 4. Papa Grigoriy XI Avinyondan Rimga ko‘chib keldi",
+   "variantlar": [
+    "1,3",
+    "2.3",
+    "2,4",
+    "1,4"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Angliya qiroli Ioann (Yersiz Ioann) davriga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Angliya Fransiyadagi deyarli barcha yerlarini yo‘qotdi 2. Birinchi marta jon solig‘i joriy etildi 3. Kenterberi arxiyepiskopini saylash masalasida papa Innokentiy I bilan munosabatlar buzildi 4. Gastings jangida g‘alaba qozonildi",
+   "variantlar": [
+    "1,3",
+    "2,3. ©",
+    "14",
+    "2,4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Angliya giroli Richard If hukmronligi davriga oid voqeani aniqlang.",
+   "variantlar": [
+    "“Erkinlikning buyuk xartiyasi” imzolandi",
+    "1377-yil Angliya tarixida birinchi marta jon solig‘i joriy gilindi, 1381-yil Uot Tayler qo‘zg‘oloni bo‘ldi",
+    "“Qalgon puli” solig‘i joriy etildi",
+    "Parlament ilk bor chagirildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Kastiliya qirolligi va qirol Alfonso X ga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Yevropada toifa vakillarining ilk yig‘ini — kortes Kastiliyada 1137-yilda chaqirilgan 2. 1188-yildan kortesda shaharliklar va dehgonlar vakillari ham qatnasha boshlagan 3. Alfonso X Rim huquqiga asoslangan “Huquqning yetti bo‘limi” qonunlar to‘plamini yaratgan 4. Alfonso X davrida Granada amirligi qulatildi 5. Alfonso X Salamanka universitetida rasadxona qurdirgan, Toledo tarjimashunoslik maktabi rivojlangan",
+   "variantlar": [
+    "1, 2, 3,5",
+    "1, 3,4",
+    "2, 4,5",
+    "1, 2, 4,5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Dehli sultoni Alouddin Xiljiy faoliyatiga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Xiljiylar sulolasiga asos soldi 2. Kuchli go‘shin tuzib, Dekan, Gujarot va Rajastonni egalladi 3. Kuchli go‘shin yordamida shimoldan mo‘g‘ullar hujumlarini gqaytardi 4. Poytaxtni Dehlidan Agraga ko‘chirdi",
+   "variantlar": [
+    "1,2",
+    "2,3",
+    "3,4",
+    "1,4"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Elxoniylar (Hulokuiylar) hukmdori G‘ozonxon (1295-1304) davriga oid ma’lumotni aniqlang.",
+   "variantlar": [
+    "Davlat Muzaffariylar va Jaloyiriylarga bo‘linib ketdi",
+    "Qurultoyda islom davlat dini deb e’lon qilindi; vaziri — qomusiy olim Rashiduddin; 2,15 grammli kumush dirham va 12,9 grammii oltin dinor zarb qilindi",
+    "Sarbadorlar qo‘zg‘oloni bostirildi",
+    "Huloku 70 ming go‘shin bilan Eronni bosib oldi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "XII asrda mo‘g‘ullar bosib olgan mamlakatlar va ulardagi vogealarni moslashtiring: 1. Koreya (Koryo); 2. Eron; 3. Movarounnahr (Chig‘atoy ulusi). a) Hukumat poytaxtni Kegyondan Kanxva oroliga ko‘chirdi; keyin Yuan imperiyasining vassaliga aylandi b) Hukmdorlar “elxon” deb atalib, turk-mo‘g‘ul zodagonlari va mahalliy musulmon amaldorlariga tayanib boshqarildi c) Mas’udbek 16 ta shahar va viloyatda bir xil vazndagi sof kumush tangalar zarb ettirdi d) Mo‘g‘ul floti bo‘ron tufayli halok bo‘lib, mamlakat bosqindan saqlanib qoldi",
+   "variantlar": [
+    "1-d, 2-b, 3-c",
+    "1-a, 2-b, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-b, 2-a, 3-c"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Jaloyiriylar va Oqqo‘yunlilar hukmdorlarini moslashtiring: 1. Sulton Uvays I; 2. Uzun Hasan. a) Uning davrida (1356-1374) Jaloyiriylar davlati juda yuksalgan b) 1468-yilda Qora go‘yunlilarni, 1469-yilda temuriy sultonni yenggan c) Angara jangida asir olingan d) Hulokuiylar davlatiga asos solgan",
+   "variantlar": [
+    "1-a, 2-b",
+    "L-b, 2-a",
+    "1-a, 2-c",
+    "1-d, 2-b"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Vengriyada qirol Andrash II davrida qabul qilingan, Angliyadagi “Erkinlikning buyuk xartiyasi’ga qiyoslanadigan hujjat va uning mazmunini aniqlang.",
+   "variantlar": [
+    "“Anjuy farmoni” — hudud Adriatikagacha kengaydi",
+    "“Ishtvan qonunlari” — xristianlik davlat dini",
+    "“Oltin bulla” zodagonlar, ruhoniylar, harbiylar, shaharliklar va dehqonlarning huquq va burchlari belgilanib, ishpanlarning vakolatlari cheklandi",
+    "“Oltin bulla” — imperatorni yetti kurfyurst saylashi belgilandi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Fransiya qiroli Lyudovik XI va Burgundiya gersogi Karl Jasur o‘rtasidagi kurash qanday yakunlandi?",
+   "variantlar": [
+    "Burgundiya Angliya tarkibiga o‘tdi",
+    "Karl Jasur g‘alaba qozondi",
+    "Karl Jasur o‘ldirilib, yer-mulklari qirolga o‘tdi; XV asr oxiriga kelib Fransiyani birlashtirish yakunlandi",
+    "Bretan gersogligi girol mulkiga go‘shildi, Marsel mustagqil goldi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Arab va yunon tillarida so‘zlasha olgan, Palermodagi saroyi sharqona uslubda bezatilgan, universitetga asos solgan, “Jahon hayrati” deb e’tirof etilgan hukmdor kim?",
+   "variantlar": [
+    "Karl IV Lyuksemburg",
+    "Genrix II Plantagenet",
+    "Fridrix I Barbarossa",
+    "Fridrix II Shtaufen"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "“Sitsiliya oqshomi’”’ (1282) nomi bilan tarixga kirgan qo‘zg‘olon qaysi hukmronlikka qarshi qaratilgan edi?",
+   "variantlar": [
+    "Fransuz zodagonlari hukmronligiga",
+    "Vizantiya hukmronligiga",
+    "Nemis imperatorlari hukmronligiga",
+    "Arab amirlari hukmronligiga"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "XIV asrda Bolgariya qaysi mustaqil davlatlarga bo‘linib ketdi?",
+   "variantlar": [
+    "Tirnovo, Vidin va Dobruja",
+    "Serbiya, Bosniya va Xorvatiya",
+    "Moraviya, Chexiya va Slovakiya",
+    "Frakiya, Makedoniya va Epir"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Marko Polo qaysi asrda, kimning saroyida bo‘lgan?",
+   "variantlar": [
+    "XII asr, Chingizxon",
+    "XIII asr, Xubilay (Yuan)",
+    "XIV asr, Amir Temur",
+    "XV asr, Yongle"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Min imperatori Yongle (1402-1424) davriga oid voqgealarni aniqlang. 1. Poytaxt Nankindan Pekinga ko‘chirildi 2. 1408-yilda “Yongle ensiklopediyasi” yozildi 3. Xurosondagi Shohrux va Movarounnahrdagi Ulug‘bek davlatlari bilan munosabatlar o‘rnatildi 4. Buyuk Xitoy devorining 600 km qismi tiklandi 5. Saroy tashqarisiga shikoyatlar uchun “katta do‘mbira” o‘rnatildi",
+   "variantlar": [
+    "1, 2,3",
+    "1, 3,4",
+    ":.2,°4, 5",
+    "1, 2,5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Shayboniy hukmdorlarni ularga oid ma’lumotlar bilan moslashtiring: 1. Muhammad Shayboniyxon; 2. Pirmuhammad II; 3. Subhonqulixon. a) “Nishoniy” taxallusi bilan she’rlar yozdi b) Jonish Sultonga zarba berib, Sig‘nog, Yassi, Savron shaharlarini qo‘lga kiritdi c) Shayboniylar sulolasining so‘nggi vakili d) Temuriyzoda Abu Saidning hokimiyatga kelishiga yordam berdi",
+   "variantlar": [
+    "1-b, 2-d, 3-a",
+    "1-b, 2-c, 3-a",
+    "1-d, 2-c, 3-b",
+    "1-d, 2-a, 3-b"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1723-yilda jung‘orlarning hujumi natijasida ... 1. Qoraqalpoqlarning bir qismi Sirdaryoning yugori oqimidan Toshkentga, golganlari daryoning quyi oqimi bo‘ylab Orolga qarab siljidi 2. Kichik juz qozoq xonligiga qaram bo'lib qoldi 3. Qoraqalpoqlar jung‘orlarga singib ketdi 4. Qoraqalpoqlar shartli ravishda “yugori” va “quyi” qoraqalpoqlarga bo‘linib qoldi",
+   "variantlar": [
+    "1,2",
+    "2.3",
+    "3,4",
+    "1,4"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "1576-yilda Eronda yuzaga kelgan siyosiy ingirozdan foydalangan usmonli sultoni Murod III safaviylarga qarshi urush ochdi. Abdullaxon Il bu vaziyatdan qanday foydalandi?",
+   "variantlar": [
+    "Buxoro~Xiva ittifoqi safaviylarga hujum uyushtirdi",
+    "Turkiyaga qgarshi kurashda safaviylarga yordam berdi",
+    "Boburiylar bilan ittifoq tuzib Eronga yordam berdi",
+    "Xurosonga bostirib kirib, Mashhad, Nishopur va boshqa shaharlarni egalladi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Shayboniy Ubaydullaxonga tegishli ma’lumotlarni aniqlang. 1. 1533-yilda davlat poytaxtini Samarqanddan Buxoroga ko‘chirdi 2. Ikki marta Hirotni eronliklardan tortib oldi 3. 1708-yilda pul islohotini o‘tkazdi 4. “Ubaydiy” taxallusi bilan she’rlar yozdi 5. Javshan qalmiq boshchiligidagi suiqasdda o‘ldirildi",
+   "variantlar": [
+    "1, 2,4",
+    "1,3,.5",
+    "2, 3,4",
+    "3, 4,5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1509-yilda Shayboniyxon qozoq sultonlari Jonish Sulton, Burunduqxon va Qosim Sultonga zarba berdi. Natijada nima sodir bo‘ldi?",
+   "variantlar": [
+    "Turkistondagi Xo‘ja Ahmad Yassaviy maqbarasini ta’mirlashga buyruq berildi",
+    "Qozoqlar Buxoroni taladi",
+    "Qozoq hukmdorlari Sibir xonligiga qochdi",
+    "Qozoq xonligi bilan doimiy sulh tuzildi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Shaxslarni ularga oid ma’lumotlar bilan moslashtiring: 1. Subhonqulixon; 2. Pirmuhammadxon II. a) “Nishoniy” taxallusi bilan asarlar yozgan, “Tibbi Subhoniy” asari bilan tanilgan b) Shayboniylar sulolasining so‘nggi vakili c) “Xon” taxallusi bilan she’rlar yozgan d) Ashtarxoniylarning so‘nggi vakili",
+   "variantlar": [
+    "1-c, 2-d",
+    "La, 2-d",
+    "1-c, 2-b",
+    "1-a, 2-b"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Ashtarxoniy Ubaydullaxonning 1708-yilgi pul islohoti qanday natijaga olib keldi?",
+   "variantlar": [
+    "Savdo jonlanib, kumush zaxirasi ko‘paydi",
+    "Savdogarlar va aholining keskin noroziligi — xalq qo‘zg‘oloni; u shafqatsizlarcha bostirildi",
+    "Oltin tanga muomaladan chiqarildi",
+    "Buxoro Rossiya rublini gabul qildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Abulg‘ozixon Xiva xonligining boshqaruv tizimida qanday o‘zgarish qildi?",
+   "variantlar": [
+    "Lavozimlar sonini 360 tadan 100 taga qisqartirdi",
+    "Aholini to‘rtta asosiy bo‘linma (to‘p)ga bo‘ldi: uyg‘ur-nayman, qiyot-qo‘ng‘irot, nukus-mang‘it, gang‘ li-qipchog",
+    "Beklarbegi unvonini joriy qildi",
+    "Bosh vazir lavozimini mingboshiga o‘zgartirdi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Xiva xoni Muhammad Rahimxon I davrida markaziy boshqaruvda qanday o‘zgarish yuz berdi?",
+   "variantlar": [
+    "Taxt chingiziy sultonlarning yoshi ulug‘iga o‘tadigan bo‘ldi",
+    "Davlat lavozimlari soni 360 tadan 100 taga qisqartirilib, biy, otaliq, inoq singari mansablar bekor qilindi",
+    "Otaliq unvonli mang‘it biyi hokimiyatni oldi",
+    "Devonbegi lavozimi joriy qilindi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Qo‘qon xonlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Umarxon; 2. Olimxon; 3. Madalixon. a) Bosh vazir lavozimini qushbegidan mingboshiga o‘zgartirdi; 1819-yil Yangiariqni 120 chaqirimga uzaytirdi; “Amiriy” taxallusi b) Qattiq harbiy intizom o‘rnatdi, tarxon yerlarini qayta tekshirtirdi, Toshkent bekligini qo‘shib oldi c) Qorategin, Ko‘lob, Darvozni qo‘shib oldi; 1831-yilgi Pekin bilan kelishuvga ko‘ra Qoshg‘ardagi savdo Qo‘qon nazoratiga o‘tdi d) Minglardan birinchi bo‘lib xon unvonini oldi",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-d, 2-b, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-b, 2-a, 3-c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "“Qiz Mengesh bilan aytishuv” (1878) asari muallifi kim?",
+   "variantlar": [
+    "Berdaq",
+    "Ajiniyoz",
+    "Kunxo‘ja",
+    "Jiyen Jirov"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Qoraqalpog shoirlarini asarlari bilan moslashtiring: 1. Kunxo‘ja; 2. Ajiniyoz; 3. Berdaq. a) “O‘roqchilar”, “Cho‘ponlar”, “El bilan” b) “Bo‘zatov”, “Qiz Mengesh bilan aytishuv” c) “Avlodlar”, “Omongeldi”, “Ernazarbiy”, “Oydo'stbiy” d) “Shajarayi turk”",
+   "variantlar": [
+    "1-a, 2-b, 3-c",
+    "1-b, 2-a, 3-c",
+    "1-c, 2-b, 3-a",
+    "1-a, 2-c, 3-d"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Buxoro amiri Shohmurod davriga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Buxoro aholisiga turli soliqlardan ozod etuvchi tarxon yorlig‘i berildi 2. Zarafshon vohasida egallanmagan yerlar tekinga tarqatildi, aholi o‘troqlashdi 3. Aholisi kamayib, qishloq darajasiga tushgan Samarqand qayta qurildi; tarhini amirning o‘zi chizgan 4. Nodirshoh bosib olgan Marv qaytarib olindi 5. Beklarbegi unvoni joriy qilindi",
+   "variantlar": [
+    "1, 2,3, 4",
+    "1, 3,5",
+    "2, 4,5",
+    "1,2, 5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Qo‘qon xoni Olimxon hukmronligi yillarida Farg‘ona vodiysining janubiy hududlari suv ta’minotini yaxshilash uchun nima qilindi?",
+   "variantlar": [
+    "Yangiariq 120 chaqirimga uzaytirildi",
+    "So‘x daryosida oltita ariq qazildi",
+    "Katta Farg‘ona kanali qurildi",
+    "Shahrixonsoy qazildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Sheralixon taxtga ko‘tarilgach, oliy mansablar tegmay qolgan qipchoqlar qanday yo‘l tutdi va natijasi nima bo‘ldi?",
+   "variantlar": [
+    "Buxoro amiriga qochib ketdi",
+    "Andijon va Shahrixonga borib qo‘shin yig‘di; muzokaraga Yusuf mingboshi va Sarimsoqbek yuborildi; ularning talabi bilan Muhammadyusuf mingboshilikdan chetlashtirildi",
+    "Sheralixonni darhol o‘ldirib, Murodni taxtga ko'tardi",
+    "Rossiyadan yordam so‘radi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "XIX asr goraqgalpog shoirlarini aniqlang.",
+   "variantlar": [
+    "Kunxo‘ja, Otash Olshinboy, Ajiniyoz, Berdaq",
+    "Ogahiy, Munis, Feruz, Bayoniy",
+    "Nodira, Uvaysiy, Mahzuna, Dilshodi Barno",
+    "Mashrab, Huvaydo, Nishotiy, Gulxaniy"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "XIX asrning birinchi yarmida xaritada 3-raqam bilan berilgan davlat hududi yarmiga qisqarishiga sabab bo‘lgan omilni aniqlang. %y “Sg, is 2 R . ~~ ee 1 . : Se",
+   "variantlar": [
+    "1846-yil AQSH Oregon shtatini qo‘shib oldi",
+    "1816-yil Texas ajralib, mustaqil respublikaga aylandi",
+    "1846-1848-yillarda AQSH bu mamlakatning shimoliy qismini anneksiya qildi",
+    "Rossiya bilan AQSH kurashi natijasida bahsli hududga aylandi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. i ee cael chagirildi 1. 1517-yil 2. Rossiya 3. “Shonli ingilob” sodir bo‘ldi 4. 1514-yil 5. Tunis 6. “Uzoq muddatli parlament” chagirildi",
+   "variantlar": [
+    "A-1, B-2, C-3",
+    "A-4, B-5, C-3",
+    "A-1, B-5, C-6",
+    "A-4, B-2, C-6"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. jisszyl |B Rossiya imperiyasining tarkibiy qismi deb e'lon qilindi _| XIX asr Usmoniylar imperiyasi Cc ——— islohotlari) FC 1. Yarmarkalarda dehgonlarni sotish taqiqlandi 2. Polsha qirolligi 3. Harbiy-len (timar) tizimini bekor qilish, ichki bojxonalarga barham berish 4. Suvaysh kanalini qazish boshlandi 5. Krepostnoylik huquqi bekor qilindi 6. Finlandiya",
+   "variantlar": [
+    "A-1, B-2, C-3, D-4",
+    "A-5, B-2, C-3, D-4",
+    "A-1, B-6, C-3, D-4",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Xaritada shtrixlab belgilangan davlatda Salim III o‘tkazgan “Nizom-i jadid” (“Yangi tuzum”) islohotlarining asosiy mazmuni nima edi? a — — tas 7/7. . \"cil “tn § 3 LA",
+   "variantlar": [
+    "Yanicharlar korpusini kuchaytirish",
+    "Armiyani Yevropa namunasida qayta tuzish, harbiy muhandislik va dengiz floti bilim yurtlarini ochish, flotni qayta tashkil etish orqali markaziy hokimiyatni kuchaytirish",
+    "Konstitutsiya qabul qilib, parlament tuzish",
+    "Diniy hokimiyatni davlatdan ajratish"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "“Uzoq muddatli parlament”ning (1640) absolyutizmga qarshi dastlabki qarorlaridan biri qaysi?",
+   "variantlar": [
+    "Karl II ni taxtga qaytarish",
+    "Qirol ministrlarini sudga tortish",
+    "Villem van Oranyeni taxtga taklif qilish",
+    "O. Kromvelni lord-protektor qilish"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1688-yilgi “Shonli ingilob” Angliya davlat tuzumida qanday o‘zgarishga olib keldi?",
+   "variantlar": [
+    "Karl II mutlaq monarxiyani tikladi",
+    "Karl I gat] etilib, respublika e’lon qilindi",
+    "Katolik dini davlat dini bo‘ldi",
+    "Yakov II taxtdan mahrum qilinib, Villem van Oranye taxtga o‘tirdi — konstitutsion monarxiya o‘rnatildi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "1699-yilgi Karlovits tinchlik sulhi natijasini aniqlang.",
+   "variantlar": [
+    "Turkiya Qrim xonligi mustaqilligini tan oldi",
+    "Gabsburglar Ispaniya taxtidan voz kechdi",
+    "Usmoniylar Venani egalladi",
+    "Turkiya deyarli butun Vengriya, Transilvaniya, Xorvatiyaning katta qismini tark etdi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Buyuk geografik kashfiyotlarga oid voqealarni xronologik ketma-ketlikda joylashtiring. 1. Magellan ekspeditsiyasining qolgan a’zolari Ispaniyaga qaytib keldi 2. Kolumb ekspeditsiyasi San-Salvador orolini kashf etdi 3. Vasko da Gama Hindistonning Kalikut portiga yetib keldi 4. Magellan Filippin orollarida halok bo‘ldi",
+   "variantlar": [
+    "2, 3,1, 4",
+    "2, 3, 4,1",
+    "3, 2,4,1",
+    "2,4, 3; 1"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Vogea va natijalarning to‘g‘ri yoki noto‘g‘riligini aniqlang. ustunlikka erishdi 2 1807-yil R. Fulton Gudzon Dunyoda birinchi paroxod namoyish qilindi Pee | 3 1825-yil Eri kanali qurilishi Buyuk ko‘llar Missisipi orqali Meksika ko‘rfazi bilan Pee eet | qildi",
+   "variantlar": [
+    "L-to‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g‘ri, 2-to‘g‘ri, 3-to‘g‘ri, 4-noto‘g‘ri",
+    "1-noto‘g‘ri, 2-to‘g‘ri, 3-noto‘g‘ri, 4-to‘g‘ri",
+    "1-to‘g'‘ri, 2-noto‘g‘ri, 3-to‘g‘ri, 4-to‘g‘ri"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Shaxslarni ularga oid ma’lumotlar bilan moslashtiring: 1. Kamillo di Kavur; 2. Midhat posho; 3. Rabindranat Tagor. a) Italiyaning birinchi bosh vaziri; 1847-yilda “Risorjimento” gazetasini nashr qilgan b) 1876-yilda buyuk vazir, konstitutsiya loyihasini tayyorlagan c) “Gitanjali” uchun 1913-yilda Nobel mukofoti d) Italyan go‘mondoni, Kaprera orolida vafot etgan e) 1878-yilda parlamentni tarqatib, konstitutsiyani bekor qilgan",
+   "variantlar": [
+    "la, 2-b, 3-¢",
+    "1-d, 2-b, 3-c",
+    "1-a, 2-e, 3-c",
+    "1-d, 2-e, 3-c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1588-yilda Ispaniyaning “Yengilmas armada’sini kim tor-mor qildi va natijasi qanday bo‘ldi?",
+   "variantlar": [
+    "Gollandiya; Niderlandlar mustaqil bo‘ldi",
+    "Angliya floti; Angliya dengizlarda hukmronlikni o‘rnatdi",
+    "Fransiya; Ispaniya Italiyadan chiqdi",
+    "Usmonlilar; O‘rtayer dengizida turk hukmronligi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "“Qulo‘g‘lilar” kimlar va ular qgayerda hokimiyatni go‘lga kiritgan?",
+   "variantlar": [
+    "Otasi turk, onasi arab bo‘lganlar; XVIII asr boshida Liviyada Ahmad Karamanli boshchiligida",
+    "Mamluklar avlodi; Misrda",
+    "Yanicharlar go‘mondonlari; Jazoirda",
+    "Berberlar; Marokashda"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "“Olomon shahar boshlig‘i S. Putinsev huzuriga chora ko‘rish talabi bilan yo‘lga tushadi. Olomonda o‘qotar qurollar yo‘q bo‘lib, ular taxminan 400 kishi edi.” Ma’lumot qaysi vogea haqida?",
+   "variantlar": [
+    "1878-yil Yetimxon qo‘zg*‘oloni",
+    "1898-yil Dukchi eshon qo‘zg‘oloni",
+    "1896-yil Namangan go‘zg*‘oloni",
+    "1892-yil Toshotar voqeasi"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "XIX asrning ikkinchi yarmidagi O‘rta Osiyo davlatlarini ularga oid ma’lumotlar bilan moslashtiring: 1. Buxoro amirligi; 2. Xiva xonligi; 3. Qo‘qon xonligi. a) Aholisi 3 millionga yaqin bo‘lib, O‘rta Osiyoda aholisi eng ko‘p davlat b) Oliy amaldor — devonbegi, uning ixtiyorida go‘shbegi, mehtar, otaliqdan iborat kengash c) Sharqda Kaspiy dengizi, g‘arbda Eron bilan chegaradosh d) Janubda Amudaryoning chap qirg‘og‘idan boshlanib, shimolda Sirdaryogacha cho‘zilgan",
+   "variantlar": [
+    "1-b, 2-d, 3-a",
+    "1-d, 2-b, 3-a",
+    "1-d, 2-c, 3-b",
+    "1-b, 2-a, 3-b"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Shaxslarni ularga oid ma’lumotlar bilan moslashtiring: 1. Alimqul; 2. Jo‘rabek; 3. Muhammad Yoqub. a) Qo‘qon xonining amirlashkari; Turkiston va Chimkent mudofaasiga rahbarlik qilgan, 1865-yil Toshkent mudofaasida halok bo‘lgan b) Kitob begi; Shahrisabz begi Bobobek bilan birga Samarqandda Rossiya qo‘shinlariga qarshi kurashgan c) Toshkent eski shahar oqsogoli; 1892-yil olomondan qo‘rqib shahar boshlig‘i huzuriga borgan d) Andijon qo‘zg‘oloni (1898) rahbari",
+   "variantlar": [
+    "La, 2-b, 3-¢",
+    "1-b, 2-a, 3-d",
+    "1-a, 2-b, 3-d",
+    "1-c, 2-b, 3-a"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1867-yilgi “Turkiston o‘lkasini boshqarish haqidagi Nizom” loyihasi bilan bog‘liq o‘zgarishlarni aniqlang. 1. Turkiston general-gubernatorligi va Turkiston harbiy okrugi tuzildi, markaz — Toshkent 2. O'troq aholi bir bosqichli tizimda oqsogolliklarga, chorvador aholi ikki bosqichli — volost va ovullarga birlashtirildi 3. Har bir oqsogollik 100-200 xonadon, ovul 100-200 o‘toyv, volost 1000-2000 o‘tovdan iborat qilib belgilandi 4. Buxoro amirligi Rossiya protektoratiga aylandi",
+   "variantlar": [
+    "1,.2,3",
+    "1, 2,4 G",
+    "2,.3,.4",
+    "1,3, 4"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Ikkinchi jahon urushi gatnashchisi: “Moskva uchun janglarda hamshira, minomyotchi va pulemyotchi sifatida qatnashgan, snayperlikni o‘rganib, 129 fashistni yo‘q qilgan, Leningrad yo‘nalishidagi jangda og‘ir yaralangan o‘zbek qizi’”. Bu kim?",
+   "variantlar": [
+    "Sobira Yunusova",
+    "Zebo G‘aniyeva",
+    "Halima Nosirova",
+    "Zulfiya Isroilova"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1898-yilgi Andijon qo‘zg‘oloniga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Qo‘zg‘olonga Dukchi eshon (Muhammad Ali) rahbarlik qildi 2. Qo‘zg‘olonchilar ikkiga bo‘linib, biriga Ziyovuddin maxsum boshchilik qildi 3. Jazo ekspeditsiyasiga general-gubernator N. Korolkov shaxsan rahbarlik qildi 4. Qo‘zg‘olonchilar kazarmani egallab, shaharni bir oy nazorat qildi 5. Qo‘zg‘olonni bostirishga S$. Putinsev rahbarlik qildi",
+   "variantlar": [
+    "1, 2,5",
+    "2,.2;:3",
+    "2, 4,5",
+    "1, 3,4"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ikkinchi jahon urushida qamoqdan jarima batalyoniga yuborilib, keyinchalik Sovet Ittifoqi Qahramoni unvoniga sazovor bo‘lgan o‘zbekistonlik kim?",
+   "variantlar": [
+    "Qo‘chgor Turdiyev",
+    "Sobir Rahimov",
+    "Mamadali Topivoldiyev",
+    "Inoyat Navro‘zboyev"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Ikkinchi jahon urushi qatnashchilarini jasoratlari bilan moslashtiring: 1. Sobir Rahimov; 2. Samig‘ Abdullayev; 3. Tojiali Boboyev; 4. Botir Boboyev. a) 395-o'qchi diviziya komandiri, Kavkaz uchun janglar; 1943-yil 19-mart general-mayor b) Kavkazda 3 mingga yaqin minani zararsizlantirdi c) 1945-yil 23-aprel Berlindagi Silez vokzaliga birinchi bo‘lib bayroq o‘rnatdi d) Oder daryosini birinchilardan bo‘lib kechib o‘tdi",
+   "variantlar": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Gollandiyadagi Amersfort konslageri bilan bog‘liq qaysi xotira O‘zbekistonda abadiylashtirilgan?",
+   "variantlar": [
+    "101 nafar o‘zbek asirining matonati — “mard o‘g‘lonlar” xotirasi",
+    "Birinchi o‘zbek Qahramoni Q. Turdiyevning jasorati",
+    "Toshkentga evakuatsiya qilingan bolalar",
+    "Sobir Rahimov diviziyasi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "XXSR hududini milliy chegaralanishga tortishga qarshi bo‘lib, 1924-yil iyulda vazifasidan olib tashlangan Xorazm Kompartiyasi Markaziy Komiteti mas’ul kotibi kim?",
+   "variantlar": [
+    "Polvonniyoz Yusupov",
+    "Qalandar Odinayev",
+    "Turor Risqulov",
+    "Fayzulla Xo‘jayev"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Ikkinchi jahon urushi qatnashchilarini moslashtiring: 1. Qo‘chqor Turdiyev; 2. Sobir Rahimov; 3. Shodi Shoimov. a) 1941-yil 15-oktyabr Trudolyubovka (Xarkov viloyati) jangi; o‘zbeklardan birinchi Sovet Ittifoqi Qahramoni b) 395-o‘qchi diviziya komandiri, Kavkaz uchun janglar; 1943-yil 19-mart general-mayor c) 1944-yil yozida Belorusiyani ozod qilishda jasorat ko‘rsatgan; Qahramon unvoni vafotidan keyin berilgan d) Berlindagi Silez vokzaliga bayroq o‘rnatgan",
+   "variantlar": [
+    "1-a, 2-b, 3-¢",
+    "1-b, 2-a, 3-c",
+    "1-a, 2-c, 3-d",
+    "1-d, 2-b, 3-c"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "“Qahramonlik simfoniyasi’ni 1942-yilda yaratib, davlat mukofotiga sazovor bo‘lgan bastakor kim?",
+   "variantlar": [
+    "To‘xtasin Jalilov",
+    "Muxtor Ashrafiy",
+    "Yunus Rajabiy",
+    "Mutal Burhonoy"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Nugqtalar o‘rniga mos so‘zlarni qo‘ying: “1960-yillarda musulmon dunyosida Saudiya podshohi ..A.. obro‘si ortib, ..B.. bilan munosabatlar yaxshilana boshladi. Rabotdagi arab mamlakatlari rahbarlari kengashida uning taklifi bilan ..C.. tashkiloti tuzildi.” 1. Arab mamlakatlari ligasi 2. Feysalning 3. Eron 4. Islom konferensiyasi 5. Abdulloh I ibn Husaynning 6. Isroil",
+   "variantlar": [
+    "A-2, B-3, C-1",
+    "A-5, B-3, C-4",
+    "A-2, B-3, C-4",
+    "A-5, B-6, C-4"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Duayt Eyzenxauer hagqida to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Demokratlar partiyasidan saylangan, “Yangi kurs” muallifi",
+    "Urush yillari AQShning Yevropadagi gqo‘shinlari qo‘mondoni, 1952-yilgi saylovda g‘olib respublikachi; ichki siyosatda demokratlar siyosatini biroz o‘zgarishlar bilan davom ettirgan realist siyosatchi",
+    "1963-yil Dallasda o‘ldirilgan prezident",
+    "Uotergeyt mojarosi tufayli iste’foga chiqqan"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Jadvalda harflar o‘rnidagi to‘g‘ri javobni aniqlang. Jigs7-yil_ | Rim shartmomasi [BO 1. Parij shartnomasi 2. Yevropa iqtisodiy hamjamiyati (YIH) va Yevratom tuzildi 3. 1992-yil 4. NATO tuzildi 5. 1993-yil 6. Vestfal tinchligi",
+   "variantlar": [
+    "A-1, B-2, C-3",
+    "A-6, B-2, C-5",
+    "A-1, B-4, C-3",
+    "A-1, B-2, C-5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1876-yil dekabrda qabul qilingan “Midhat konstitutsiyasi’*ning mazmuni va taqdirini aniqlang.",
+   "variantlar": [
+    "Turkiya konstitutsion monarxiya deb e’lon qilindi, ikki palatali parlament ko‘zda tutildi; 1878- yilda Abdulhamid II parlamentni targatib, konstitutsiyani bekor qildi",
+    "Turkiya respublika deb e’lon qilindi",
+    "Sulton hokimiyati cheklanmagan holda saqlandi",
+    "“Yosh turklar” ingilobi natijasida qabul qilindi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "XIX asr o‘rtalarida Buyuk Britaniya haqidagi to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "“Jahon ustaxonasi” nomini oldi, dunyoning moliyaviy markazi va liberal jamiyat namunasiga aylandi",
+    "Ems depeshasi tufayli urush boshladi",
+    "Mustamlakalariga siyosiy mustaqillik berdi",
+    "Absolyut monarxiya tiklandi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1884—1885-yillardagi Berlin konferensiyasi kimlarning tashabbusi bilan chagqirilgan?",
+   "variantlar": [
+    "Angliya va Rossiya",
+    "Germaniya va Fransiya",
+    "AQSh va Ispaniya",
+    "Italiya va Belgiya"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "“Pax Britanica” (“Britaniya dunyosi”) atamasi gaysi davrni anglatadi?",
+   "variantlar": [
+    "Angliya burjua ingilobidan Shonli inqilobgacha (1640-1688)",
+    "1815-yilgi Vaterloo jangidan Birinchi jahon urushigacha Buyuk Britaniyaning dengizda va xalqaro munosabatlarda hukmronlik davri",
+    "Yuz yillik urush davri",
+    "Ikkinchi jahon urushidan keyingi davr"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1910—1917-yillardagi Meksika ingilobiga oid to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "1911-yil diktator Dias ag‘darilib, Madero saylandi; 1913-yil general Uerta hokimiyatni egallab, Maderoni otdirdi; AQSh 1916-yilda go‘shin kiritdi",
+    "Meksika Texasdan ajraldi",
+    "Meksika NAFTAga kirdi",
+    "Fidel Kastro hokimiyatga keldi"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "1963-yilda GFRda hokimiyatga kim keldi?",
+   "variantlar": [
+    "Villi Brandt",
+    "Lyudvig Erhard",
+    "Gelmut Kol",
+    "Konrad Adenauer"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Margaret Tetcher haqida to‘g‘ri ma’lumotni aniqlang.",
+   "variantlar": [
+    "Leyboristlar yetakchisi, 1997-yilda bosh vazir",
+    "Buyuk Britaniyaning birinchi ayol bosh vaziri (1979-yildan); konservatorlar uning boshchiligida qatorasiga uch marta g‘alaba qozongan",
+    "Shotlandiyaga avtonomiya bergan",
+    "Brexit referendumini o‘tkazgan"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1969-yilda Liviyada qanday vogea sodir bo‘ldi?",
+   "variantlar": [
+    "Liviya podshohligi tuzildi",
+    "29 yoshli Muammar Qazzofiy boshchiligidagi “Yosh ofitserlar” monarxiyani ag‘darib, Liviya Arab Respublikasini e’lon qildi",
+    "Italiya mustamlakasi tugadi",
+    "Fuqarolar urushi boshlandi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Den Syaopin davrida Xitoyda o‘tkazilgan islohotlarga xos jihatni aniqlang.",
+   "variantlar": [
+    "“Madaniy ingilob” boshlandi",
+    "Pragmatik islohotlar: chet el kapitalini jalb qilish uchun janubda 4 ta erkin iqtisodiy zona tuzildi",
+    "“Katta sakrash” siyosati",
+    "Kommunistik partiya targqatildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Buyuk Britaniyada Margaret Tetcher hukumati (1979-1990) davriga oid ma’lumotlarni aniqlang. 1. Buyuk Britaniya tarixida birinchi marta hukumatni ayol kishi boshqardi 2. Asosiy maqsad ~ ishsizlikka emas, inflyatsiyaga qarshi kurash 3. Kurs asosi — 1970-yillar o‘rtasida qabul qilingan “To‘g‘ri yondashuv” dasturi 4. 1982-yilda Folklend (Malvin) orollari uchun Argentina bilan urushda g‘alaba qozonildi 5. Shotlandiya va Uelsga avtonomiya berildi 6. Leyboristlar partiyasi hukumati edi",
+   "variantlar": [
+    "1, 2,3,4",
+    "2. 4, 5, 6",
+    "1, 3, 5,6",
+    "1, 2, 5, 6"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Quyidagi vogealarni xronologik ketma-ketlikda joylashtiring. 1. Tuman va shaharlarda bandlikka ko‘maklashish markazlari tashkil qilindi 2. Ijtimoiy himoya milliy agentligi tashkil topdi 3. Harakatlar strategiyasi e’lon qilindi 4. Muhammad al-Xorazmiy nomidagi xalqaro matematika olimpiadasi o‘tkazila boshlandi",
+   "variantlar": [
+    "1, 3, 4, 2",
+    "1, 4, 3, 2",
+    "2, 3, 4,1",
+    "2, 4, 3,1"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Quyidagilardan qaysilari Islom Karimov davriga oid? 1. “Fugarolik jamiyatini rivojlantirishga qo‘shgan hissasi uchun” ko‘krak nishoni ta’sis etildi 2. Soka universitetida Alisher Navoiy haykali o‘rnatildi 3. Toshkent islom universiteti tashkil etildi 4. Al-Xorazmiy nomidagi ixtisoslashtirilgan maktabga asos solindi",
+   "variantlar": [
+    "1,2",
+    "1,4",
+    "2,4",
+    "2,3"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Mustagillik yillaridagi yoshlar siyosati haqidagi fikrlarning to‘g‘ri yoki noto‘g‘riligini aniglang. 1. 2017-yil Prezident BMTning 72-sessiyasida dunyo yoshlari haqida alohida to‘xtaldi 2. 1991-yil “Kamolot” harakati tashkil etildi 3. 2017-yil barcha viloyatlarda Prezident maktablari tashkil etildi 4. 2025-yil O‘zbekiston BMTning “Yoshlar — 2030” strategiyasini amalga oshirayotgan 10 davlat gatoriga kiritildi 5. “Yosh kitobxon” tanlovida 10 yoshdan 30 yoshgacha bo‘lgan bolalar va yoshlar ishtirok etishi mumkin",
+   "variantlar": [
+    "To‘g‘ri — 1, 4, 5; noto‘g‘ri — 2, 3",
+    "To‘g‘ri — 1, 4; noto‘g‘ri — 2, 3, 5",
+    "To‘g‘ri — 1, 5; noto‘g‘ri — 2, 3, 4",
+    "To‘g*‘ri — 2, 3, 4; noto‘g‘ri — 1, 5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Majmuasida “Islomdan avvalgi sivilizatsiyalar’, “Birinchi Renessans davri’, “Ikkinchi Renessans davri’, “Yangi O‘zbekiston — yangi Renessans” bo‘limlari bo‘lgan Islom sivilizatsiyasi markazi qayerda va qurilishi qachon boshlangan?",
+   "variantlar": [
+    "Samarqandda, 2020-yilda",
+    "Buxoroda, 2020-yilda",
+    "Termizda, 2007-yilda",
+    "Toshkentda; 2017-yilgi Prezident qaroriga binoan, 2018-yil Ramazon hayiti kuni poydevor qo‘yilgan"
+   ],
+   "javob": 3
+  },
+  {
+   "savol": "Mustagillik davri voqealarini xronologik tartibda joylashtiring. 1. London birjasida ilk xalqaro yevroobligatsiyalar joylashtirildi 2. Asakada “UzDaewoo” zavodi ish boshladi 3. “Korean Air” Navoiy xalqaro aeroporti orqali yuk tashiy boshladi 4. “KIA” bilan hamkorlikda Jizzaxda avtomobil ishlab chigarish yo‘lga qo‘yildi 5. O‘zbekiston YUNESKOga a’zo bo‘ldi",
+   "variantlar": [
+    "5, 2,3, 1,4",
+    "2, 5, 3, 1,4",
+    "5, 2, 1,3, 4",
+    "5; 32,4; 1"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Islom Karimov boshqaruvi davrida sodir bo‘lgan vogealarni aniqlang. 1. O‘zbekiston MDHga qabul qilindi 2. O‘zbekiston BMT ga a’zo bo‘ldi 3. London birjasida yevroobligatsiyalar joylashtirildi 4. Toshkent birinchi “MDH yoshlar poytaxti” deb e’lon qilindi 5. Milliy valyuta — so‘m muomalaga kiritildi",
+   "variantlar": [
+    "1, 2,5",
+    "1, 3,4",
+    "2, 4,5",
+    "3, 4,5"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O‘zbekiston Turkiy kengash (hozirgi TDT) sammitida ilk bor to‘la huquqli a’zo sifatida qachon qatnashdi?",
+   "variantlar": [
+    "2009-yil B",
+    "2017-yil ~~",
+    "2019-yil 15-oktyabr =",
+    "2021-yil"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "2024-yilda qaysi shahar birinchi “MDH yoshlar poytaxti’ deb e’lon qilindi?",
+   "variantlar": [
+    "Buxoro",
+    "Toshkent",
+    "Samarqand",
+    "Xiva"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Vatanga sadogatli, jasorat ko‘rsatgan yoshlarni rag‘batlantirish uchun ta’sis etilgan davlat mukofoti qaysi?",
+   "variantlar": [
+    "“Mard o‘g‘lon” davlat mukofoti",
+    "Zulfiya nomidagi davlat mukofoti",
+    "“Shuhrat” medali",
+    "“Kelajak bunyodkori” medali"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "O‘zbekiston shaharlari va ularga berilgan xalqaro maqomlarni moslashtiring: 1. Toshkent (2024); 2. Samarqand (2023); 3. Xiva (2024); 4. Buxoro (2023). a) “MDH yoshlar poytaxti” b) “Turkiy sivilizatsiya poytaxti” (TDT) c) “Islom dunyosining turizm poytaxti” d) YUNESKOning “Ijodkor shaharlar tarmog‘i”",
+   "variantlar": [
+    "1-a, 2-b, 3-c, 4-d",
+    "l-a, 2-c, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "ISESCO (Islom dunyosi ta’lim, fan va madaniyat tashkiloti) qaysi O‘zbekiston shaharlarini qaysi yillarda “Islom madaniyati poytaxti’ deb e’lon qilgan?",
+   "variantlar": [
+    "2007 — Samargand, 2020 — Xiva",
+    "2007 — Toshkent, 2020 — Buxoro",
+    "2007 — Buxoro, 2020 — Toshkent",
+    "2007 — Toshkent, 2020 — Xiva"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "Angela Merkel hokimiyatda bo‘lgan davrda sodir bo‘lgan voqgeani aniqlang.",
+   "variantlar": [
+    "“Shimoliy oqim” va “Shimoliy oqim-2” gaz quvurlari portlatildi",
+    "“Volkswagen” kompaniyasi yopildi",
+    "2014-yil Ukrainadagi hokimiyat almashinuvidan keyin Rossiyaning Qrimni qo‘shib olishiga qarshi qat’iy pozitsiyani egalladi",
+    "Germaniyada Yevropa Ittifoqidan chiqish bo‘yicha referendum o‘tkazildi"
+   ],
+   "javob": 2
+  },
+  {
+   "savol": "Yaponiya Liberal-demokratik partiyasi yetakchisi Ryutaro Xasimoto davriga oid to‘g‘ri ma’lumotlarni aniqlang. 1. Ingirozga qarshi chora sifatida “olti islohot” dasturini e’lon qildi 2. Tashqi siyosatda “yevroosiyochilik” konsepsiyasini tugatdi 3. “Aum Sinrikyo” sektasi faoliyatiga chek qo‘yishdagi qat’iy harakatlari bilan tanildi 4. Harbiy kengash vakolatlarini tugatib, ularni muxolifatga berdi",
+   "variantlar": [
+    "1,3",
+    "2,4",
+    "12",
+    "34"
+   ],
+   "javob": 0
+  },
+  {
+   "savol": "Armanistondagi “Baxmal ingilob”dan (2018) keyin sodir bo‘lgan vogeani aniqlang.",
+   "variantlar": [
+    "S. Sargsyan bosh vazir etib saylandi",
+    "2025-yil mart oyida Armaniston KXShTga badal to‘lashdan bosh tortdi",
+    "Armaniston MDHdan chiqdi",
+    "Tog‘li Qorabog‘da Armaniston suvereniteti tiklandi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "1989-yil Pekindagi Tyananmen maydonidagi talabalar namoyishi qanday baholandi va oqibati nima bo‘ldi?",
+   "variantlar": [
+    "Talablar gondirilib, ko‘ppartiyaviylik joriy etildi",
+    "“G‘ayriinqgilobiy isyon” deb baholanib, armiya qo‘llandi; 5 mingga yagin odam halok bo‘ldi, islohotlar esa davom ettirildi",
+    "Den Syaopin iste’foga chiqdi",
+    "Xitoy BMTdan chigqarildi"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "2005-yilda Germaniya kansleri bo‘lgan A. Merkel e’lon qilgan dastur yo‘nalishlarini aniqlang. 1. Federativ tizimni isloh qilish 2. Sanoat kompaniyalariga yer ajratish bo‘yicha “olti islohot” 3. Byurokratiyaga qarshi kurashish 4. Tashqi siyosatda “yevroosiyochilik” 5. Sog‘liqni saqlash tizimini isloh qilish",
+   "variantlar": [
+    "1, 2,4",
+    "1,3;5 G",
+    "2, 3, 4",
+    "3, 4,5"
+   ],
+   "javob": 1
+  },
+  {
+   "savol": "2005-yilda Qirg‘izistonda “Lolalar ingilobi” natijasida qanday voqgea sodir bo‘ldi?",
+   "variantlar": [
+    "Roza Otunbayeva hokimiyatga keldi",
+    "Qirg‘iziston MDHdan chiqdi",
+    "Kurmanbek Bakiyev hokimiyatga keldi",
+    "Almazbek Atambayev hokimiyatga keldi"
+   ],
+   "javob": 2
+  }
+ ]
+}
