@@ -1,5 +1,5 @@
 {
-  "nomi": "Fizika",
+  "nomi": "⚛️ Fizika",
   "savollar": [
     {
       "savol": "Issiq havo sharining yo‘lovchi savatidagi Anvar savatdan gorizontal ravishda 3 m/s tezlikda to‘pni tashqariga uloqtiradi. Agar havo shari bu uloqtirish paytida yerga nisbatan 4 m/s tezlikda ko‘tarilayotgan bo‘lsa, yerda turgan odamga nisbatan to‘pning boshlang‘ich tezligi miqdori va yo‘nalishi qanday bo‘ladi?",
@@ -1012,7 +1012,7 @@
       "javob": 0
     },
     {
-      "savol": "Agar a — umumiy tezlanish, a_n — normal tezlanish, a_t — tangensial tezlanish bo'lsa, quyidagilardan qaysi birlari o'rinli bo'lishi mumkin? 1) a_n > a  2) a ≥ a_t  3) a_t > a  4) a ≥ a_n",
+      "savol": "Agar a — umumiy tezlanish, a_n — normal tezlanish, a_t — tangensial tezlanish bo'lsa, quyidagilardan qaysi birlari o'rinli bo'lishi mumkin? 1) a_n > a 2) a ≥ a_t 3) a_t > a 4) a ≥ a_n",
       "variantlar": [
         "1, 3",
         "2, 4",

@@ -3,21 +3,15 @@ Attestatsiya Boti — o'qituvchilar uchun attestatsiya (malaka oshirish)
 imtihoniga tayyorlov Telegram bot.
 
 Ishlash tartibi:
-  - /start bosilganda yo'nalishlar ro'yxati chiqadi: Pedagogika-psixologiya
-    va fanlar (Matematika, Fizika, Kimyo va h.k.)
+  - /start bosilganda attestatsiya yo'nalishlari va har bir fandagi savollar soni chiqadi
   - Har qaysi tugma bosilsa, o'sha yo'nalishdan 10 ta tasodifiy savol bilan
     test boshlanadi (4 variantli, A/B/C/D)
-  - Javob berilgach to'g'ri/noto'g'ri ko'rsatiladi, oxirida umumiy natija chiqadi
+  - To'liq imtihon simulyatsiyasida 35 ta fan + 15 ta pedagogika savoli beriladi
+  - /stats — qaysi fandan nechta attestatsiya savoli borligini ko'rsatadi
   - Oddiy matn/savol yozilsa, AI (Claude) yordamida erkin javob beriladi
-
-Ishga tushirish:
-  1) requirements.txt dagi kutubxonalarni o'rnating
-  2) .env faylida TELEGRAM_BOT_TOKEN va ANTHROPIC_API_KEY ni kiriting
-  3) python bot.py
-
-Batafsil: README.md faylini o'qing.
 """
 
+import asyncio
 import html
 import json
 import logging
@@ -27,6 +21,7 @@ from pathlib import Path
 
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.constants import ParseMode
+from telegram.error import BadRequest
 from telegram.ext import (
     Application,
     CallbackQueryHandler,
@@ -62,6 +57,8 @@ PEDAGOGIKA_KEY = "pedagogika"  # attestatsiya/pedagogika.json fayli kaliti
 EXAM_SUBJECT_COUNT = 35  # to'liq imtihon simulyatsiyasida fandan necha savol
 EXAM_PEDAGOGIKA_COUNT = 15  # to'liq imtihon simulyatsiyasida pedagogikadan necha savol
 
+TELEGRAM_MAX_LEN = 4096
+
 # ----------------------------------------------------------------------
 # Yo'nalishlarni (fanlar + pedagogika) yuklash
 # ----------------------------------------------------------------------
@@ -69,19 +66,48 @@ EXAM_PEDAGOGIKA_COUNT = 15  # to'liq imtihon simulyatsiyasida pedagogikadan nech
 SUBJECTS: dict[str, dict] = {}
 
 
+def _is_valid_question(q: object) -> bool:
+    if not isinstance(q, dict):
+        return False
+    savol = q.get("savol")
+    opts = q.get("variantlar")
+    javob = q.get("javob")
+    if not isinstance(savol, str) or not savol.strip():
+        return False
+    if not isinstance(opts, list) or len(opts) < 2:
+        return False
+    if any(not isinstance(o, str) or not o.strip() for o in opts):
+        return False
+    if not isinstance(javob, int) or javob < 0 or javob >= len(opts):
+        return False
+    return True
+
+
 def load_subjects() -> None:
     """content/ va attestatsiya/ papkalaridagi 'savollar' maydoniga ega
-    barcha .json fayllarni yuklaydi."""
+    barcha .json fayllarni tekshirib yuklaydi."""
     SUBJECTS.clear()
     for folder in (CONTENT_DIR, ATTESTATSIYA_DIR):
         if not folder.exists():
             continue
         for file in sorted(folder.glob("*.json")):
-            with open(file, encoding="utf-8") as f:
-                data = json.load(f)
-            if not data.get("savollar"):
+            try:
+                with open(file, encoding="utf-8") as f:
+                    data = json.load(f)
+            except (OSError, json.JSONDecodeError) as exc:
+                logger.warning("Fayl o'qilmadi (%s): %s", file, exc)
                 continue
-            SUBJECTS[file.stem] = data
+
+            raw_qs = data.get("savollar")
+            if not isinstance(raw_qs, list):
+                continue
+            valid_qs = [q for q in raw_qs if _is_valid_question(q)]
+            if not valid_qs:
+                continue
+            SUBJECTS[file.stem] = {
+                "nomi": data.get("nomi") or file.stem,
+                "savollar": valid_qs,
+            }
     logger.info("Yuklandi: %d ta yo'nalish (%s)", len(SUBJECTS), ", ".join(SUBJECTS))
 
 
@@ -110,7 +136,7 @@ AI_SYSTEM_PROMPT = (
 )
 
 
-async def ask_ai(question: str) -> str:
+def _ask_ai_sync(question: str) -> str:
     client = get_ai_client()
     if client is None:
         return (
@@ -134,37 +160,52 @@ async def ask_ai(question: str) -> str:
         )
 
 
+async def ask_ai(question: str) -> str:
+    return await asyncio.to_thread(_ask_ai_sync, question)
+
+
 # ----------------------------------------------------------------------
 # Menyular
 # ----------------------------------------------------------------------
 
-WELCOME_TEXT = (
-    "\U0001F469‍\U0001F3EB <b>Assalomu alaykum!</b>\n\n"
-    "Men — o'qituvchilar attestatsiyasiga (malaka oshirish imtihoniga) "
-    "tayyorlanishda yordam beruvchi botman.\n\n"
-    "✅ Pedagogika-psixologiya yoki fan bo'yicha tezkor test tanlang — har "
-    f"safar {QUIZ_LENGTH} ta tasodifiy savol bilan bilimingizni sinab ko'rasiz\n"
-    "✅ Yoki \U0001F3AF <b>To'liq imtihon simulyatsiyasi</b>ni tanlang — "
-    f"haqiqiy attestatsiya imtihoniga o'xshab {EXAM_SUBJECT_COUNT} ta fan "
-    f"savoli + {EXAM_PEDAGOGIKA_COUNT} ta pedagogika-psixologiya savoli "
-    f"({EXAM_SUBJECT_COUNT + EXAM_PEDAGOGIKA_COUNT} ta savol) bilan sinaladi\n"
-    "✅ Yoki menga to'g'ridan-to'g'ri savol yozing — AI yordamida javob beraman\n\n"
-    "Boshlash uchun pastdagi yo'nalishlardan birini tanlang \U0001F447"
-)
+
+def welcome_text() -> str:
+    total = sum(len(d["savollar"]) for d in SUBJECTS.values())
+    return (
+        "\U0001F469\u200D\U0001F3EB <b>Assalomu alaykum!</b>\n\n"
+        "Men — o'qituvchilar attestatsiyasiga (malaka oshirish imtihoniga) "
+        "tayyorlanishda yordam beruvchi botman.\n"
+        f"Bazadagi barcha savollar faqat <b>attestatsiya darajasida</b> (jami: <b>{total}</b> ta).\n\n"
+        "✅ Pedagogika-psixologiya yoki fan bo'yicha tezkor test tanlang — har "
+        f"safar {QUIZ_LENGTH} ta tasodifiy savol bilan bilimingizni sinab ko'rasiz\n"
+        "✅ Yoki \U0001F3AF <b>To'liq imtihon simulyatsiyasi</b>ni tanlang — "
+        f"haqiqiy attestatsiya imtihoniga o'xshab {EXAM_SUBJECT_COUNT} ta fan "
+        f"savoli + {EXAM_PEDAGOGIKA_COUNT} ta pedagogika-psixologiya savoli "
+        f"({EXAM_SUBJECT_COUNT + EXAM_PEDAGOGIKA_COUNT} ta savol) bilan sinaladi\n"
+        "✅ Yoki menga to'g'ridan-to'g'ri savol yozing — AI yordamida javob beraman\n\n"
+        "Boshlash uchun pastdagi yo'nalishlardan birini tanlang \U0001F447"
+    )
 
 
 def subjects_keyboard() -> InlineKeyboardMarkup:
     buttons = []
     row = []
     for key, data in SUBJECTS.items():
-        row.append(InlineKeyboardButton(data["nomi"], callback_data=f"test:subject:{key}"))
+        count = len(data["savollar"])
+        label = f"{data['nomi']} ({count})"
+        row.append(InlineKeyboardButton(label, callback_data=f"test:subject:{key}"))
         if len(row) == 2:
             buttons.append(row)
             row = []
     if row:
         buttons.append(row)
     buttons.append(
-        [InlineKeyboardButton("\U0001F3AF To'liq imtihon simulyatsiyasi (50 savol)", callback_data="exam:menu")]
+        [
+            InlineKeyboardButton(
+                "\U0001F3AF To'liq imtihon simulyatsiyasi (50 savol)",
+                callback_data="exam:menu",
+            )
+        ]
     )
     return InlineKeyboardMarkup(buttons)
 
@@ -177,7 +218,9 @@ def exam_subjects_keyboard() -> InlineKeyboardMarkup:
     for key, data in SUBJECTS.items():
         if key == PEDAGOGIKA_KEY:
             continue
-        row.append(InlineKeyboardButton(data["nomi"], callback_data=f"exam:subject:{key}"))
+        count = len(data["savollar"])
+        label = f"{data['nomi']} ({count})"
+        row.append(InlineKeyboardButton(label, callback_data=f"exam:subject:{key}"))
         if len(row) == 2:
             buttons.append(row)
             row = []
@@ -197,15 +240,27 @@ EXAM_MENU_TEXT = (
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await update.message.reply_text(
-        WELCOME_TEXT, parse_mode=ParseMode.HTML, reply_markup=subjects_keyboard()
+        welcome_text(), parse_mode=ParseMode.HTML, reply_markup=subjects_keyboard()
     )
+
+
+async def stats_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    lines = ["\U0001F4CA <b>Attestatsiya savollari bazasi:</b>\n"]
+    total = 0
+    for data in sorted(SUBJECTS.values(), key=lambda x: len(x["savollar"]), reverse=True):
+        cnt = len(data["savollar"])
+        total += cnt
+        lines.append(f"• {html.escape(data['nomi'])}: <b>{cnt}</b> ta savol")
+    lines.append(f"\n<b>Jami:</b> {total} ta attestatsiya darajasidagi savol")
+    await update.message.reply_text("\n".join(lines), parse_mode=ParseMode.HTML)
 
 
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await update.message.reply_text(
         "\U0001F4D6 <b>Qanday foydalanish:</b>\n\n"
         "/start — yo'nalishlar ro'yxatini ko'rsatadi\n"
-        "/test — yo'nalishlar ro'yxatini qayta chiqaradi\n\n"
+        "/test — yo'nalishlar ro'yxatini qayta chiqaradi\n"
+        "/stats — qaysi fandan nechta savol borligini ko'rsatadi\n\n"
         f"Fan yoki pedagogika tugmasini bossangiz — {QUIZ_LENGTH} ta tasodifiy "
         "savoldan iborat tezkor test boshlanadi.\n"
         "\U0001F3AF \"To'liq imtihon simulyatsiyasi\" tugmasini bossangiz — fan "
@@ -224,16 +279,21 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
 # Test (quiz) funksiyalari
 # ----------------------------------------------------------------------
 
+OPTION_LETTERS = "ABCDEFGHIJ"
 
-def quiz_question_keyboard(options: list[str], selected: int | None, idx: int, total: int) -> InlineKeyboardMarkup:
-    """Savol variantlari + tanlangan javobni ✅ bilan belgilaydi (javob to'g'ri/noto'g'ri
-    ko'rsatilmaydi — faqat tanlangani qayd etiladi). Pastda oldingi/keyingi savolga o'tish
-    va testni yakunlash tugmalari joylashadi."""
-    letters = "ABCDEFGHIJ"
-    buttons = []
-    for i, opt in enumerate(options):
+
+def quiz_question_keyboard(
+    num_options: int, selected: int | None, idx: int, total: int
+) -> InlineKeyboardMarkup:
+    """Ixcham A/B/C/D tugmalarini yasaydi (tanlangan javob ✅ bilan belgilanadi).
+    Variantlar matni xabar ichida to'liq ko'rsatiladi — tugmada kesilib qolmaydi."""
+    option_row = []
+    for i in range(num_options):
         mark = "✅ " if selected == i else ""
-        buttons.append([InlineKeyboardButton(f"{mark}{letters[i]}) {opt}", callback_data=f"qz:select:{i}")])
+        option_row.append(
+            InlineKeyboardButton(f"{mark}{OPTION_LETTERS[i]}", callback_data=f"qz:select:{i}")
+        )
+    buttons = [option_row]
 
     nav_row = []
     if idx > 0:
@@ -247,21 +307,53 @@ def quiz_question_keyboard(options: list[str], selected: int | None, idx: int, t
     return InlineKeyboardMarkup(buttons)
 
 
+async def _safe_edit(query, text: str, reply_markup: InlineKeyboardMarkup | None = None) -> None:
+    try:
+        await query.edit_message_text(
+            text,
+            parse_mode=ParseMode.HTML,
+            reply_markup=reply_markup,
+        )
+    except BadRequest as exc:
+        if "message is not modified" in str(exc).lower():
+            return
+        raise
+
+
 async def render_quiz_question(query, context: ContextTypes.DEFAULT_TYPE) -> None:
     quiz = context.user_data["quiz"]
     idx = quiz["idx"]
     qs = quiz["questions"]
     q = qs[idx]
     answered = sum(1 for a in quiz["answers"] if a is not None)
-    text = (
-        f"\U0001F4DD <b>{quiz['title']}</b>\n"
+    selected = quiz["answers"][idx]
+
+    header = (
+        f"\U0001F4DD <b>{html.escape(quiz['title'], quote=False)}</b>"
+        f"{html.escape(quiz.get('note', ''), quote=False)}\n"
         f"Savol {idx + 1}/{len(qs)}  (javob berilgan: {answered}/{len(qs)})\n\n"
-        f"{html.escape(q['savol'], quote=False)}"
     )
-    await query.edit_message_text(
+    opts_lines = []
+    for i, opt in enumerate(q["variantlar"]):
+        prefix = "✅ " if selected == i else ""
+        opts_lines.append(
+            f"{prefix}<b>{OPTION_LETTERS[i]})</b> {html.escape(opt, quote=False)}"
+        )
+    options_block = "\n\n" + "\n".join(opts_lines)
+
+    savol_escaped = html.escape(q["savol"], quote=False)
+    max_savol_len = TELEGRAM_MAX_LEN - len(header) - len(options_block) - 10
+    if len(savol_escaped) > max_savol_len > 50:
+        savol_escaped = savol_escaped[: max_savol_len - 3] + "..."
+
+    text = f"{header}{savol_escaped}{options_block}"
+    if len(text) > TELEGRAM_MAX_LEN:
+        text = text[: TELEGRAM_MAX_LEN - 3] + "..."
+
+    await _safe_edit(
+        query,
         text,
-        parse_mode=ParseMode.HTML,
-        reply_markup=quiz_question_keyboard(q["variantlar"], quiz["answers"][idx], idx, len(qs)),
+        reply_markup=quiz_question_keyboard(len(q["variantlar"]), selected, idx, len(qs)),
     )
 
 
@@ -272,9 +364,11 @@ async def start_quiz(
     title: str,
     return_cb: str,
     restart_cb: str | None = None,
+    note: str = "",
 ) -> None:
     if not questions:
-        await query.edit_message_text(
+        await _safe_edit(
+            query,
             "Kechirasiz, bu yo'nalish uchun hozircha test savollari tayyor emas.",
             reply_markup=InlineKeyboardMarkup(
                 [[InlineKeyboardButton("⬅️ Orqaga", callback_data=return_cb)]]
@@ -286,6 +380,7 @@ async def start_quiz(
         "answers": [None] * len(questions),
         "idx": 0,
         "title": title,
+        "note": note,
         "return_cb": return_cb,
         "restart_cb": restart_cb or return_cb,
     }
@@ -295,19 +390,17 @@ async def start_quiz(
 async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     query = update.callback_query
     await query.answer()
-    data = query.data
+    data = query.data or ""
 
     if data == "back:subjects":
-        await query.edit_message_text(
-            WELCOME_TEXT, parse_mode=ParseMode.HTML, reply_markup=subjects_keyboard()
-        )
+        await _safe_edit(query, welcome_text(), reply_markup=subjects_keyboard())
         return
 
     if data.startswith("test:subject:"):
         subject_key = data.split(":", 2)[2]
         subject = SUBJECTS.get(subject_key)
         if not subject:
-            await query.edit_message_text("Yo'nalish topilmadi.")
+            await _safe_edit(query, "Yo'nalish topilmadi.")
             return
         all_questions = list(subject.get("savollar", []))
         random.shuffle(all_questions)
@@ -323,9 +416,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         return
 
     if data == "exam:menu":
-        await query.edit_message_text(
-            EXAM_MENU_TEXT, parse_mode=ParseMode.HTML, reply_markup=exam_subjects_keyboard()
-        )
+        await _safe_edit(query, EXAM_MENU_TEXT, reply_markup=exam_subjects_keyboard())
         return
 
     if data.startswith("exam:subject:"):
@@ -333,7 +424,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         subject = SUBJECTS.get(subject_key)
         pedagogika = SUBJECTS.get(PEDAGOGIKA_KEY)
         if not subject:
-            await query.edit_message_text("Yo'nalish topilmadi.")
+            await _safe_edit(query, "Yo'nalish topilmadi.")
             return
         # Haqiqiy attestatsiya imtihoniga o'xshab, savollar ARALASHTIRILMAYDI — baza
         # ichidagi tabiiy tartibda (1-dan boshlab) ketma-ket beriladi.
@@ -356,7 +447,8 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             query,
             context,
             combined,
-            title=f"{subject['nomi']} — to'liq imtihon simulyatsiyasi{note}",
+            title=f"{subject['nomi']} — to'liq imtihon simulyatsiyasi",
+            note=note,
             return_cb="back:subjects",
             restart_cb=data,
         )
@@ -365,16 +457,13 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     if data.startswith("qz:select:"):
         quiz = context.user_data.get("quiz")
         if not quiz:
-            await query.edit_message_text(
-                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            await _safe_edit(
+                query, "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
             )
             return
         selected = int(data.split(":", 2)[2])
         idx = quiz["idx"]
         quiz["answers"][idx] = selected
-        # Javobni darhol to'g'ri/noto'g'ri deb ko'rsatmaymiz — faqat belgilaymiz va
-        # (oxirgi savol bo'lmasa) keyingisiga o'tamiz, xohlasa foydalanuvchi "Oldingi"
-        # tugmasi orqali qaytib javobini qayta ko'rib chiqishi mumkin.
         if idx < len(quiz["questions"]) - 1:
             quiz["idx"] += 1
         await render_quiz_question(query, context)
@@ -383,8 +472,8 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     if data == "qz:prev":
         quiz = context.user_data.get("quiz")
         if not quiz:
-            await query.edit_message_text(
-                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            await _safe_edit(
+                query, "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
             )
             return
         quiz["idx"] = max(0, quiz["idx"] - 1)
@@ -394,8 +483,8 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     if data == "qz:next":
         quiz = context.user_data.get("quiz")
         if not quiz:
-            await query.edit_message_text(
-                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            await _safe_edit(
+                query, "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
             )
             return
         quiz["idx"] = min(len(quiz["questions"]) - 1, quiz["idx"] + 1)
@@ -405,8 +494,8 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     if data == "qz:finish":
         quiz = context.user_data.get("quiz")
         if not quiz:
-            await query.edit_message_text(
-                "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
+            await _safe_edit(
+                query, "Test sessiyasi topilmadi. Iltimos, /start orqali qaytadan boshlang."
             )
             return
         qs = quiz["questions"]
@@ -424,9 +513,9 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         return_cb = quiz["return_cb"]
         restart_cb = quiz["restart_cb"]
         context.user_data.pop("quiz", None)
-        await query.edit_message_text(
+        await _safe_edit(
+            query,
             text,
-            parse_mode=ParseMode.HTML,
             reply_markup=InlineKeyboardMarkup(
                 [
                     [InlineKeyboardButton("\U0001F504 Qayta urinish", callback_data=restart_cb)],
@@ -441,7 +530,12 @@ async def free_text_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) 
     question = update.message.text
     thinking = await update.message.reply_text("⏳ Javob tayyorlanmoqda...")
     answer = await ask_ai(question)
-    await thinking.edit_text(answer)
+    if len(answer) <= TELEGRAM_MAX_LEN:
+        await thinking.edit_text(answer)
+    else:
+        await thinking.edit_text(answer[:TELEGRAM_MAX_LEN])
+        for i in range(TELEGRAM_MAX_LEN, len(answer), TELEGRAM_MAX_LEN):
+            await update.message.reply_text(answer[i : i + TELEGRAM_MAX_LEN])
 
 
 def main() -> None:
@@ -457,6 +551,8 @@ def main() -> None:
 
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("test", start))
+    app.add_handler(CommandHandler("stats", stats_command))
+    app.add_handler(CommandHandler("savollar", stats_command))
     app.add_handler(CommandHandler("help", help_command))
     app.add_handler(CommandHandler("yordam", help_command))
     app.add_handler(CallbackQueryHandler(button_handler))
@@ -468,4 +564,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
