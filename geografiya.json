@@ -402,16 +402,6 @@
       "javob": 2
     },
     {
-      "savol": "Botiq ko‘zgu va fokus masofasi 16 cm bo‘lgan qavariq linza orasidagi masofa 42 cm ga teng. Agar kuzatuvchi linza va ko‘zgu orasida joylashgan buyumning ikki marta kattalashgan teskari va to‘g‘ri tasvirini kuzatayotgan bo‘lsa, ko‘zguning fokus masofasini (sm) toping.",
-      "variantlar": [
-        "6",
-        "18",
-        "9",
-        "3"
-      ],
-      "javob": 2
-    },
-    {
       "savol": "Elektromagnit to‘lqinni qabul qiluvchi antenna chastotasi 120 MHz bo‘lgan to‘lqinlarni samarali qabul qilishi uchun uning uzunligi to‘lqin uzunligining to‘rtdan bir qismiga teng bo‘lishi kerak. Ushbu antennaning uzunligini (cm) hisoblang. c = 3 × 108 m/s.",
       "variantlar": [
         "250",
@@ -502,16 +492,6 @@
       "javob": 0
     },
     {
-      "savol": "2.5 t massali tirkama B nuqtada harakatsiz yuk mashinasiga biriktirilgan. A nuqtada yo‘lning orqa shinalarga ta‘sir qiluvchi normal kuchini va B tayanchning tirkamaga ta‘sir qiluvchi vertikal kuchini aniqlang.",
-      "variantlar": [
-        "NA = 10 kN, NB = 15 kN",
-        "NB = 10 kN, NA = 15 kN",
-        "NA = 1 kN, NB = 1,5 kN",
-        "NA = 12 kN, NB = 8 kN"
-      ],
-      "javob": 1
-    },
-    {
       "savol": "Hajmi 1 l bo‘lgan idishda suv va havo bor. Idishning dastlabki harorati 300 K. Suv ustidagi yupqa moy qatlami suvning bug‘lanishiga yo‘l qo‘ymaydi. Agar idish 240 K gacha sovutilsa, havoning bosimi o‘zgarmasligi uchun idishdagi suyuqlikning dastlabki hajmi (litr) qanday bo‘lishi kerak edi? Suv va muzning zichliklari mos ravishda 1 g/cm3 va 0.9 g/cm3 ga teng.",
       "variantlar": [
         "0,67",
@@ -550,16 +530,6 @@
         "1-C, 2-A, 3-E"
       ],
       "javob": 1
-    },
-    {
-      "savol": "Quti ustidagi idishda h balandlikkacha suv quyilgan. Idish tubida suyuqlik yuzasiga nisbatan ancha kichik bo‘lgan teshik hosil qilingan. Teshikdan suv gorizontal ravishda otilib chiqib quti asosidan 1.2 m masofada yerga uriladi. h balandlikni (m) hisoblang.",
-      "variantlar": [
-        "4",
-        "2",
-        "0,4",
-        "0,75"
-      ],
-      "javob": 2
     },
     {
       "savol": "Ko‘ndalang kesim yuzi 10 cm2 bo‘lgan quvurdan 127 ◦ C haroratli suv bug‘lari o‘zgarmas 4 m/s tezlik bilan chiqmoqda. Agar quvurdagi bug‘ bosimi 2 atm ga teng bo‘lsa, quvurdan qancha vaqtda 136 g massali suv bug‘i chiqib ketadi? (s) Atmosfera bosimi 1 atm ga, suv bug‘ining molyar massasi M = 18 g/mol, universal gaz doimiysi esa R = 8.31 J/(mol K).",
@@ -690,16 +660,6 @@
         "0,8"
       ],
       "javob": 1
-    },
-    {
-      "savol": "Nochiziqli K va L elementlar uchun quvvatning bog‘lanish grafiklari berilgan: K uchun quvvatning kuchlanishga P (U ), L uchun quvvatning tok kuchiga P (I) bog‘liqligi. K elementga 24 V kuchlanish berilganda va L elementdan 3 A tok o‘tganda ularning qarshiliklari (R = U/I) nisbati RK /RL ni toping.",
-      "variantlar": [
-        "2",
-        "3",
-        "4",
-        "6"
-      ],
-      "javob": 2
     },
     {
       "savol": "Jismning koordinatasi vaqtga qarab x(t) = 1 + (t − 2)2 (m) qonun bo‘yicha o‘zgaradi; grafigi rasmda ko‘rsatilgan. Jismning t = 0 dan t = 4 s gacha bosib o‘tgan yo‘lini va t = 1 s dan t = 4 s gacha bo‘lgan vaqtdagi o‘rtacha ko‘chish tezligini (ko‘chish va vaqtning nisbati) toping.",
@@ -930,16 +890,6 @@
         "Bozonlar va leptonlar"
       ],
       "javob": 1
-    },
-    {
-      "savol": "1/1000 gacha aniqlikda o‘lchaydi",
-      "variantlar": [
-        "1, 2, 3",
-        "1, 3",
-        "2, 3, 4",
-        "2, 3"
-      ],
-      "javob": 2
     },
     {
       "savol": "Fizikadagi yutuqlar texnologik taraqqiyotga hissa qo'shadi. Quyidaga jadvlada fizik asoslar va ularning texnologiyadagi tegishli qo'llanilishi keltirilgan. Fizik asos Texnologiya I. Yorug'likning to'liq aks etishi optik tolali texnologiya II. Suyuqlikdagi bosim samolyotlar III. Elektromagnit to'lqinlar Radio va televidenie Yuqorida berilgan juftliklarning qaysi biri to'g'ri?",
@@ -3012,7 +2962,7 @@
       "javob": 0
     },
     {
-      "savol": "Optik kuchi -6 dptr bo'lgan ko'zoynak taqadigan bolaning (ko'zoynaksiz) eng yaxshi ko'rish (uzoqni ko'rish nuqtasi) masofasini (cm) toping.",
+      "savol": "Optik kuchi -10 dptr bo'lgan ko'zoynak taqadigan bolaning (ko'zoynaksiz) eng yaxshi ko'rish (uzoqni ko'rish nuqtasi) masofasini (cm) toping.",
       "variantlar": [
         "15",
         "10",
@@ -4752,16 +4702,6 @@
       "javob": 2
     },
     {
-      "savol": "Botiq ko'zgu va fokus masofasi 16 sm bo'lgan qavariq linza orasidagi masofa 42 sm. Buyumning 2 marta kattalashgan teskari(linza orqali) va to'g'ri(ko'zgu orqali) tasvirlari kuzatilmoqda. Ko'zguning fokus masofasini (sm) toping.",
-      "variantlar": [
-        "6",
-        "18",
-        "9",
-        "3"
-      ],
-      "javob": 2
-    },
-    {
       "savol": "Antenna uzunligi chastotasi 120 MHz to'lqin uzunligining 1/4 qismiga teng bo'lishi kerak. Antenna uzunligini (sm) hisoblang. c=3*10^8 m/s.",
       "variantlar": [
         "250",
@@ -4890,26 +4830,6 @@
         "750"
       ],
       "javob": 0
-    },
-    {
-      "savol": "X,Y,Z suyuqliklar: X(150g,50sm3,20C), Y(100g,75sm3,20C), Z(40g,30sm3,10C). Moslashtiring: 1.X,Y bir xil haroratda taqqoslanadi 2.X,Z modda turi bo'yicha 3.Y,Z turli haroratda taqqoslanadi.",
-      "variantlar": [
-        "1-E,2-C,3-A",
-        "1-E,2-B,3-A",
-        "1-D,2-B,3-E",
-        "1-C,2-A,3-E"
-      ],
-      "javob": 1
-    },
-    {
-      "savol": "Quti ustidagi idishda h balandlikkacha suv quyilgan (quti balandligi H=0,9m). Teshikdan suv gorizontal otilib, quti asosidan 1,2m masofada yerga uriladi. h balandlikni (m) hisoblang.",
-      "variantlar": [
-        "4",
-        "2",
-        "0,4",
-        "0,75"
-      ],
-      "javob": 2
     },
     {
       "savol": "Ko'ndalang kesimi 10 sm^2 quvurdan 127C li suv bug'i 4 m/s tezlikda chiqmoqda, bosimi 2 atm. 136g massali bug' chiqishi uchun qancha vaqt (s) kerak? M=18g/mol.",
@@ -5312,7 +5232,7 @@
       "javob": 3
     },
     {
-      "savol": "Sig'imi 20 mkF kondensator 800V gacha zaryadlanib, induktivligi 1mH g'altakka ulandi. Keyin kondensatordagi kuchlanish 400V, tok 8A bo'ldi. Shu vaqtgacha ajralgan issiqlik shu paytdagi elektromagnit energiyadan qanchaga farq qiladi?",
+      "savol": "Sig'imi 20 mkF kondensator 800V gacha zaryadlanib, induktivligi 11mH g'altakka ulandi. Keyin kondensatordagi kuchlanish 400V, tok 8A bo'ldi. Shu vaqtgacha ajralgan issiqlik shu paytdagi elektromagnit energiyadan qanchaga farq qiladi?",
       "variantlar": [
         "2,496 J ga ko'p",
         "2,496 J ga kam",
@@ -5579,7 +5499,7 @@
         "70",
         "80"
       ],
-      "javob": 2
+      "javob": 0
     },
     {
       "savol": "Li-7 (3 protonli) neytral atomidagi leptonlar, baryonlar va kvarklar sonini toping.",
@@ -7719,7 +7639,7 @@
         "5/3",
         "3/5"
       ],
-      "javob": 0
+      "javob": 1
     },
     {
       "savol": "Rasmda berilgan elektr zanjirning (barcha qarshiliklar R) A va B nuqtalari orasidagi umumiy qarshilikni aniqlang.",
@@ -7730,16 +7650,6 @@
         "5R"
       ],
       "javob": 1
-    },
-    {
-      "savol": "Rasmda berilgan elektr zanjirning (3,5,10,4 Om va 8,4,3,2 Om) klemmalari orasidagi umumiy qarshilikni (Om) aniqlang.",
-      "variantlar": [
-        "11",
-        "7/5",
-        "3,5",
-        "7"
-      ],
-      "javob": 3
     },
     {
       "savol": "Alyuminiy simi erigan muzga tushirilganda tok 35 mA, qaynayotgan suvga tushirilganda 25 mA bo'ldi. Alyuminiy qarshiligining temperatura koeffitsiyenti qanchaga (10^-3 K^-1) teng?",
@@ -7809,7 +7719,7 @@
         "4",
         "5"
       ],
-      "javob": 1
+      "javob": 2
     },
     {
       "savol": "Difraksion panjara doimiysi 6 mkm. Ekrandagi 5-tartibli maksimum nolinchi maksimumdan deyarli 90 gradus burchak ostida kuzatiladi. To'lqin uzunligini (mkm) aniqlang.",
@@ -11609,7 +11519,7 @@
         "32",
         "44"
       ],
-      "javob": 0
+      "javob": 1
     },
     {
       "savol": "Teng miqdordagi (mol) azot va kislorod gazlari balonga qamalgan. Agar azotning bosimi P bo'lsa, balondagi umumiy bosim qanday?",
@@ -12048,16 +11958,6 @@
         "16",
         "20",
         "12"
-      ],
-      "javob": 0
-    },
-    {
-      "savol": "Rasmdagi bloklar sistemasidagi har bir blok massasi m ga teng (ikkita harakatlanuvchi blok, bittasi qo'zg'almas, pastki blokka 2m yuk osilgan, F kuch tepadagi blokka tushirilgan). F kuchni toping.",
-      "variantlar": [
-        "5mg/4",
-        "mg/4",
-        "2mg/3",
-        "mg"
       ],
       "javob": 0
     },
